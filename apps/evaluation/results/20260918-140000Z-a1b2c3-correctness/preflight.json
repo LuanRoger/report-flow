@@ -1,0 +1,970 @@
+{
+  "databaseInspection": {
+    "checks": [
+      {
+        "actual": true,
+        "expected": true,
+        "id": "extension:timescaledb",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "extension:vector",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "table:analysis_ai_summaries",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "table:analysis_embeddings",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "table:analysis_results",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "table:chats",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "table:measurements",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "table:message_sources",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "table:messages",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "table:pond_cycles",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "table:ponds",
+        "passed": true
+      },
+      {
+        "actual": [
+          "temperature",
+          "ph",
+          "salinity",
+          "dissolvedOxygen"
+        ],
+        "expected": [
+          "temperature",
+          "ph",
+          "salinity",
+          "dissolvedOxygen"
+        ],
+        "id": "enum:parameter_code",
+        "passed": true
+      },
+      {
+        "actual": [
+          "°C",
+          "pH",
+          "ppt",
+          "mg/L"
+        ],
+        "expected": [
+          "°C",
+          "pH",
+          "ppt",
+          "mg/L"
+        ],
+        "id": "enum:unit_code",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "index:measurement-identity",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "constraint:measurement-cycle-pond-ownership",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "schema:separate-analysis-summary",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "schema:no-legacy-turbidity",
+        "passed": true
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "id": "hypertable:measurements",
+        "passed": true
+      }
+    ],
+    "constraints": [
+      {
+        "constraint_name": "analysis_ai_summaries_analysis_id_not_null",
+        "definition": "NOT NULL analysis_id",
+        "table_name": "analysis_ai_summaries"
+      },
+      {
+        "constraint_name": "analysis_ai_summaries_analysis_id_unique",
+        "definition": "UNIQUE (analysis_id)",
+        "table_name": "analysis_ai_summaries"
+      },
+      {
+        "constraint_name": "analysis_ai_summaries_created_at_not_null",
+        "definition": "NOT NULL created_at",
+        "table_name": "analysis_ai_summaries"
+      },
+      {
+        "constraint_name": "analysis_ai_summaries_id_not_null",
+        "definition": "NOT NULL id",
+        "table_name": "analysis_ai_summaries"
+      },
+      {
+        "constraint_name": "analysis_ai_summaries_pkey",
+        "definition": "PRIMARY KEY (id)",
+        "table_name": "analysis_ai_summaries"
+      },
+      {
+        "constraint_name": "analysis_ai_summaries_summary_not_null",
+        "definition": "NOT NULL summary",
+        "table_name": "analysis_ai_summaries"
+      },
+      {
+        "constraint_name": "fk_analysis_ai_summaries_analysis",
+        "definition": "FOREIGN KEY (analysis_id) REFERENCES analysis_results(id) ON DELETE CASCADE",
+        "table_name": "analysis_ai_summaries"
+      },
+      {
+        "constraint_name": "analysis_results_created_at_not_null",
+        "definition": "NOT NULL created_at",
+        "table_name": "analysis_results"
+      },
+      {
+        "constraint_name": "analysis_results_dissolved_oxygen_score_not_null",
+        "definition": "NOT NULL dissolved_oxygen_score",
+        "table_name": "analysis_results"
+      },
+      {
+        "constraint_name": "analysis_results_end_time_not_null",
+        "definition": "NOT NULL end_time",
+        "table_name": "analysis_results"
+      },
+      {
+        "constraint_name": "analysis_results_final_score_not_null",
+        "definition": "NOT NULL final_score",
+        "table_name": "analysis_results"
+      },
+      {
+        "constraint_name": "analysis_results_id_not_null",
+        "definition": "NOT NULL id",
+        "table_name": "analysis_results"
+      },
+      {
+        "constraint_name": "analysis_results_metadata_not_null",
+        "definition": "NOT NULL metadata",
+        "table_name": "analysis_results"
+      },
+      {
+        "constraint_name": "analysis_results_ph_score_not_null",
+        "definition": "NOT NULL ph_score",
+        "table_name": "analysis_results"
+      },
+      {
+        "constraint_name": "analysis_results_pkey",
+        "definition": "PRIMARY KEY (id)",
+        "table_name": "analysis_results"
+      },
+      {
+        "constraint_name": "analysis_results_pond_id_not_null",
+        "definition": "NOT NULL pond_id",
+        "table_name": "analysis_results"
+      },
+      {
+        "constraint_name": "analysis_results_salinity_score_not_null",
+        "definition": "NOT NULL salinity_score",
+        "table_name": "analysis_results"
+      },
+      {
+        "constraint_name": "analysis_results_start_time_not_null",
+        "definition": "NOT NULL start_time",
+        "table_name": "analysis_results"
+      },
+      {
+        "constraint_name": "analysis_results_temperature_score_not_null",
+        "definition": "NOT NULL temperature_score",
+        "table_name": "analysis_results"
+      },
+      {
+        "constraint_name": "fk_analysis_results_cycle_pond",
+        "definition": "FOREIGN KEY (cycle_id, pond_id) REFERENCES pond_cycles(id, pond_id) ON DELETE CASCADE",
+        "table_name": "analysis_results"
+      },
+      {
+        "constraint_name": "fk_analysis_results_pond",
+        "definition": "FOREIGN KEY (pond_id) REFERENCES ponds(id) ON DELETE CASCADE",
+        "table_name": "analysis_results"
+      },
+      {
+        "constraint_name": "fk_measurements_cycle_pond",
+        "definition": "FOREIGN KEY (cycle_id, pond_id) REFERENCES pond_cycles(id, pond_id) ON DELETE CASCADE",
+        "table_name": "measurements"
+      },
+      {
+        "constraint_name": "fk_measurements_pond",
+        "definition": "FOREIGN KEY (pond_id) REFERENCES ponds(id) ON DELETE CASCADE",
+        "table_name": "measurements"
+      },
+      {
+        "constraint_name": "measurements_created_at_not_null",
+        "definition": "NOT NULL created_at",
+        "table_name": "measurements"
+      },
+      {
+        "constraint_name": "measurements_cycle_id_not_null",
+        "definition": "NOT NULL cycle_id",
+        "table_name": "measurements"
+      },
+      {
+        "constraint_name": "measurements_id_not_null",
+        "definition": "NOT NULL id",
+        "table_name": "measurements"
+      },
+      {
+        "constraint_name": "measurements_parameter_code_not_null",
+        "definition": "NOT NULL parameter_code",
+        "table_name": "measurements"
+      },
+      {
+        "constraint_name": "measurements_pkey",
+        "definition": "PRIMARY KEY (id, recorded_at)",
+        "table_name": "measurements"
+      },
+      {
+        "constraint_name": "measurements_pond_id_not_null",
+        "definition": "NOT NULL pond_id",
+        "table_name": "measurements"
+      },
+      {
+        "constraint_name": "measurements_recorded_at_not_null",
+        "definition": "NOT NULL recorded_at",
+        "table_name": "measurements"
+      },
+      {
+        "constraint_name": "measurements_source_type_not_null",
+        "definition": "NOT NULL source_type",
+        "table_name": "measurements"
+      },
+      {
+        "constraint_name": "measurements_unit_not_null",
+        "definition": "NOT NULL unit",
+        "table_name": "measurements"
+      },
+      {
+        "constraint_name": "measurements_value_not_null",
+        "definition": "NOT NULL value",
+        "table_name": "measurements"
+      },
+      {
+        "constraint_name": "fk_pond_cycles_pond",
+        "definition": "FOREIGN KEY (pond_id) REFERENCES ponds(id) ON DELETE CASCADE",
+        "table_name": "pond_cycles"
+      },
+      {
+        "constraint_name": "pond_cycles_id_not_null",
+        "definition": "NOT NULL id",
+        "table_name": "pond_cycles"
+      },
+      {
+        "constraint_name": "pond_cycles_id_pond_id_unique",
+        "definition": "UNIQUE (id, pond_id)",
+        "table_name": "pond_cycles"
+      },
+      {
+        "constraint_name": "pond_cycles_pkey",
+        "definition": "PRIMARY KEY (id)",
+        "table_name": "pond_cycles"
+      },
+      {
+        "constraint_name": "pond_cycles_pond_id_not_null",
+        "definition": "NOT NULL pond_id",
+        "table_name": "pond_cycles"
+      },
+      {
+        "constraint_name": "pond_cycles_start_date_not_null",
+        "definition": "NOT NULL start_date",
+        "table_name": "pond_cycles"
+      }
+    ],
+    "enumValues": [
+      {
+        "enum_name": "parameter_code",
+        "enum_value": "temperature",
+        "sort_order": 1
+      },
+      {
+        "enum_name": "parameter_code",
+        "enum_value": "ph",
+        "sort_order": 2
+      },
+      {
+        "enum_name": "parameter_code",
+        "enum_value": "salinity",
+        "sort_order": 3
+      },
+      {
+        "enum_name": "parameter_code",
+        "enum_value": "dissolvedOxygen",
+        "sort_order": 4
+      },
+      {
+        "enum_name": "unit_code",
+        "enum_value": "°C",
+        "sort_order": 1
+      },
+      {
+        "enum_name": "unit_code",
+        "enum_value": "pH",
+        "sort_order": 2
+      },
+      {
+        "enum_name": "unit_code",
+        "enum_value": "ppt",
+        "sort_order": 3
+      },
+      {
+        "enum_name": "unit_code",
+        "enum_value": "mg/L",
+        "sort_order": 4
+      }
+    ],
+    "extensions": [
+      {
+        "name": "timescaledb",
+        "version": "2.27.2"
+      },
+      {
+        "name": "vector",
+        "version": "0.8.1"
+      }
+    ],
+    "hypertables": [
+      {
+        "compression_enabled": true,
+        "hypertable_name": "measurements",
+        "hypertable_schema": "public",
+        "num_chunks": "0",
+        "num_dimensions": 1
+      }
+    ],
+    "indexes": [
+      {
+        "indexdef": "CREATE UNIQUE INDEX analysis_ai_summaries_analysis_id_unique ON public.analysis_ai_summaries USING btree (analysis_id)",
+        "indexname": "analysis_ai_summaries_analysis_id_unique",
+        "tablename": "analysis_ai_summaries"
+      },
+      {
+        "indexdef": "CREATE UNIQUE INDEX analysis_ai_summaries_pkey ON public.analysis_ai_summaries USING btree (id)",
+        "indexname": "analysis_ai_summaries_pkey",
+        "tablename": "analysis_ai_summaries"
+      },
+      {
+        "indexdef": "CREATE UNIQUE INDEX analysis_embeddings_analysis_id_unique ON public.analysis_embeddings USING btree (analysis_id)",
+        "indexname": "analysis_embeddings_analysis_id_unique",
+        "tablename": "analysis_embeddings"
+      },
+      {
+        "indexdef": "CREATE INDEX analysis_embeddings_created_at_idx ON public.analysis_embeddings USING btree (created_at)",
+        "indexname": "analysis_embeddings_created_at_idx",
+        "tablename": "analysis_embeddings"
+      },
+      {
+        "indexdef": "CREATE INDEX analysis_embeddings_hnsw_idx ON public.analysis_embeddings USING hnsw (embedding vector_cosine_ops)",
+        "indexname": "analysis_embeddings_hnsw_idx",
+        "tablename": "analysis_embeddings"
+      },
+      {
+        "indexdef": "CREATE UNIQUE INDEX analysis_embeddings_pkey ON public.analysis_embeddings USING btree (id)",
+        "indexname": "analysis_embeddings_pkey",
+        "tablename": "analysis_embeddings"
+      },
+      {
+        "indexdef": "CREATE INDEX analysis_results_created_at_idx ON public.analysis_results USING btree (created_at)",
+        "indexname": "analysis_results_created_at_idx",
+        "tablename": "analysis_results"
+      },
+      {
+        "indexdef": "CREATE INDEX analysis_results_cycle_idx ON public.analysis_results USING btree (cycle_id)",
+        "indexname": "analysis_results_cycle_idx",
+        "tablename": "analysis_results"
+      },
+      {
+        "indexdef": "CREATE INDEX analysis_results_end_time_idx ON public.analysis_results USING btree (end_time)",
+        "indexname": "analysis_results_end_time_idx",
+        "tablename": "analysis_results"
+      },
+      {
+        "indexdef": "CREATE INDEX analysis_results_final_score_idx ON public.analysis_results USING btree (final_score)",
+        "indexname": "analysis_results_final_score_idx",
+        "tablename": "analysis_results"
+      },
+      {
+        "indexdef": "CREATE UNIQUE INDEX analysis_results_pkey ON public.analysis_results USING btree (id)",
+        "indexname": "analysis_results_pkey",
+        "tablename": "analysis_results"
+      },
+      {
+        "indexdef": "CREATE INDEX analysis_results_pond_idx ON public.analysis_results USING btree (pond_id)",
+        "indexname": "analysis_results_pond_idx",
+        "tablename": "analysis_results"
+      },
+      {
+        "indexdef": "CREATE INDEX analysis_results_pond_time_idx ON public.analysis_results USING btree (pond_id, start_time, end_time)",
+        "indexname": "analysis_results_pond_time_idx",
+        "tablename": "analysis_results"
+      },
+      {
+        "indexdef": "CREATE INDEX analysis_results_start_time_idx ON public.analysis_results USING btree (start_time)",
+        "indexname": "analysis_results_start_time_idx",
+        "tablename": "analysis_results"
+      },
+      {
+        "indexdef": "CREATE INDEX analysis_results_time_range_idx ON public.analysis_results USING btree (start_time, end_time)",
+        "indexname": "analysis_results_time_range_idx",
+        "tablename": "analysis_results"
+      },
+      {
+        "indexdef": "CREATE INDEX chats_created_at_idx ON public.chats USING btree (created_at)",
+        "indexname": "chats_created_at_idx",
+        "tablename": "chats"
+      },
+      {
+        "indexdef": "CREATE UNIQUE INDEX chats_pkey ON public.chats USING btree (id)",
+        "indexname": "chats_pkey",
+        "tablename": "chats"
+      },
+      {
+        "indexdef": "CREATE UNIQUE INDEX chats_pond_id_unique ON public.chats USING btree (pond_id)",
+        "indexname": "chats_pond_id_unique",
+        "tablename": "chats"
+      },
+      {
+        "indexdef": "CREATE INDEX chats_updated_at_idx ON public.chats USING btree (updated_at)",
+        "indexname": "chats_updated_at_idx",
+        "tablename": "chats"
+      },
+      {
+        "indexdef": "CREATE INDEX measurements_created_at_idx ON public.measurements USING btree (created_at)",
+        "indexname": "measurements_created_at_idx",
+        "tablename": "measurements"
+      },
+      {
+        "indexdef": "CREATE INDEX measurements_cycle_idx ON public.measurements USING btree (cycle_id)",
+        "indexname": "measurements_cycle_idx",
+        "tablename": "measurements"
+      },
+      {
+        "indexdef": "CREATE INDEX measurements_cycle_recorded_at_id_idx ON public.measurements USING btree (cycle_id, recorded_at DESC, id DESC)",
+        "indexname": "measurements_cycle_recorded_at_id_idx",
+        "tablename": "measurements"
+      },
+      {
+        "indexdef": "CREATE INDEX measurements_parameter_idx ON public.measurements USING btree (parameter_code)",
+        "indexname": "measurements_parameter_idx",
+        "tablename": "measurements"
+      },
+      {
+        "indexdef": "CREATE INDEX measurements_parameter_recorded_at_idx ON public.measurements USING btree (parameter_code, recorded_at)",
+        "indexname": "measurements_parameter_recorded_at_idx",
+        "tablename": "measurements"
+      },
+      {
+        "indexdef": "CREATE UNIQUE INDEX measurements_pkey ON public.measurements USING btree (id, recorded_at)",
+        "indexname": "measurements_pkey",
+        "tablename": "measurements"
+      },
+      {
+        "indexdef": "CREATE INDEX measurements_pond_cycle_idx ON public.measurements USING btree (pond_id, cycle_id)",
+        "indexname": "measurements_pond_cycle_idx",
+        "tablename": "measurements"
+      },
+      {
+        "indexdef": "CREATE INDEX measurements_pond_idx ON public.measurements USING btree (pond_id)",
+        "indexname": "measurements_pond_idx",
+        "tablename": "measurements"
+      },
+      {
+        "indexdef": "CREATE UNIQUE INDEX measurements_pond_parameter_recorded_at_unique ON public.measurements USING btree (pond_id, parameter_code, recorded_at)",
+        "indexname": "measurements_pond_parameter_recorded_at_unique",
+        "tablename": "measurements"
+      },
+      {
+        "indexdef": "CREATE INDEX measurements_pond_recorded_at_id_idx ON public.measurements USING btree (pond_id, recorded_at DESC, id DESC)",
+        "indexname": "measurements_pond_recorded_at_id_idx",
+        "tablename": "measurements"
+      },
+      {
+        "indexdef": "CREATE INDEX measurements_recorded_at_idx ON public.measurements USING btree (recorded_at DESC)",
+        "indexname": "measurements_recorded_at_idx",
+        "tablename": "measurements"
+      },
+      {
+        "indexdef": "CREATE INDEX measurements_source_type_idx ON public.measurements USING btree (source_type)",
+        "indexname": "measurements_source_type_idx",
+        "tablename": "measurements"
+      },
+      {
+        "indexdef": "CREATE INDEX message_sources_analysis_idx ON public.message_sources USING btree (analysis_id)",
+        "indexname": "message_sources_analysis_idx",
+        "tablename": "message_sources"
+      },
+      {
+        "indexdef": "CREATE INDEX message_sources_message_idx ON public.message_sources USING btree (message_id)",
+        "indexname": "message_sources_message_idx",
+        "tablename": "message_sources"
+      },
+      {
+        "indexdef": "CREATE UNIQUE INDEX message_sources_message_key_unique ON public.message_sources USING btree (message_id, source_key)",
+        "indexname": "message_sources_message_key_unique",
+        "tablename": "message_sources"
+      },
+      {
+        "indexdef": "CREATE UNIQUE INDEX message_sources_pkey ON public.message_sources USING btree (id)",
+        "indexname": "message_sources_pkey",
+        "tablename": "message_sources"
+      },
+      {
+        "indexdef": "CREATE INDEX messages_chat_history_idx ON public.messages USING btree (chat_id, created_at, id)",
+        "indexname": "messages_chat_history_idx",
+        "tablename": "messages"
+      },
+      {
+        "indexdef": "CREATE UNIQUE INDEX messages_chat_message_id_unique ON public.messages USING btree (chat_id, message_id)",
+        "indexname": "messages_chat_message_id_unique",
+        "tablename": "messages"
+      },
+      {
+        "indexdef": "CREATE INDEX messages_created_at_idx ON public.messages USING btree (created_at)",
+        "indexname": "messages_created_at_idx",
+        "tablename": "messages"
+      },
+      {
+        "indexdef": "CREATE UNIQUE INDEX messages_pkey ON public.messages USING btree (id)",
+        "indexname": "messages_pkey",
+        "tablename": "messages"
+      },
+      {
+        "indexdef": "CREATE INDEX pond_cycles_date_range_idx ON public.pond_cycles USING btree (pond_id, start_date, end_date)",
+        "indexname": "pond_cycles_date_range_idx",
+        "tablename": "pond_cycles"
+      },
+      {
+        "indexdef": "CREATE INDEX pond_cycles_end_date_idx ON public.pond_cycles USING btree (end_date)",
+        "indexname": "pond_cycles_end_date_idx",
+        "tablename": "pond_cycles"
+      },
+      {
+        "indexdef": "CREATE INDEX pond_cycles_harvest_date_idx ON public.pond_cycles USING btree (harvest_date)",
+        "indexname": "pond_cycles_harvest_date_idx",
+        "tablename": "pond_cycles"
+      },
+      {
+        "indexdef": "CREATE UNIQUE INDEX pond_cycles_id_pond_id_unique ON public.pond_cycles USING btree (id, pond_id)",
+        "indexname": "pond_cycles_id_pond_id_unique",
+        "tablename": "pond_cycles"
+      },
+      {
+        "indexdef": "CREATE UNIQUE INDEX pond_cycles_pkey ON public.pond_cycles USING btree (id)",
+        "indexname": "pond_cycles_pkey",
+        "tablename": "pond_cycles"
+      },
+      {
+        "indexdef": "CREATE INDEX pond_cycles_pond_idx ON public.pond_cycles USING btree (pond_id)",
+        "indexname": "pond_cycles_pond_idx",
+        "tablename": "pond_cycles"
+      },
+      {
+        "indexdef": "CREATE INDEX pond_cycles_start_date_idx ON public.pond_cycles USING btree (start_date)",
+        "indexname": "pond_cycles_start_date_idx",
+        "tablename": "pond_cycles"
+      },
+      {
+        "indexdef": "CREATE INDEX ponds_cycle_idx ON public.ponds USING btree (cycle)",
+        "indexname": "ponds_cycle_idx",
+        "tablename": "ponds"
+      },
+      {
+        "indexdef": "CREATE UNIQUE INDEX ponds_pkey ON public.ponds USING btree (id)",
+        "indexname": "ponds_pkey",
+        "tablename": "ponds"
+      }
+    ],
+    "keyTableColumns": [
+      {
+        "column_name": "id",
+        "data_type": "integer",
+        "is_nullable": "NO",
+        "table_name": "analysis_ai_summaries",
+        "udt_name": "int4"
+      },
+      {
+        "column_name": "analysis_id",
+        "data_type": "integer",
+        "is_nullable": "NO",
+        "table_name": "analysis_ai_summaries",
+        "udt_name": "int4"
+      },
+      {
+        "column_name": "summary",
+        "data_type": "text",
+        "is_nullable": "NO",
+        "table_name": "analysis_ai_summaries",
+        "udt_name": "text"
+      },
+      {
+        "column_name": "created_at",
+        "data_type": "timestamp with time zone",
+        "is_nullable": "NO",
+        "table_name": "analysis_ai_summaries",
+        "udt_name": "timestamptz"
+      },
+      {
+        "column_name": "id",
+        "data_type": "integer",
+        "is_nullable": "NO",
+        "table_name": "analysis_results",
+        "udt_name": "int4"
+      },
+      {
+        "column_name": "pond_id",
+        "data_type": "integer",
+        "is_nullable": "NO",
+        "table_name": "analysis_results",
+        "udt_name": "int4"
+      },
+      {
+        "column_name": "cycle_id",
+        "data_type": "integer",
+        "is_nullable": "YES",
+        "table_name": "analysis_results",
+        "udt_name": "int4"
+      },
+      {
+        "column_name": "start_time",
+        "data_type": "timestamp with time zone",
+        "is_nullable": "NO",
+        "table_name": "analysis_results",
+        "udt_name": "timestamptz"
+      },
+      {
+        "column_name": "end_time",
+        "data_type": "timestamp with time zone",
+        "is_nullable": "NO",
+        "table_name": "analysis_results",
+        "udt_name": "timestamptz"
+      },
+      {
+        "column_name": "final_score",
+        "data_type": "real",
+        "is_nullable": "NO",
+        "table_name": "analysis_results",
+        "udt_name": "float4"
+      },
+      {
+        "column_name": "temperature_score",
+        "data_type": "real",
+        "is_nullable": "NO",
+        "table_name": "analysis_results",
+        "udt_name": "float4"
+      },
+      {
+        "column_name": "ph_score",
+        "data_type": "real",
+        "is_nullable": "NO",
+        "table_name": "analysis_results",
+        "udt_name": "float4"
+      },
+      {
+        "column_name": "salinity_score",
+        "data_type": "real",
+        "is_nullable": "NO",
+        "table_name": "analysis_results",
+        "udt_name": "float4"
+      },
+      {
+        "column_name": "dissolved_oxygen_score",
+        "data_type": "real",
+        "is_nullable": "NO",
+        "table_name": "analysis_results",
+        "udt_name": "float4"
+      },
+      {
+        "column_name": "metadata",
+        "data_type": "jsonb",
+        "is_nullable": "NO",
+        "table_name": "analysis_results",
+        "udt_name": "jsonb"
+      },
+      {
+        "column_name": "created_at",
+        "data_type": "timestamp with time zone",
+        "is_nullable": "NO",
+        "table_name": "analysis_results",
+        "udt_name": "timestamptz"
+      },
+      {
+        "column_name": "id",
+        "data_type": "integer",
+        "is_nullable": "NO",
+        "table_name": "measurements",
+        "udt_name": "int4"
+      },
+      {
+        "column_name": "pond_id",
+        "data_type": "integer",
+        "is_nullable": "NO",
+        "table_name": "measurements",
+        "udt_name": "int4"
+      },
+      {
+        "column_name": "cycle_id",
+        "data_type": "integer",
+        "is_nullable": "NO",
+        "table_name": "measurements",
+        "udt_name": "int4"
+      },
+      {
+        "column_name": "recorded_at",
+        "data_type": "timestamp with time zone",
+        "is_nullable": "NO",
+        "table_name": "measurements",
+        "udt_name": "timestamptz"
+      },
+      {
+        "column_name": "parameter_code",
+        "data_type": "USER-DEFINED",
+        "is_nullable": "NO",
+        "table_name": "measurements",
+        "udt_name": "parameter_code"
+      },
+      {
+        "column_name": "value",
+        "data_type": "real",
+        "is_nullable": "NO",
+        "table_name": "measurements",
+        "udt_name": "float4"
+      },
+      {
+        "column_name": "unit",
+        "data_type": "USER-DEFINED",
+        "is_nullable": "NO",
+        "table_name": "measurements",
+        "udt_name": "unit_code"
+      },
+      {
+        "column_name": "source_type",
+        "data_type": "text",
+        "is_nullable": "NO",
+        "table_name": "measurements",
+        "udt_name": "text"
+      },
+      {
+        "column_name": "source_file",
+        "data_type": "text",
+        "is_nullable": "YES",
+        "table_name": "measurements",
+        "udt_name": "text"
+      },
+      {
+        "column_name": "created_at",
+        "data_type": "timestamp with time zone",
+        "is_nullable": "NO",
+        "table_name": "measurements",
+        "udt_name": "timestamptz"
+      }
+    ],
+    "measurementsDimensions": [
+      {
+        "column_name": "recorded_at",
+        "column_type": "timestamp with time zone",
+        "dimension_number": "1",
+        "dimension_type": "Time",
+        "hypertable_name": "measurements",
+        "hypertable_schema": "public",
+        "integer_interval": null,
+        "time_interval": "7 days"
+      }
+    ],
+    "passed": true,
+    "rowCounts": {
+      "analysis_ai_summaries": 0,
+      "analysis_embeddings": 0,
+      "analysis_results": 0,
+      "chats": 0,
+      "measurements": 0,
+      "message_sources": 0,
+      "messages": 0,
+      "pond_cycles": 0,
+      "ponds": 0
+    },
+    "server": {
+      "currentDatabase": "report_flow_eval",
+      "version": "PostgreSQL 18.4 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit"
+    },
+    "settings": [
+      {
+        "name": "effective_cache_size",
+        "setting": "741888",
+        "source": "configuration file",
+        "unit": "8kB"
+      },
+      {
+        "name": "maintenance_work_mem",
+        "setting": "989283",
+        "source": "configuration file",
+        "unit": "kB"
+      },
+      {
+        "name": "max_connections",
+        "setting": "100",
+        "source": "configuration file",
+        "unit": null
+      },
+      {
+        "name": "max_parallel_workers",
+        "setting": "18",
+        "source": "configuration file",
+        "unit": null
+      },
+      {
+        "name": "max_parallel_workers_per_gather",
+        "setting": "9",
+        "source": "configuration file",
+        "unit": null
+      },
+      {
+        "name": "shared_buffers",
+        "setting": "247296",
+        "source": "configuration file",
+        "unit": "8kB"
+      },
+      {
+        "name": "work_mem",
+        "setting": "3435",
+        "source": "configuration file",
+        "unit": "kB"
+      }
+    ],
+    "tables": [
+      {
+        "name": "analysis_ai_summaries",
+        "present": true
+      },
+      {
+        "name": "analysis_embeddings",
+        "present": true
+      },
+      {
+        "name": "analysis_results",
+        "present": true
+      },
+      {
+        "name": "chats",
+        "present": true
+      },
+      {
+        "name": "measurements",
+        "present": true
+      },
+      {
+        "name": "message_sources",
+        "present": true
+      },
+      {
+        "name": "messages",
+        "present": true
+      },
+      {
+        "name": "pond_cycles",
+        "present": true
+      },
+      {
+        "name": "ponds",
+        "present": true
+      }
+    ],
+    "target": {
+      "database": "report_flow_eval",
+      "host": "localhost",
+      "port": 5432,
+      "sslMode": null
+    }
+  },
+  "databaseInspectionError": null,
+  "passed": true,
+  "runClass": "exploratory",
+  "runId": "20260918-140000Z-a1b2c3-correctness",
+  "schemaVersion": 1,
+  "serviceChecks": {
+    "analysis": {
+      "durationMs": 5.312900000000003,
+      "error": null,
+      "executed": true,
+      "reachable": true,
+      "status": 404,
+      "target": {
+        "baseUrl": "http://localhost:3001",
+        "host": "localhost",
+        "isLoopback": true,
+        "port": 3001,
+        "protocol": "http:"
+      }
+    },
+    "ingest": {
+      "durationMs": 5.1784,
+      "error": null,
+      "executed": true,
+      "reachable": true,
+      "status": 404,
+      "target": {
+        "baseUrl": "http://localhost:3000",
+        "host": "localhost",
+        "isLoopback": true,
+        "port": 3000,
+        "protocol": "http:"
+      }
+    },
+    "passed": true
+  }
+}

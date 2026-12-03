@@ -1,0 +1,91 @@
+{
+  "catalogChecksum": "sha256:8bdfe8167a9766a5cf6f5e12c8fac85f585f93f34196b475570d591d9df36863",
+  "catalogId": "controlled-rag-kb-v1",
+  "contexts": {
+    "ctx:c1:pond-001:7d:p01": {
+      "analysisId": 1,
+      "cycleId": 1,
+      "end": "2026-01-08T00:00:00.000Z",
+      "pondId": 1,
+      "scenarioId": "C1",
+      "sourceKey": "analysis:1",
+      "start": "2026-01-01T00:00:00.000Z"
+    },
+    "ctx:c2:pond-001:7d:p02": {
+      "analysisId": 2,
+      "cycleId": 2,
+      "end": "2026-01-15T00:00:00.000Z",
+      "pondId": 1,
+      "scenarioId": "C2",
+      "sourceKey": "analysis:2",
+      "start": "2026-01-08T00:00:00.000Z"
+    },
+    "ctx:c3-25:pond-001:7d:p03": {
+      "analysisId": 3,
+      "cycleId": 3,
+      "end": "2026-01-22T00:00:00.000Z",
+      "pondId": 1,
+      "scenarioId": "C3-25",
+      "sourceKey": "analysis:3",
+      "start": "2026-01-15T00:00:00.000Z"
+    },
+    "ctx:c3-50:pond-001:7d:p04": {
+      "analysisId": 4,
+      "cycleId": 4,
+      "end": "2026-01-29T00:00:00.000Z",
+      "pondId": 1,
+      "scenarioId": "C3-50",
+      "sourceKey": "analysis:4",
+      "start": "2026-01-22T00:00:00.000Z"
+    },
+    "ctx:c4:pond-001:30d:p09": {
+      "analysisId": 9,
+      "cycleId": 9,
+      "end": "2026-03-31T00:00:00.000Z",
+      "pondId": 1,
+      "scenarioId": "C4",
+      "sourceKey": "analysis:9",
+      "start": "2026-03-01T00:00:00.000Z"
+    },
+    "ctx:c4:pond-001:7d:p05": {
+      "analysisId": 5,
+      "cycleId": 5,
+      "end": "2026-02-08T00:00:00.000Z",
+      "pondId": 1,
+      "scenarioId": "C4",
+      "sourceKey": "analysis:5",
+      "start": "2026-02-01T00:00:00.000Z"
+    },
+    "ctx:c5:pond-001:7d:p06": {
+      "analysisId": 6,
+      "cycleId": 6,
+      "end": "2026-02-15T00:00:00.000Z",
+      "pondId": 1,
+      "scenarioId": "C5",
+      "sourceKey": "analysis:6",
+      "start": "2026-02-08T00:00:00.000Z"
+    },
+    "ctx:c6-a:pond-001:100s:p07": {
+      "analysisId": 7,
+      "cycleId": 7,
+      "end": "2026-02-15T00:01:40.000Z",
+      "pondId": 1,
+      "scenarioId": "C6-A",
+      "sourceKey": "analysis:7",
+      "start": "2026-02-15T00:00:00.000Z"
+    },
+    "ctx:c6-b:pond-001:100s:p08": {
+      "analysisId": 8,
+      "cycleId": 8,
+      "end": "2026-02-16T00:01:40.000Z",
+      "pondId": 1,
+      "scenarioId": "C6-B",
+      "sourceKey": "analysis:8",
+      "start": "2026-02-16T00:00:00.000Z"
+    }
+  },
+  "pondMap": {
+    "1": 1
+  },
+  "schemaVersion": 1
+}

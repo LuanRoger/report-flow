@@ -1,0 +1,360 @@
+{
+  "artifacts": {
+    "immutableStageArtifacts": true,
+    "manifestMayBeFinalizedByAppendingRecordedEvents": true
+  },
+  "database": {
+    "inspectionError": null,
+    "inspectionPassed": true,
+    "target": {
+      "database": "report_flow_eval",
+      "host": "localhost",
+      "port": 5432,
+      "sslMode": null
+    }
+  },
+  "dependencies": {
+    "bunLockChecksum": "sha256:6b4ef84aaa1f294afe3bfcc692b80287ab73011b18cf31b7f0f9b060275c5c99",
+    "packageManager": "bun@1.4.1"
+  },
+  "endedAt": "2026-09-19T13:21:05.318Z",
+  "evaluationContract": {
+    "collection": {
+      "intervalSeconds": 10,
+      "timezone": "UTC",
+      "windowConvention": "[start,end)"
+    },
+    "formulas": {
+      "dissolvedOxygen": "1 + 99 * max(0, 1 - abs(x - 5) / 2)",
+      "gaussian": "1 + 99 * exp(-((x - mu)^2) / (2 * sigma^2))",
+      "pLow": "unfavorableCoveredDuration / coveredDuration",
+      "pondScore": "sum(parameterWeight * parameterTemporalScore)"
+    },
+    "limitations": [
+      "The score is an evaluation model, not a biologically validated shrimp-health index.",
+      "The symmetric dissolved-oxygen function intentionally penalizes values above 5 mg/L.",
+      "The universal threshold and configured weights are tracked model assumptions, not biologically calibrated constants."
+    ],
+    "modelConfigChecksum": "sha256:868bde0d63b1b470f766274534a4ec32bb2fd37156e926d63ea6e8ba3977c91b",
+    "modelVersion": "tcc-frozen-evaluation-v1",
+    "normalization": {
+      "dissolvedOxygen": {
+        "halfWidth": 2,
+        "kind": "symmetricTriangle",
+        "reference": 5
+      },
+      "ph": {
+        "kind": "gaussian",
+        "mu": 8,
+        "sigma": 0.75
+      },
+      "salinity": {
+        "kind": "gaussian",
+        "mu": 20,
+        "sigma": 7.5
+      },
+      "temperature": {
+        "kind": "gaussian",
+        "mu": 30,
+        "sigma": 3
+      }
+    },
+    "temporal": {
+      "defaultMaximumContinuityGapSeconds": 20,
+      "finalScoreAvailabilityRule": "allParametersHaveTemporalScores",
+      "formula": "(durationWeightedMean + (100 - 99 * pLow)) / 2",
+      "minimumCoveragePerParameter": 0.7,
+      "missingDataTreatment": "excludeFromScoreDenominators",
+      "sufficiencyRule": "allParameters",
+      "thresholdComparison": "score < unfavorableThreshold"
+    },
+    "unfavorableThreshold": 50,
+    "weights": {
+      "dissolvedOxygen": 0.33,
+      "ph": 0.22,
+      "salinity": 0.17,
+      "temperature": 0.28
+    }
+  },
+  "events": [
+    {
+      "at": "2026-09-19T13:31:10.698Z",
+      "database": {
+        "database": "report_flow_eval",
+        "host": "localhost",
+        "port": 5432,
+        "sslMode": null
+      },
+      "datasetId": "1-pond-30-days",
+      "destructiveReset": true,
+      "passed": true,
+      "stage": "preload"
+    },
+    {
+      "analysisCount": 9,
+      "at": "2026-09-19T15:25:33.368Z",
+      "catalogChecksum": "sha256:8bdfe8167a9766a5cf6f5e12c8fac85f585f93f34196b475570d591d9df36863",
+      "destructiveReset": true,
+      "embeddingCount": 9,
+      "measurementCount": 2488387,
+      "passed": true,
+      "stage": "prepare-rag"
+    },
+    {
+      "at": "2026-09-19T19:35:09.352Z",
+      "database": {
+        "database": "report_flow_eval",
+        "host": "localhost",
+        "port": 5432,
+        "sslMode": null
+      },
+      "datasetId": "1-pond-30-days",
+      "destructiveReset": true,
+      "passed": true,
+      "stage": "preload"
+    },
+    {
+      "at": "2026-09-19T20:11:33.076Z",
+      "database": {
+        "database": "report_flow_eval",
+        "host": "localhost",
+        "port": 5432,
+        "sslMode": null
+      },
+      "datasetId": "1-pond-30-days",
+      "destructiveReset": true,
+      "passed": true,
+      "stage": "preload"
+    },
+    {
+      "analysisCount": 9,
+      "at": "2026-09-20T11:59:53.986Z",
+      "catalogChecksum": "sha256:8bdfe8167a9766a5cf6f5e12c8fac85f585f93f34196b475570d591d9df36863",
+      "destructiveReset": true,
+      "embeddingCount": 9,
+      "measurementCount": 2488387,
+      "passed": true,
+      "stage": "prepare-rag"
+    },
+    {
+      "analysisCount": 9,
+      "at": "2026-09-20T13:03:57.262Z",
+      "catalogChecksum": "sha256:8bdfe8167a9766a5cf6f5e12c8fac85f585f93f34196b475570d591d9df36863",
+      "destructiveReset": true,
+      "embeddingCount": 9,
+      "measurementCount": 2488387,
+      "passed": true,
+      "stage": "prepare-rag"
+    },
+    {
+      "at": "2026-09-20T17:32:29.504Z",
+      "database": {
+        "database": "postgres",
+        "host": "localhost",
+        "port": 5432,
+        "sslMode": null
+      },
+      "datasetId": "10-ponds-30-days",
+      "destructiveReset": true,
+      "passed": true,
+      "stage": "preload"
+    },
+    {
+      "at": "2026-09-20T18:07:35.727Z",
+      "database": {
+        "database": "postgres",
+        "host": "localhost",
+        "port": 5432,
+        "sslMode": null
+      },
+      "datasetId": "50-ponds-30-days",
+      "destructiveReset": true,
+      "passed": true,
+      "stage": "preload"
+    }
+  ],
+  "generator": {
+    "datasetConfigChecksums": {
+      "1-pond-30-days": "sha256:2e584e03b9d8be99598e52042d37f56c96869dd9ce851c5c8689b980eb1b4d18",
+      "1-pond-7-days": "sha256:ecd0cfe0a141cf860025ee95317f3410c2843ac8aa5f59098ca7818c9d3066a9",
+      "10-ponds-30-days": "sha256:3d5d2bcc906435a4bfded3ec0d03e8aeb380c89213aa741fbabe38c71f4396ab",
+      "10-ponds-7-days": "sha256:d9ff2003fdc1d19d28fb5ca1902b6fc5be543f6fbd12980fcad0d00ff4978cba",
+      "50-ponds-30-days": "sha256:6c22dfff151d9d75e766ffe9381bab4933b39b493caa4556a34130b512b95944",
+      "50-ponds-7-days": "sha256:591b8ee6cca8e091ce02617a6a7705f75d03fc9e10f843a002efb9c99c70d6de"
+    },
+    "scenarioConfigChecksums": {
+      "C1": "sha256:51fc2f06256672c055fe1f0a02ecb6a5e8c4818ad01a75eb82fc438864454c03",
+      "C2": "sha256:d797ac39c3c3f10266aa741068faed66c0bba432aa12f40b0edf8751aef5373d",
+      "C3-25": "sha256:12dd2e1954ac8b88f6a20fce38327e1919e1823dafcd2f6b8662eaf8a3d4b090",
+      "C3-50": "sha256:1e19a91003b80f7ddd62ecc15ea614fc4244f2116102535b57dd176ebae8c79a",
+      "C4": "sha256:58c4a8bc19f8ef45362db10d14103f5f6d02cafc64a0728cef91cb5cb2a46476",
+      "C5": "sha256:2cd52cf522c7d6d183e7dd4d20f314425edb7b8a05452b87f5f3bb948a685ef6",
+      "C6-A": "sha256:b6fe303b95f1ecdf784aef190f34e469a821884e1bfcfb2898697f4946a0d994",
+      "C6-B": "sha256:6828a97a0ac9b5d24b796dd20f65af15a0cf7c95424b55b58cf46c835ed9a8bc"
+    },
+    "seedAlgorithm": "park-miller-48271-v1",
+    "version": "evaluation-seed-v1"
+  },
+  "git": {
+    "commit": "d9f581e759583702b3de405d18a673233a546d16",
+    "diffHash": "sha256:e7c7a7e15ad1a39a20335933909ef97554c321f1383765fb1693242e190991c7",
+    "dirty": true,
+    "status": [
+      "M EVALUATION.md",
+      " M apps/analysis/src/modules/chat/advisor/retrieval.ts",
+      " M apps/analysis/src/modules/chat/advisor/source-context.ts",
+      " M apps/analysis/src/modules/chat/index.ts",
+      " M apps/analysis/src/modules/chat/repository/advisor-analyses.ts",
+      " M apps/analysis/src/modules/chat/schemas/index.ts",
+      " M apps/analysis/src/modules/chat/use-cases/stream-pond-chat-message.ts",
+      " M apps/evaluation/README.md",
+      " M apps/evaluation/k6/README.md",
+      " M apps/evaluation/package.json",
+      " M apps/evaluation/src/cli.ts",
+      " M apps/evaluation/src/rag/retrieval.ts",
+      " M apps/evaluation/src/runtime/artifacts.ts",
+      " M apps/evaluation/src/shared/paths.ts",
+      " M packages/database/drizzle/20260530121311_init/migration.sql",
+      " M packages/database/src/schemas/analysis-embeddings.ts",
+      "?? apps/analysis/src/modules/chat/advisor/retrieval.test.ts",
+      "?? apps/analysis/src/modules/chat/advisor/source-context.test.ts",
+      "?? apps/analysis/src/modules/chat/schemas/index.test.ts",
+      "?? apps/analysis/src/modules/chat/use-cases/retrieve-pond-advisor-sources.ts",
+      "?? apps/evaluation/RUNBOOK.md",
+      "?? apps/evaluation/config/rag/",
+      "?? apps/evaluation/src/commands/capture-rag.ts",
+      "?? apps/evaluation/src/commands/prepare-rag.ts",
+      "?? apps/evaluation/src/k6/",
+      "?? apps/evaluation/src/rag/answer-capture.ts",
+      "?? apps/evaluation/src/rag/capture-validation.ts",
+      "?? apps/evaluation/src/rag/catalog.ts",
+      "?? apps/evaluation/src/rag/controlled-oracle.ts",
+      "?? apps/evaluation/src/rag/embedding.ts",
+      "?? apps/evaluation/src/rag/preparation.ts",
+      "?? apps/evaluation/src/runtime/http-stream.ts",
+      "?? apps/evaluation/tests/k6/",
+      "?? apps/evaluation/tests/rag/capture.test.ts",
+      "?? apps/evaluation/tests/rag/preparation.test.ts",
+      "?? packages/database/compose.yaml"
+    ]
+  },
+  "host": {
+    "architecture": "x64",
+    "cpuModel": "Intel(R) Core(TM) Ultra 5 125H",
+    "disk": {
+      "availableBytes": "178796638208",
+      "blockSizeBytes": "4096",
+      "capacityBytes": "488937353216",
+      "freeBytes": "178796638208",
+      "type": "not-detected"
+    },
+    "logicalCores": 18,
+    "memoryAvailableBytes": 2164535296,
+    "memoryTotalBytes": 16730726400,
+    "operatingSystem": "win32",
+    "operatingSystemRelease": "10.0.26200",
+    "physicalCores": null,
+    "virtualization": "not-detected"
+  },
+  "models": {
+    "analysisEmbedding": {
+      "dimensions": 1024,
+      "model": "text-embedding-3-small"
+    },
+    "analysisSummary": "gpt-4o-mini-2024-07-18",
+    "conversationalRag": "gpt-5.6-luna",
+    "ragPromptChecksum": "sha256:104d74376722c2ca4e66db0775f60b638ddb78ca14eb52f59b02dc9318e2582b"
+  },
+  "networkTopology": {
+    "analysisService": {
+      "baseUrl": "http://localhost:3001",
+      "host": "localhost",
+      "isLoopback": true,
+      "port": 3001,
+      "protocol": "http:"
+    },
+    "database": {
+      "database": "report_flow_eval",
+      "host": "localhost",
+      "port": 5432,
+      "sslMode": null
+    },
+    "description": "Evaluator-to-service and evaluator-to-database topology; external provider path is runtime dependent",
+    "ingestService": {
+      "baseUrl": "http://localhost:3000",
+      "host": "localhost",
+      "isLoopback": true,
+      "port": 3000,
+      "protocol": "http:"
+    },
+    "serviceChecks": {
+      "analysis": {
+        "durationMs": 5.312900000000003,
+        "error": null,
+        "executed": true,
+        "reachable": true,
+        "status": 404,
+        "target": {
+          "baseUrl": "http://localhost:3001",
+          "host": "localhost",
+          "isLoopback": true,
+          "port": 3001,
+          "protocol": "http:"
+        }
+      },
+      "ingest": {
+        "durationMs": 5.1784,
+        "error": null,
+        "executed": true,
+        "reachable": true,
+        "status": 404,
+        "target": {
+          "baseUrl": "http://localhost:3000",
+          "host": "localhost",
+          "isLoopback": true,
+          "port": 3000,
+          "protocol": "http:"
+        }
+      },
+      "passed": true
+    }
+  },
+  "rag": {
+    "filters": [
+      "pondId"
+    ],
+    "minimumSimilarity": 0.5,
+    "recentResultLimit": 2,
+    "reranker": null,
+    "semanticResultLimit": 4,
+    "similarityMetric": "cosine",
+    "topK": 5
+  },
+  "runClass": "exploratory",
+  "runId": "20260918-140000Z-a1b2c3-correctness",
+  "schemaVersion": 1,
+  "sourceFixtures": {
+    "invalidPayloadConfigChecksum": "sha256:c75fbc38261c190c1e6972e097846ca994716d80c2f05c1fb91c06d693ccf9bf"
+  },
+  "startedAt": "2026-09-19T13:21:05.130Z",
+  "status": "preflight-passed",
+  "timingProfiles": {
+    "deterministic": {
+      "embeddingIncluded": false,
+      "persistenceIncluded": true,
+      "serializationIncluded": false,
+      "summaryIncluded": false
+    },
+    "productionDefault": {
+      "embeddingIncluded": true,
+      "persistenceIncluded": true,
+      "serializationIncluded": false,
+      "summaryIncluded": true
+    }
+  },
+  "tools": {
+    "bun": "1.4.2",
+    "k6": "k6.exe v2.2.0 (commit/00a9a1b7f5, go1.26.5, windows/amd64)",
+    "resourceCollector": null
+  }
+}

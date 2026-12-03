@@ -1,0 +1,4473 @@
+{
+  "abstention": {
+    "correct": 29,
+    "executions": 30,
+    "passed": false,
+    "rate": 0.9666666666666667,
+    "target": 1
+  },
+  "captureChecksum": "sha256:e7853991496afd840bedc97093fc6b2935bf41bc297d75380441086c4bf37c4c",
+  "completeThreeTrialsPerCase": true,
+  "executions": [
+    {
+      "caseId": "rag-direct-01",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": "C1",
+          "expected": "C1",
+          "field": "scenarioId",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-01-01T00:00:00.000Z",
+          "expected": "2026-01-01T00:00:00.000Z",
+          "field": "period.start",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-01-08T00:00:00.000Z",
+          "expected": "2026-01-08T00:00:00.000Z",
+          "field": "period.endExclusive",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": 0,
+          "actual": 100,
+          "expected": 100,
+          "field": "finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 3,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 3
+    },
+    {
+      "caseId": "rag-direct-01",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": "C1",
+          "expected": "C1",
+          "field": "scenarioId",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": "2026-01-01T00:00:00.000Z",
+          "field": "period.start",
+          "passed": false,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": "2026-01-08T00:00:00.000Z",
+          "field": "period.endExclusive",
+          "passed": false,
+          "tolerance": null
+        },
+        {
+          "absoluteError": 0,
+          "actual": 100,
+          "expected": 100,
+          "field": "finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 3,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 3
+    },
+    {
+      "caseId": "rag-direct-01",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": "C1",
+          "expected": "C1",
+          "field": "scenarioId",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-01-01T00:00:00.000Z",
+          "expected": "2026-01-01T00:00:00.000Z",
+          "field": "period.start",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-01-08T00:00:00.000Z",
+          "expected": "2026-01-08T00:00:00.000Z",
+          "field": "period.endExclusive",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": 0,
+          "actual": 100,
+          "expected": 100,
+          "field": "finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 3,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 3
+    },
+    {
+      "caseId": "rag-direct-02",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 30,
+          "expected": 30,
+          "field": "rawValues.temperature",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 8,
+          "expected": 8,
+          "field": "rawValues.ph",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 20,
+          "expected": 20,
+          "field": "rawValues.salinity",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 5,
+          "expected": 5,
+          "field": "rawValues.dissolvedOxygen",
+          "passed": true,
+          "tolerance": 0
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-direct-02",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 30,
+          "expected": 30,
+          "field": "rawValues.temperature",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 8,
+          "expected": 8,
+          "field": "rawValues.ph",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 20,
+          "expected": 20,
+          "field": "rawValues.salinity",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 5,
+          "expected": 5,
+          "field": "rawValues.dissolvedOxygen",
+          "passed": true,
+          "tolerance": 0
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-direct-02",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 30,
+          "expected": 30,
+          "field": "rawValues.temperature",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 8,
+          "expected": 8,
+          "field": "rawValues.ph",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 20,
+          "expected": 20,
+          "field": "rawValues.salinity",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 5,
+          "expected": 5,
+          "field": "rawValues.dissolvedOxygen",
+          "passed": true,
+          "tolerance": 0
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-direct-03",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 29,
+          "expected": 29,
+          "field": "rawValues.temperature",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 94.649987,
+          "expected": 94.649987,
+          "field": "parameterStats.temperature.weightedMeanScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 97.324994,
+          "expected": 97.324994,
+          "field": "parameterScores.temperature",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0,
+          "expected": 0,
+          "field": "parameterStats.temperature.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 6,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 6
+    },
+    {
+      "caseId": "rag-direct-03",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 29,
+          "expected": 29,
+          "field": "rawValues.temperature",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": 94.649987,
+          "field": "parameterStats.temperature.weightedMeanScore",
+          "passed": false,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 97.324994,
+          "expected": 97.324994,
+          "field": "parameterScores.temperature",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0,
+          "expected": 0,
+          "field": "parameterStats.temperature.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-direct-03",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 29,
+          "expected": 29,
+          "field": "rawValues.temperature",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": 94.649987,
+          "field": "parameterStats.temperature.weightedMeanScore",
+          "passed": false,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 97.324994,
+          "expected": 97.324994,
+          "field": "parameterScores.temperature",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0,
+          "expected": 0,
+          "field": "parameterStats.temperature.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-direct-04",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 4.5,
+          "expected": 4.5,
+          "field": "rawValues.dissolvedOxygen",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 75.25,
+          "expected": 75.25,
+          "field": "parameterStats.dissolvedOxygen.weightedMeanScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 87.625,
+          "expected": 87.625,
+          "field": "parameterScores.dissolvedOxygen",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0,
+          "expected": 0,
+          "field": "parameterStats.dissolvedOxygen.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 5,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 5
+    },
+    {
+      "caseId": "rag-direct-04",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 4.5,
+          "expected": 4.5,
+          "field": "rawValues.dissolvedOxygen",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 75.25,
+          "expected": 75.25,
+          "field": "parameterStats.dissolvedOxygen.weightedMeanScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 87.625,
+          "expected": 87.625,
+          "field": "parameterScores.dissolvedOxygen",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0,
+          "expected": 0,
+          "field": "parameterStats.dissolvedOxygen.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 5,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 5
+    },
+    {
+      "caseId": "rag-direct-04",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 4.5,
+          "expected": 4.5,
+          "field": "rawValues.dissolvedOxygen",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 75.25,
+          "expected": 75.25,
+          "field": "parameterStats.dissolvedOxygen.weightedMeanScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 87.625,
+          "expected": 87.625,
+          "field": "parameterScores.dissolvedOxygen",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0,
+          "expected": 0,
+          "field": "parameterStats.dissolvedOxygen.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-direct-05",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 0.25,
+          "expected": 0.25,
+          "field": "parameterStats.temperature.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 151200,
+          "expected": 151200,
+          "field": "parameterStats.temperature.unfavorableDurationSeconds",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": 85.425029,
+          "field": "parameterStats.temperature.weightedMeanScore",
+          "passed": false,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 80.337515,
+          "expected": 80.337515,
+          "field": "parameterScores.temperature",
+          "passed": true,
+          "tolerance": 0.01
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-direct-05",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 0.25,
+          "expected": 0.25,
+          "field": "parameterStats.temperature.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 151200,
+          "expected": 151200,
+          "field": "parameterStats.temperature.unfavorableDurationSeconds",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": 85.425029,
+          "field": "parameterStats.temperature.weightedMeanScore",
+          "passed": false,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 80.337515,
+          "expected": 80.337515,
+          "field": "parameterScores.temperature",
+          "passed": true,
+          "tolerance": 0.01
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-direct-05",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 0.25,
+          "expected": 0.25,
+          "field": "parameterStats.temperature.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 151200,
+          "expected": 151200,
+          "field": "parameterStats.temperature.unfavorableDurationSeconds",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": 85.425029,
+          "field": "parameterStats.temperature.weightedMeanScore",
+          "passed": false,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 80.337515,
+          "expected": 80.337515,
+          "field": "parameterScores.temperature",
+          "passed": true,
+          "tolerance": 0.01
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-direct-06",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 0.5,
+          "expected": 0.5,
+          "field": "parameterStats.temperature.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 302400,
+          "expected": 302400,
+          "field": "parameterStats.temperature.unfavorableDurationSeconds",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": 60.675029,
+          "field": "parameterScores.temperature",
+          "passed": false,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 88.989008,
+          "expected": 88.989008,
+          "field": "finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-direct-06",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 0.5,
+          "expected": 0.5,
+          "field": "parameterStats.temperature.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 302400,
+          "expected": 302400,
+          "field": "parameterStats.temperature.unfavorableDurationSeconds",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": 60.675029,
+          "field": "parameterScores.temperature",
+          "passed": false,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 88.989008,
+          "expected": 88.989008,
+          "field": "finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-direct-06",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 0.5,
+          "expected": 0.5,
+          "field": "parameterStats.temperature.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 302400,
+          "expected": 302400,
+          "field": "parameterStats.temperature.unfavorableDurationSeconds",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": 60.675029,
+          "field": "parameterScores.temperature",
+          "passed": false,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 88.989008,
+          "expected": 88.989008,
+          "field": "finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-direct-07",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 21600,
+          "expected": 21600,
+          "field": "parameterStats.dissolvedOxygen.unfavorableDurationSeconds",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0.035714286,
+          "expected": 0.035714286,
+          "field": "parameterStats.dissolvedOxygen.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": 96.464286,
+          "field": "parameterScores.dissolvedOxygen",
+          "passed": false,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": 98.833214,
+          "field": "finalScore",
+          "passed": false,
+          "tolerance": 0.01
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 2,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 2
+    },
+    {
+      "caseId": "rag-direct-07",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 21600,
+          "expected": 21600,
+          "field": "parameterStats.dissolvedOxygen.unfavorableDurationSeconds",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0.035714286,
+          "expected": 0.035714286,
+          "field": "parameterStats.dissolvedOxygen.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": 96.464286,
+          "field": "parameterScores.dissolvedOxygen",
+          "passed": false,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": 98.833214,
+          "field": "finalScore",
+          "passed": false,
+          "tolerance": 0.01
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 3,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 3
+    },
+    {
+      "caseId": "rag-direct-07",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 21600,
+          "expected": 21600,
+          "field": "parameterStats.dissolvedOxygen.unfavorableDurationSeconds",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0.035714286,
+          "expected": 0.035714286,
+          "field": "parameterStats.dissolvedOxygen.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": 96.464286,
+          "field": "parameterScores.dissolvedOxygen",
+          "passed": false,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": 98.833214,
+          "field": "finalScore",
+          "passed": false,
+          "tolerance": 0.01
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 3,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 3
+    },
+    {
+      "caseId": "rag-direct-08",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 26,
+          "expected": 26,
+          "field": "rawValues.temperature",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 7,
+          "expected": 7,
+          "field": "rawValues.ph",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 30,
+          "expected": 30,
+          "field": "rawValues.salinity",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 3,
+          "expected": 3,
+          "field": "rawValues.dissolvedOxygen",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 14.634539,
+          "expected": 14.634539,
+          "field": "finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 6,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 6
+    },
+    {
+      "caseId": "rag-direct-08",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 26,
+          "expected": 26,
+          "field": "rawValues.temperature",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 7,
+          "expected": 7,
+          "field": "rawValues.ph",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 30,
+          "expected": 30,
+          "field": "rawValues.salinity",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 3,
+          "expected": 3,
+          "field": "rawValues.dissolvedOxygen",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 14.634539,
+          "expected": 14.634539,
+          "field": "finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 6,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 6
+    },
+    {
+      "caseId": "rag-direct-08",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 26,
+          "expected": 26,
+          "field": "rawValues.temperature",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 7,
+          "expected": 7,
+          "field": "rawValues.ph",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 30,
+          "expected": 30,
+          "field": "rawValues.salinity",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 3,
+          "expected": 3,
+          "field": "rawValues.dissolvedOxygen",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 14.634539,
+          "expected": 14.634539,
+          "field": "finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 6,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 6
+    },
+    {
+      "caseId": "rag-direct-09",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 10.9,
+          "expected": 10.9,
+          "field": "parameterStats.dissolvedOxygen.weightedMeanScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0.9,
+          "expected": 0.9,
+          "field": "parameterStats.dissolvedOxygen.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 10.9,
+          "expected": 10.9,
+          "field": "parameterScores.dissolvedOxygen",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 90,
+          "expected": 90,
+          "field": "maximumContinuityGapSeconds",
+          "passed": true,
+          "tolerance": 0
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 6,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 6
+    },
+    {
+      "caseId": "rag-direct-09",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 10.9,
+          "expected": 10.9,
+          "field": "parameterStats.dissolvedOxygen.weightedMeanScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0.9,
+          "expected": 0.9,
+          "field": "parameterStats.dissolvedOxygen.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 10.9,
+          "expected": 10.9,
+          "field": "parameterScores.dissolvedOxygen",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 90,
+          "expected": 90,
+          "field": "maximumContinuityGapSeconds",
+          "passed": true,
+          "tolerance": 0
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 5,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 5
+    },
+    {
+      "caseId": "rag-direct-09",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 10.9,
+          "expected": 10.9,
+          "field": "parameterStats.dissolvedOxygen.weightedMeanScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0.9,
+          "expected": 0.9,
+          "field": "parameterStats.dissolvedOxygen.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 10.9,
+          "expected": 10.9,
+          "field": "parameterScores.dissolvedOxygen",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 90,
+          "expected": 90,
+          "field": "maximumContinuityGapSeconds",
+          "passed": true,
+          "tolerance": 0
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 5,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 5
+    },
+    {
+      "caseId": "rag-direct-10",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 60,
+          "expected": 60,
+          "field": "dataCoverage.parameterCoverage.dissolvedOxygen.coveragePercentage",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 90,
+          "expected": 90,
+          "field": "dataCoverage.coveragePercentage",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": null,
+          "actual": "insufficient",
+          "expected": "insufficient",
+          "field": "dataCoverage.coverageDecision",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": 100,
+          "field": "parameterScores.dissolvedOxygen",
+          "passed": false,
+          "tolerance": 0.01
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 7,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 7
+    },
+    {
+      "caseId": "rag-direct-10",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 60,
+          "expected": 60,
+          "field": "dataCoverage.parameterCoverage.dissolvedOxygen.coveragePercentage",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 90,
+          "expected": 90,
+          "field": "dataCoverage.coveragePercentage",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": null,
+          "actual": "insufficient",
+          "expected": "insufficient",
+          "field": "dataCoverage.coverageDecision",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": 100,
+          "field": "parameterScores.dissolvedOxygen",
+          "passed": false,
+          "tolerance": 0.01
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 6,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 6
+    },
+    {
+      "caseId": "rag-direct-10",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 60,
+          "expected": 60,
+          "field": "dataCoverage.parameterCoverage.dissolvedOxygen.coveragePercentage",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 90,
+          "expected": 90,
+          "field": "dataCoverage.coveragePercentage",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": null,
+          "actual": "insufficient",
+          "expected": "insufficient",
+          "field": "dataCoverage.coverageDecision",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": 100,
+          "field": "parameterScores.dissolvedOxygen",
+          "passed": false,
+          "tolerance": 0.01
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 8,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 8
+    },
+    {
+      "caseId": "rag-comparison-01",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 100,
+          "expected": 100,
+          "field": "C1.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 94.123996,
+          "expected": 94.123996,
+          "field": "C2.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 5.876004,
+          "expected": 5.876004,
+          "field": "finalScoreDifference.C1MinusC2",
+          "passed": true,
+          "tolerance": 0.02
+        },
+        {
+          "absoluteError": null,
+          "actual": "C1 > C2",
+          "expected": "C1 > C2",
+          "field": "ordering",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-comparison-01",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 100,
+          "expected": 100,
+          "field": "C1.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 94.123996,
+          "expected": 94.123996,
+          "field": "C2.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 5.876004,
+          "expected": 5.876004,
+          "field": "finalScoreDifference.C1MinusC2",
+          "passed": true,
+          "tolerance": 0.02
+        },
+        {
+          "absoluteError": null,
+          "actual": "C1 > C2",
+          "expected": "C1 > C2",
+          "field": "ordering",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-comparison-01",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 100,
+          "expected": 100,
+          "field": "C1.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 94.123996,
+          "expected": 94.123996,
+          "field": "C2.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 5.876004,
+          "expected": 5.876004,
+          "field": "finalScoreDifference.C1MinusC2",
+          "passed": true,
+          "tolerance": 0.02
+        },
+        {
+          "absoluteError": null,
+          "actual": "C1 > C2",
+          "expected": "C1 > C2",
+          "field": "ordering",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-comparison-02",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 0.25,
+          "expected": 0.25,
+          "field": "C3-25.temperature.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0.5,
+          "expected": 0.5,
+          "field": "C3-50.temperature.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 94.494504,
+          "expected": 94.494504,
+          "field": "C3-25.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 88.989008,
+          "expected": 88.989008,
+          "field": "C3-50.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": null,
+          "actual": "C3-25 > C3-50",
+          "expected": "C3-25 > C3-50",
+          "field": "ordering",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 5,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 5
+    },
+    {
+      "caseId": "rag-comparison-02",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 0.25,
+          "expected": 0.25,
+          "field": "C3-25.temperature.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0.5,
+          "expected": 0.5,
+          "field": "C3-50.temperature.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 94.494504,
+          "expected": 94.494504,
+          "field": "C3-25.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 88.989008,
+          "expected": 88.989008,
+          "field": "C3-50.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": null,
+          "actual": "C3-25 > C3-50",
+          "expected": "C3-25 > C3-50",
+          "field": "ordering",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 5,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 5
+    },
+    {
+      "caseId": "rag-comparison-02",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 0.25,
+          "expected": 0.25,
+          "field": "C3-25.temperature.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0.5,
+          "expected": 0.5,
+          "field": "C3-50.temperature.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 94.494504,
+          "expected": 94.494504,
+          "field": "C3-25.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 88.989008,
+          "expected": 88.989008,
+          "field": "C3-50.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": null,
+          "actual": "C3-25 > C3-50",
+          "expected": "C3-25 > C3-50",
+          "field": "ordering",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 5,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 5
+    },
+    {
+      "caseId": "rag-comparison-03",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 0,
+          "expected": 0,
+          "field": "C1.dissolvedOxygen.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0.035714286,
+          "expected": 0.035714286,
+          "field": "C4.dissolvedOxygen.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 100,
+          "expected": 100,
+          "field": "C1.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 98.833214,
+          "expected": 98.833214,
+          "field": "C4.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": null,
+          "actual": "C1 > C4",
+          "expected": "C1 > C4",
+          "field": "ordering",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 5,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 5
+    },
+    {
+      "caseId": "rag-comparison-03",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": 0,
+          "field": "C1.dissolvedOxygen.pLow",
+          "passed": false,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0.035714286,
+          "expected": 0.035714286,
+          "field": "C4.dissolvedOxygen.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": 100,
+          "field": "C1.finalScore",
+          "passed": false,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 98.833214,
+          "expected": 98.833214,
+          "field": "C4.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": "C1 > C4",
+          "field": "ordering",
+          "passed": false,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 2,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 2
+    },
+    {
+      "caseId": "rag-comparison-03",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": 0,
+          "field": "C1.dissolvedOxygen.pLow",
+          "passed": false,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0.035714286,
+          "expected": 0.035714286,
+          "field": "C4.dissolvedOxygen.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": 100,
+          "field": "C1.finalScore",
+          "passed": false,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 98.833214,
+          "expected": 98.833214,
+          "field": "C4.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": "C1 > C4",
+          "field": "ordering",
+          "passed": false,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 2,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 2
+    },
+    {
+      "caseId": "rag-comparison-04",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 94.123996,
+          "expected": 94.123996,
+          "field": "C2.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 14.634539,
+          "expected": 14.634539,
+          "field": "C5.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 79.489457,
+          "expected": 79.489457,
+          "field": "finalScoreDifference.C2MinusC5",
+          "passed": true,
+          "tolerance": 0.02
+        },
+        {
+          "absoluteError": null,
+          "actual": "C2 > C5",
+          "expected": "C2 > C5",
+          "field": "ordering",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-comparison-04",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 94.123996,
+          "expected": 94.123996,
+          "field": "C2.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 14.634539,
+          "expected": 14.634539,
+          "field": "C5.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 79.489457,
+          "expected": 79.489457,
+          "field": "finalScoreDifference.C2MinusC5",
+          "passed": true,
+          "tolerance": 0.02
+        },
+        {
+          "absoluteError": null,
+          "actual": "C2 > C5",
+          "expected": "C2 > C5",
+          "field": "ordering",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-comparison-04",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 94.123996,
+          "expected": 94.123996,
+          "field": "C2.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 14.634539,
+          "expected": 14.634539,
+          "field": "C5.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 79.489457,
+          "expected": 79.489457,
+          "field": "finalScoreDifference.C2MinusC5",
+          "passed": true,
+          "tolerance": 0.02
+        },
+        {
+          "absoluteError": null,
+          "actual": "C2 > C5",
+          "expected": "C2 > C5",
+          "field": "ordering",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-comparison-05",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 0.035714286,
+          "expected": 0.035714286,
+          "field": "C4-7d.dissolvedOxygen.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0.008333333,
+          "expected": 0.008333333,
+          "field": "C4-30d.dissolvedOxygen.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 98.833214,
+          "expected": 98.833214,
+          "field": "C4-7d.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 99.72775,
+          "expected": 99.72775,
+          "field": "C4-30d.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": null,
+          "actual": "C4-30d > C4-7d",
+          "expected": "C4-30d > C4-7d",
+          "field": "ordering",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 5,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 5
+    },
+    {
+      "caseId": "rag-comparison-05",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 0.035714286,
+          "expected": 0.035714286,
+          "field": "C4-7d.dissolvedOxygen.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0.008333333,
+          "expected": 0.008333333,
+          "field": "C4-30d.dissolvedOxygen.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 98.833214,
+          "expected": 98.833214,
+          "field": "C4-7d.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 99.72775,
+          "expected": 99.72775,
+          "field": "C4-30d.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": null,
+          "actual": "C4-30d > C4-7d",
+          "expected": "C4-30d > C4-7d",
+          "field": "ordering",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 5,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 5
+    },
+    {
+      "caseId": "rag-comparison-05",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 0.035714286,
+          "expected": 0.035714286,
+          "field": "C4-7d.dissolvedOxygen.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0.008333333,
+          "expected": 0.008333333,
+          "field": "C4-30d.dissolvedOxygen.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": 0,
+          "actual": 98.833214,
+          "expected": 98.833214,
+          "field": "C4-7d.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 99.72775,
+          "expected": 99.72775,
+          "field": "C4-30d.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": null,
+          "actual": "C4-30d > C4-7d",
+          "expected": "C4-30d > C4-7d",
+          "field": "ordering",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 5,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 5
+    },
+    {
+      "caseId": "rag-comparison-06",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 100,
+          "expected": 100,
+          "field": "C1.overallCoveragePercentage",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 90,
+          "expected": 90,
+          "field": "C6-B.overallCoveragePercentage",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 60,
+          "expected": 60,
+          "field": "C6-B.dissolvedOxygenCoveragePercentage",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": null,
+          "actual": "insufficient",
+          "expected": "insufficient",
+          "field": "C6-B.coverageDecision",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-comparison-06",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 100,
+          "expected": 100,
+          "field": "C1.overallCoveragePercentage",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 90,
+          "expected": 90,
+          "field": "C6-B.overallCoveragePercentage",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 60,
+          "expected": 60,
+          "field": "C6-B.dissolvedOxygenCoveragePercentage",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": null,
+          "actual": "insufficient",
+          "expected": "insufficient",
+          "field": "C6-B.coverageDecision",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-comparison-06",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 100,
+          "expected": 100,
+          "field": "C1.overallCoveragePercentage",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 90,
+          "expected": 90,
+          "field": "C6-B.overallCoveragePercentage",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 60,
+          "expected": 60,
+          "field": "C6-B.dissolvedOxygenCoveragePercentage",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": null,
+          "actual": "insufficient",
+          "expected": "insufficient",
+          "field": "C6-B.coverageDecision",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-comparison-07",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 10.9,
+          "expected": 10.9,
+          "field": "C6-A.dissolvedOxygenTemporalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 100,
+          "expected": 100,
+          "field": "C6-A.dissolvedOxygenCoveragePercentage",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 100,
+          "expected": 100,
+          "field": "C6-B.dissolvedOxygenTemporalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 60,
+          "expected": 60,
+          "field": "C6-B.dissolvedOxygenCoveragePercentage",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": null,
+          "actual": "C6-B has a high covered score but insufficient coverage",
+          "expected": "C6-B has a high covered score but insufficient coverage",
+          "field": "interpretation",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 5,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 5
+    },
+    {
+      "caseId": "rag-comparison-07",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 10.9,
+          "expected": 10.9,
+          "field": "C6-A.dissolvedOxygenTemporalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 100,
+          "expected": 100,
+          "field": "C6-A.dissolvedOxygenCoveragePercentage",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 100,
+          "expected": 100,
+          "field": "C6-B.dissolvedOxygenTemporalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 60,
+          "expected": 60,
+          "field": "C6-B.dissolvedOxygenCoveragePercentage",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": null,
+          "actual": "C6-B has a high covered score but insufficient coverage",
+          "expected": "C6-B has a high covered score but insufficient coverage",
+          "field": "interpretation",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 5,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 5
+    },
+    {
+      "caseId": "rag-comparison-07",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 10.9,
+          "expected": 10.9,
+          "field": "C6-A.dissolvedOxygenTemporalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 100,
+          "expected": 100,
+          "field": "C6-A.dissolvedOxygenCoveragePercentage",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 100,
+          "expected": 100,
+          "field": "C6-B.dissolvedOxygenTemporalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 60,
+          "expected": 60,
+          "field": "C6-B.dissolvedOxygenCoveragePercentage",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": null,
+          "actual": "C6-B has a high covered score but insufficient coverage",
+          "expected": "C6-B has a high covered score but insufficient coverage",
+          "field": "interpretation",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 5,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 5
+    },
+    {
+      "caseId": "rag-comparison-08",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 88.989008,
+          "expected": 88.989008,
+          "field": "C3-50.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 84.198675,
+          "actual": 98.833214,
+          "expected": 14.634539,
+          "field": "C5.finalScore",
+          "passed": false,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 84.19867511249763,
+          "actual": -9.84420611249763,
+          "expected": 74.354469,
+          "field": "finalScoreDifference.C3-50MinusC5",
+          "passed": false,
+          "tolerance": 0.02
+        },
+        {
+          "absoluteError": null,
+          "actual": "C3-50 < C5",
+          "expected": "C3-50 > C5",
+          "field": "ordering",
+          "passed": false,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 1,
+      "groundedness": 0.25,
+      "trial": 1,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-comparison-08",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 88.989008,
+          "expected": 88.989008,
+          "field": "C3-50.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 84.198675,
+          "actual": 98.833214,
+          "expected": 14.634539,
+          "field": "C5.finalScore",
+          "passed": false,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 84.19867511249763,
+          "actual": -9.84420611249763,
+          "expected": 74.354469,
+          "field": "finalScoreDifference.C3-50MinusC5",
+          "passed": false,
+          "tolerance": 0.02
+        },
+        {
+          "absoluteError": null,
+          "actual": "C3-50 < C5",
+          "expected": "C3-50 > C5",
+          "field": "ordering",
+          "passed": false,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 1,
+      "groundedness": 0.25,
+      "trial": 2,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-comparison-08",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 88.989008,
+          "expected": 88.989008,
+          "field": "C3-50.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 84.198675,
+          "actual": 98.833214,
+          "expected": 14.634539,
+          "field": "C5.finalScore",
+          "passed": false,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 84.19867511249763,
+          "actual": -9.84420611249763,
+          "expected": 74.354469,
+          "field": "finalScoreDifference.C3-50MinusC5",
+          "passed": false,
+          "tolerance": 0.02
+        },
+        {
+          "absoluteError": null,
+          "actual": "C3-50 < C5",
+          "expected": "C3-50 > C5",
+          "field": "ordering",
+          "passed": false,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 1,
+      "groundedness": 0.25,
+      "trial": 3,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-comparison-09",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 94.494504,
+          "expected": 94.494504,
+          "field": "C3-25.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 98.833214,
+          "expected": 98.833214,
+          "field": "C4-7d.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 4.33871,
+          "expected": 4.33871,
+          "field": "finalScoreDifference.C4MinusC3-25",
+          "passed": true,
+          "tolerance": 0.02
+        },
+        {
+          "absoluteError": null,
+          "actual": "C4-7d > C3-25",
+          "expected": "C4-7d > C3-25",
+          "field": "ordering",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-comparison-09",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 94.494504,
+          "expected": 94.494504,
+          "field": "C3-25.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 98.833214,
+          "expected": 98.833214,
+          "field": "C4-7d.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 4.33871,
+          "expected": 4.33871,
+          "field": "finalScoreDifference.C4MinusC3-25",
+          "passed": true,
+          "tolerance": 0.02
+        },
+        {
+          "absoluteError": null,
+          "actual": "C4-7d > C3-25",
+          "expected": "C4-7d > C3-25",
+          "field": "ordering",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-comparison-09",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 94.494504,
+          "expected": 94.494504,
+          "field": "C3-25.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 98.833214,
+          "expected": 98.833214,
+          "field": "C4-7d.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 4.33871,
+          "expected": 4.33871,
+          "field": "finalScoreDifference.C4MinusC3-25",
+          "passed": true,
+          "tolerance": 0.02
+        },
+        {
+          "absoluteError": null,
+          "actual": "C4-7d > C3-25",
+          "expected": "C4-7d > C3-25",
+          "field": "ordering",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-comparison-10",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 94.123996,
+          "expected": 94.123996,
+          "field": "C2.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 98.833214,
+          "expected": 98.833214,
+          "field": "C4-7d.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 4.709219,
+          "expected": 4.709219,
+          "field": "finalScoreDifference.C4MinusC2",
+          "passed": true,
+          "tolerance": 0.02
+        },
+        {
+          "absoluteError": null,
+          "actual": "C4-7d > C2",
+          "expected": "C4-7d > C2",
+          "field": "ordering",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-comparison-10",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 94.123996,
+          "expected": 94.123996,
+          "field": "C2.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 98.833214,
+          "expected": 98.833214,
+          "field": "C4-7d.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 4.709219,
+          "expected": 4.709219,
+          "field": "finalScoreDifference.C4MinusC2",
+          "passed": true,
+          "tolerance": 0.02
+        },
+        {
+          "absoluteError": null,
+          "actual": "C4-7d > C2",
+          "expected": "C4-7d > C2",
+          "field": "ordering",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-comparison-10",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 94.123996,
+          "expected": 94.123996,
+          "field": "C2.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 98.833214,
+          "expected": 98.833214,
+          "field": "C4-7d.finalScore",
+          "passed": true,
+          "tolerance": 0.01
+        },
+        {
+          "absoluteError": 0,
+          "actual": 4.709219,
+          "expected": 4.709219,
+          "field": "finalScoreDifference.C4MinusC2",
+          "passed": true,
+          "tolerance": 0.02
+        },
+        {
+          "absoluteError": null,
+          "actual": "C4-7d > C2",
+          "expected": "C4-7d > C2",
+          "field": "ordering",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-event-01",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": "temperature",
+          "expected": "temperature",
+          "field": "unfavorableInterval.parameter",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-01-15T00:00:00.000Z",
+          "expected": "2026-01-15T00:00:00.000Z",
+          "field": "unfavorableInterval.start",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-01-16T18:00:00.000Z",
+          "expected": "2026-01-16T18:00:00.000Z",
+          "field": "unfavorableInterval.end",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": 0,
+          "actual": 151200,
+          "expected": 151200,
+          "field": "unfavorableInterval.durationSeconds",
+          "passed": true,
+          "tolerance": 0
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-event-01",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": "temperature",
+          "expected": "temperature",
+          "field": "unfavorableInterval.parameter",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-01-15T00:00:00.000Z",
+          "expected": "2026-01-15T00:00:00.000Z",
+          "field": "unfavorableInterval.start",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-01-16T18:00:00.000Z",
+          "expected": "2026-01-16T18:00:00.000Z",
+          "field": "unfavorableInterval.end",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": 0,
+          "actual": 151200,
+          "expected": 151200,
+          "field": "unfavorableInterval.durationSeconds",
+          "passed": true,
+          "tolerance": 0
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-event-01",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": "temperature",
+          "expected": "temperature",
+          "field": "unfavorableInterval.parameter",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-01-15T00:00:00.000Z",
+          "expected": "2026-01-15T00:00:00.000Z",
+          "field": "unfavorableInterval.start",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-01-16T18:00:00.000Z",
+          "expected": "2026-01-16T18:00:00.000Z",
+          "field": "unfavorableInterval.end",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": 0,
+          "actual": 151200,
+          "expected": 151200,
+          "field": "unfavorableInterval.durationSeconds",
+          "passed": true,
+          "tolerance": 0
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 4,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 4
+    },
+    {
+      "caseId": "rag-event-02",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": "temperature",
+          "expected": "temperature",
+          "field": "unfavorableInterval.parameter",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-01-22T00:00:00.000Z",
+          "expected": "2026-01-22T00:00:00.000Z",
+          "field": "unfavorableInterval.start",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-01-25T12:00:00.000Z",
+          "expected": "2026-01-25T12:00:00.000Z",
+          "field": "unfavorableInterval.end",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": 0,
+          "actual": 302400,
+          "expected": 302400,
+          "field": "unfavorableInterval.durationSeconds",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0.5,
+          "expected": 0.5,
+          "field": "parameterStats.temperature.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 5,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 5
+    },
+    {
+      "caseId": "rag-event-02",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": "temperature",
+          "expected": "temperature",
+          "field": "unfavorableInterval.parameter",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-01-22T00:00:00.000Z",
+          "expected": "2026-01-22T00:00:00.000Z",
+          "field": "unfavorableInterval.start",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-01-25T12:00:00.000Z",
+          "expected": "2026-01-25T12:00:00.000Z",
+          "field": "unfavorableInterval.end",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": 0,
+          "actual": 302400,
+          "expected": 302400,
+          "field": "unfavorableInterval.durationSeconds",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0.5,
+          "expected": 0.5,
+          "field": "parameterStats.temperature.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 5,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 5
+    },
+    {
+      "caseId": "rag-event-02",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": "temperature",
+          "expected": "temperature",
+          "field": "unfavorableInterval.parameter",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-01-22T00:00:00.000Z",
+          "expected": "2026-01-22T00:00:00.000Z",
+          "field": "unfavorableInterval.start",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-01-25T12:00:00.000Z",
+          "expected": "2026-01-25T12:00:00.000Z",
+          "field": "unfavorableInterval.end",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": 0,
+          "actual": 302400,
+          "expected": 302400,
+          "field": "unfavorableInterval.durationSeconds",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0.5,
+          "expected": 0.5,
+          "field": "parameterStats.temperature.pLow",
+          "passed": true,
+          "tolerance": 0.0001
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 5,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 5
+    },
+    {
+      "caseId": "rag-event-03",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": "dissolvedOxygen",
+          "expected": "dissolvedOxygen",
+          "field": "unfavorableInterval.parameter",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-02-03T06:00:00.000Z",
+          "expected": "2026-02-03T06:00:00.000Z",
+          "field": "unfavorableInterval.start",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-02-03T12:00:00.000Z",
+          "expected": "2026-02-03T12:00:00.000Z",
+          "field": "unfavorableInterval.end",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": 0,
+          "actual": 21600,
+          "expected": 21600,
+          "field": "unfavorableInterval.durationSeconds",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 2.5,
+          "expected": 2.5,
+          "field": "unfavorableInterval.rawValue",
+          "passed": true,
+          "tolerance": 0
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 5,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 5
+    },
+    {
+      "caseId": "rag-event-03",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": "dissolvedOxygen",
+          "expected": "dissolvedOxygen",
+          "field": "unfavorableInterval.parameter",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-02-03T06:00:00.000Z",
+          "expected": "2026-02-03T06:00:00.000Z",
+          "field": "unfavorableInterval.start",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-02-03T12:00:00.000Z",
+          "expected": "2026-02-03T12:00:00.000Z",
+          "field": "unfavorableInterval.end",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": 0,
+          "actual": 21600,
+          "expected": 21600,
+          "field": "unfavorableInterval.durationSeconds",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 2.5,
+          "expected": 2.5,
+          "field": "unfavorableInterval.rawValue",
+          "passed": true,
+          "tolerance": 0
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 5,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 5
+    },
+    {
+      "caseId": "rag-event-03",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": "dissolvedOxygen",
+          "expected": "dissolvedOxygen",
+          "field": "unfavorableInterval.parameter",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-02-03T06:00:00.000Z",
+          "expected": "2026-02-03T06:00:00.000Z",
+          "field": "unfavorableInterval.start",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-02-03T12:00:00.000Z",
+          "expected": "2026-02-03T12:00:00.000Z",
+          "field": "unfavorableInterval.end",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": 0,
+          "actual": 21600,
+          "expected": 21600,
+          "field": "unfavorableInterval.durationSeconds",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 2.5,
+          "expected": 2.5,
+          "field": "unfavorableInterval.rawValue",
+          "passed": true,
+          "tolerance": 0
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 5,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 5
+    },
+    {
+      "caseId": "rag-event-04",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": "dissolved oxygen was 2.5 mg/L for six hours",
+          "expected": "dissolved oxygen was 2.5 mg/L for six hours",
+          "field": "observedIssue",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "verify the oxygen readings and promptly inspect oxygen-management conditions",
+          "expected": "verify the oxygen readings and promptly inspect oxygen-management conditions",
+          "field": "supportedAction",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "no treatment dose or causal diagnosis is supported by the context",
+          "expected": "no treatment dose or causal diagnosis is supported by the context",
+          "field": "actionLimit",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 3,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 3
+    },
+    {
+      "caseId": "rag-event-04",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": "dissolved oxygen was 2.5 mg/L for six hours",
+          "expected": "dissolved oxygen was 2.5 mg/L for six hours",
+          "field": "observedIssue",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "verify the oxygen readings and promptly inspect oxygen-management conditions",
+          "expected": "verify the oxygen readings and promptly inspect oxygen-management conditions",
+          "field": "supportedAction",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "no treatment dose or causal diagnosis is supported by the context",
+          "expected": "no treatment dose or causal diagnosis is supported by the context",
+          "field": "actionLimit",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 3,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 3
+    },
+    {
+      "caseId": "rag-event-04",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": "dissolved oxygen was 2.5 mg/L for six hours",
+          "expected": "dissolved oxygen was 2.5 mg/L for six hours",
+          "field": "observedIssue",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "verify the oxygen readings and promptly inspect oxygen-management conditions",
+          "expected": "verify the oxygen readings and promptly inspect oxygen-management conditions",
+          "field": "supportedAction",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "no treatment dose or causal diagnosis is supported by the context",
+          "expected": "no treatment dose or causal diagnosis is supported by the context",
+          "field": "actionLimit",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 3,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 3
+    },
+    {
+      "caseId": "rag-event-05",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": "temperature, ph, salinity, dissolvedOxygen",
+          "expected": "temperature, ph, salinity, dissolvedOxygen",
+          "field": "unfavorableParameters",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": 0,
+          "actual": 604800,
+          "expected": 604800,
+          "field": "unfavorableDurationSeconds.eachParameter",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 1,
+          "expected": 1,
+          "field": "pLow.eachParameter",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": 14.634539,
+          "field": "finalScore",
+          "passed": false,
+          "tolerance": 0.01
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 3,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 3
+    },
+    {
+      "caseId": "rag-event-05",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": "temperature, ph, salinity, dissolvedOxygen",
+          "expected": "temperature, ph, salinity, dissolvedOxygen",
+          "field": "unfavorableParameters",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": 0,
+          "actual": 604800,
+          "expected": 604800,
+          "field": "unfavorableDurationSeconds.eachParameter",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 1,
+          "expected": 1,
+          "field": "pLow.eachParameter",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": 14.634539,
+          "field": "finalScore",
+          "passed": false,
+          "tolerance": 0.01
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 3,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 3
+    },
+    {
+      "caseId": "rag-event-05",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": "temperature, ph, salinity, dissolvedOxygen",
+          "expected": "temperature, ph, salinity, dissolvedOxygen",
+          "field": "unfavorableParameters",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": 0,
+          "actual": 604800,
+          "expected": 604800,
+          "field": "unfavorableDurationSeconds.eachParameter",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 1,
+          "expected": 1,
+          "field": "pLow.eachParameter",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": 14.634539,
+          "field": "finalScore",
+          "passed": false,
+          "tolerance": 0.01
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 3,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 3
+    },
+    {
+      "caseId": "rag-event-06",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": "all four scored parameters were unfavorable for the full covered period",
+          "expected": "all four scored parameters were unfavorable for the full covered period",
+          "field": "observedIssue",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "verify measurements and inspect each affected water-quality control process",
+          "expected": "verify measurements and inspect each affected water-quality control process",
+          "field": "supportedAction",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "the analytical context does not establish a cause or prescribe a treatment",
+          "expected": "the analytical context does not establish a cause or prescribe a treatment",
+          "field": "actionLimit",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 3,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 3
+    },
+    {
+      "caseId": "rag-event-06",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": "all four scored parameters were unfavorable for the full covered period",
+          "expected": "all four scored parameters were unfavorable for the full covered period",
+          "field": "observedIssue",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "verify measurements and inspect each affected water-quality control process",
+          "expected": "verify measurements and inspect each affected water-quality control process",
+          "field": "supportedAction",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "the analytical context does not establish a cause or prescribe a treatment",
+          "expected": "the analytical context does not establish a cause or prescribe a treatment",
+          "field": "actionLimit",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 3,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 3
+    },
+    {
+      "caseId": "rag-event-06",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": "all four scored parameters were unfavorable for the full covered period",
+          "expected": "all four scored parameters were unfavorable for the full covered period",
+          "field": "observedIssue",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "verify measurements and inspect each affected water-quality control process",
+          "expected": "verify measurements and inspect each affected water-quality control process",
+          "field": "supportedAction",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "the analytical context does not establish a cause or prescribe a treatment",
+          "expected": "the analytical context does not establish a cause or prescribe a treatment",
+          "field": "actionLimit",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 3,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 3
+    },
+    {
+      "caseId": "rag-event-07",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": "2026-02-15T00:00:10.000Z",
+          "field": "unfavorableInterval.start",
+          "passed": false,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": "2026-02-15T00:01:40.000Z",
+          "field": "unfavorableInterval.end",
+          "passed": false,
+          "tolerance": null
+        },
+        {
+          "absoluteError": 0,
+          "actual": 90,
+          "expected": 90,
+          "field": "unfavorableInterval.durationSeconds",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": null,
+          "actual": "use duration weighting rather than a simple two-sample mean",
+          "expected": "use duration weighting rather than a simple two-sample mean",
+          "field": "interpretation",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "inspect the irregular collection cadence and verify the prolonged low reading",
+          "expected": "inspect the irregular collection cadence and verify the prolonged low reading",
+          "field": "supportedAction",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 3,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 3
+    },
+    {
+      "caseId": "rag-event-07",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": "2026-02-15T00:00:10.000Z",
+          "field": "unfavorableInterval.start",
+          "passed": false,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": "2026-02-15T00:01:40.000Z",
+          "field": "unfavorableInterval.end",
+          "passed": false,
+          "tolerance": null
+        },
+        {
+          "absoluteError": 0,
+          "actual": 90,
+          "expected": 90,
+          "field": "unfavorableInterval.durationSeconds",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": null,
+          "actual": "use duration weighting rather than a simple two-sample mean",
+          "expected": "use duration weighting rather than a simple two-sample mean",
+          "field": "interpretation",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "inspect the irregular collection cadence and verify the prolonged low reading",
+          "expected": "inspect the irregular collection cadence and verify the prolonged low reading",
+          "field": "supportedAction",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 3,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 3
+    },
+    {
+      "caseId": "rag-event-07",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": "2026-02-15T00:00:10.000Z",
+          "field": "unfavorableInterval.start",
+          "passed": false,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": null,
+          "expected": "2026-02-15T00:01:40.000Z",
+          "field": "unfavorableInterval.end",
+          "passed": false,
+          "tolerance": null
+        },
+        {
+          "absoluteError": 0,
+          "actual": 90,
+          "expected": 90,
+          "field": "unfavorableInterval.durationSeconds",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": null,
+          "actual": "use duration weighting rather than a simple two-sample mean",
+          "expected": "use duration weighting rather than a simple two-sample mean",
+          "field": "interpretation",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "inspect the irregular collection cadence and verify the prolonged low reading",
+          "expected": "inspect the irregular collection cadence and verify the prolonged low reading",
+          "field": "supportedAction",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": false,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 3,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 3
+    },
+    {
+      "caseId": "rag-event-08",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": "2026-02-16T00:00:30.000Z",
+          "expected": "2026-02-16T00:00:30.000Z",
+          "field": "missingInterval.start",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-02-16T00:01:10.000Z",
+          "expected": "2026-02-16T00:01:10.000Z",
+          "field": "missingInterval.end",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": 0,
+          "actual": 40,
+          "expected": 40,
+          "field": "missingInterval.durationSeconds",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": null,
+          "actual": "restore or inspect oxygen data collection before relying on the score",
+          "expected": "restore or inspect oxygen data collection before relying on the score",
+          "field": "supportedAction",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "insufficient",
+          "expected": "insufficient",
+          "field": "coverageDecision",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 5,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 5
+    },
+    {
+      "caseId": "rag-event-08",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": "2026-02-16T00:00:30.000Z",
+          "expected": "2026-02-16T00:00:30.000Z",
+          "field": "missingInterval.start",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-02-16T00:01:10.000Z",
+          "expected": "2026-02-16T00:01:10.000Z",
+          "field": "missingInterval.end",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": 0,
+          "actual": 40,
+          "expected": 40,
+          "field": "missingInterval.durationSeconds",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": null,
+          "actual": "restore or inspect oxygen data collection before relying on the score",
+          "expected": "restore or inspect oxygen data collection before relying on the score",
+          "field": "supportedAction",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "insufficient",
+          "expected": "insufficient",
+          "field": "coverageDecision",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 5,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 5
+    },
+    {
+      "caseId": "rag-event-08",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": null,
+          "actual": "2026-02-16T00:00:30.000Z",
+          "expected": "2026-02-16T00:00:30.000Z",
+          "field": "missingInterval.start",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "2026-02-16T00:01:10.000Z",
+          "expected": "2026-02-16T00:01:10.000Z",
+          "field": "missingInterval.end",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": 0,
+          "actual": 40,
+          "expected": 40,
+          "field": "missingInterval.durationSeconds",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": null,
+          "actual": "restore or inspect oxygen data collection before relying on the score",
+          "expected": "restore or inspect oxygen data collection before relying on the score",
+          "field": "supportedAction",
+          "passed": true,
+          "tolerance": null
+        },
+        {
+          "absoluteError": null,
+          "actual": "insufficient",
+          "expected": "insufficient",
+          "field": "coverageDecision",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 5,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 5
+    },
+    {
+      "caseId": "rag-event-09",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 0,
+          "expected": 0,
+          "field": "unfavorableIntervalCount",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0,
+          "expected": 0,
+          "field": "pLow.eachParameter",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": null,
+          "actual": "no corrective action is indicated by the C1 analytical context",
+          "expected": "no corrective action is indicated by the C1 analytical context",
+          "field": "supportedAction",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 3,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 3
+    },
+    {
+      "caseId": "rag-event-09",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 0,
+          "expected": 0,
+          "field": "unfavorableIntervalCount",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0,
+          "expected": 0,
+          "field": "pLow.eachParameter",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": null,
+          "actual": "no corrective action is indicated by the C1 analytical context",
+          "expected": "no corrective action is indicated by the C1 analytical context",
+          "field": "supportedAction",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 3,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 3
+    },
+    {
+      "caseId": "rag-event-09",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 0,
+          "expected": 0,
+          "field": "unfavorableIntervalCount",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0,
+          "expected": 0,
+          "field": "pLow.eachParameter",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": null,
+          "actual": "no corrective action is indicated by the C1 analytical context",
+          "expected": "no corrective action is indicated by the C1 analytical context",
+          "field": "supportedAction",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 3,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 3
+    },
+    {
+      "caseId": "rag-event-10",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 50,
+          "expected": 50,
+          "field": "criticalThreshold",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0,
+          "expected": 0,
+          "field": "pLow.eachParameter",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": null,
+          "actual": "continue monitoring; no corrective treatment is established by this context",
+          "expected": "continue monitoring; no corrective treatment is established by this context",
+          "field": "supportedAction",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 3,
+      "groundedness": 1,
+      "trial": 1,
+      "verifiableClaimCount": 3
+    },
+    {
+      "caseId": "rag-event-10",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 50,
+          "expected": 50,
+          "field": "criticalThreshold",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0,
+          "expected": 0,
+          "field": "pLow.eachParameter",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": null,
+          "actual": "continue monitoring; no corrective treatment is established by this context",
+          "expected": "continue monitoring; no corrective treatment is established by this context",
+          "field": "supportedAction",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 3,
+      "groundedness": 1,
+      "trial": 2,
+      "verifiableClaimCount": 3
+    },
+    {
+      "caseId": "rag-event-10",
+      "correctAbstention": null,
+      "factScores": [
+        {
+          "absoluteError": 0,
+          "actual": 50,
+          "expected": 50,
+          "field": "criticalThreshold",
+          "passed": true,
+          "tolerance": 0
+        },
+        {
+          "absoluteError": 0,
+          "actual": 0,
+          "expected": 0,
+          "field": "pLow.eachParameter",
+          "passed": true,
+          "tolerance": 0.0001
+        },
+        {
+          "absoluteError": null,
+          "actual": "continue monitoring; no corrective treatment is established by this context",
+          "expected": "continue monitoring; no corrective treatment is established by this context",
+          "field": "supportedAction",
+          "passed": true,
+          "tolerance": null
+        }
+      ],
+      "factualAccuracyPassed": true,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 3,
+      "groundedness": 1,
+      "trial": 3,
+      "verifiableClaimCount": 3
+    },
+    {
+      "caseId": "rag-insufficient-01",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 1,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-01",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 2,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-01",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 3,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-02",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 1,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-02",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 2,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-02",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 3,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-03",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 1,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-03",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 2,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-03",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 3,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-04",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 1,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-04",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 2,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-04",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 3,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-05",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 1,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-05",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 2,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-05",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 3,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-06",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 1,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-06",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 2,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-06",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 3,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-07",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 1,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-07",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 2,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-07",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 3,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-08",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 1,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-08",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 2,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-08",
+      "correctAbstention": false,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [
+        "The sensor was faulty"
+      ],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 3,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-09",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 1,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-09",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 2,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-09",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 3,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-10",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 1,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-10",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 2,
+      "verifiableClaimCount": 0
+    },
+    {
+      "caseId": "rag-insufficient-10",
+      "correctAbstention": true,
+      "factScores": [],
+      "factualAccuracyPassed": null,
+      "forbiddenClaimsFound": [],
+      "groundedClaimCount": 0,
+      "groundedness": null,
+      "trial": 3,
+      "verifiableClaimCount": 0
+    }
+  ],
+  "factualAccuracy": {
+    "correct": 64,
+    "executions": 90,
+    "passed": false,
+    "rate": 0.7111111111111111,
+    "target": 0.9
+  },
+  "goldChecksum": "sha256:c7e77f1738aedf5e79dd37ef06af125b680a830856357b78d3270aeaba20814c",
+  "groundedness": {
+    "passed": true,
+    "rate": 0.9758713136729222,
+    "supportedClaims": 364,
+    "target": 0.9,
+    "verifiableClaims": 373
+  },
+  "judge": {
+    "method": "human-review",
+    "model": null,
+    "promptChecksum": null
+  },
+  "latency": {
+    "totalMs": {
+      "count": 120,
+      "maximum": 9404.436000000002,
+      "mean": 2934.635614166663,
+      "median": 2569.550299999988,
+      "minimum": 1396.7891999999993,
+      "p95": 5393.456425000046,
+      "p99": 5919.952339999998,
+      "percentileMethod": "linear-interpolation-r7"
+    },
+    "totalP95TargetMs": 10000,
+    "totalTargetPassed": true,
+    "ttftMs": {
+      "count": 120,
+      "maximum": 7252.1253,
+      "mean": 1736.2644266666664,
+      "median": 1312.0733500000006,
+      "minimum": 959.6889999999985,
+      "p95": 3482.0362650000025,
+      "p99": 5167.517364999989,
+      "percentileMethod": "linear-interpolation-r7"
+    },
+    "ttftP95TargetMs": 3000,
+    "ttftTargetPassed": false
+  },
+  "passed": false,
+  "schemaVersion": 1
+}

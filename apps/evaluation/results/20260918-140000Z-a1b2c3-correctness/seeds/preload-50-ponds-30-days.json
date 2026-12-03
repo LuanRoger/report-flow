@@ -1,0 +1,52 @@
+{
+  "batchCount": 231,
+  "configChecksum": "sha256:6b5eefc9048d096e781b9146e23184239d02e3f2f94ac435bb04813639aad6c5",
+  "databaseTarget": {
+    "database": "postgres",
+    "host": "localhost",
+    "port": 5432,
+    "sslMode": null
+  },
+  "datasetId": "50-ponds-30-days",
+  "effectiveBatchSize": 7500,
+  "endedAt": "2026-09-20T18:07:35.727Z",
+  "expectedRowCount": 1728000,
+  "generatedChecksum": "sha256:72f39b50f6dbd4237d663b30da4f032ab16baffa2e349ca47d53fd809ec9fdaf",
+  "generatedRowCount": 1728000,
+  "integrity": {
+    "duplicateIdentityCount": 0,
+    "firstRecordedAt": "2026-02-01T00:00:00.000Z",
+    "lastRecordedAt": "2026-03-02T23:55:00.000Z",
+    "perParameterCount": {
+      "dissolvedOxygen": 432000,
+      "ph": 432000,
+      "salinity": 432000,
+      "temperature": 432000
+    },
+    "rowCount": 1728000
+  },
+  "passed": true,
+  "plan": {
+    "collectionInstantCount": 8640,
+    "configChecksum": "sha256:6b5eefc9048d096e781b9146e23184239d02e3f2f94ac435bb04813639aad6c5",
+    "cyclesPerPond": 1,
+    "datasetId": "50-ponds-30-days",
+    "end": "2026-03-03T00:00:00.000Z",
+    "expectedRowCount": 1728000,
+    "generationPlanChecksum": "sha256:f91213fcfb48fbac99a41e38942d72a13e3b51cf1aa61194fd6503207f756d88",
+    "generatorVersion": "evaluation-seed-v1",
+    "intervalSeconds": 300,
+    "modelConfigChecksum": "sha256:868bde0d63b1b470f766274534a4ec32bb2fd37156e926d63ea6e8ba3977c91b",
+    "parameterCount": 4,
+    "perParameterRowCount": 432000,
+    "pondCount": 50,
+    "prngAlgorithm": "park-miller-48271-v1",
+    "scenarioId": "C2",
+    "seed": 20265030,
+    "start": "2026-02-01T00:00:00.000Z",
+    "windowConvention": "[start,end)"
+  },
+  "resetPerformed": true,
+  "schemaVersion": 1,
+  "startedAt": "2026-09-20T18:05:58.372Z"
+}

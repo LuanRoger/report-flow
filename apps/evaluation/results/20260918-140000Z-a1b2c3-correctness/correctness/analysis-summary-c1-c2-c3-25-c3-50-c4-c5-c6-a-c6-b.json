@@ -1,0 +1,3374 @@
+{
+  "aggregateScoreError": {
+    "comparisonCount": 40,
+    "maximumAbsoluteError": 1.4210854715202004e-14,
+    "meanAbsoluteError": 7.549516567451064e-16,
+    "passed": true
+  },
+  "databaseTarget": {
+    "database": "report_flow_eval",
+    "host": "localhost",
+    "port": 5432,
+    "sslMode": null
+  },
+  "endedAt": "2026-09-19T20:10:52.592Z",
+  "httpTarget": {
+    "baseUrl": "http://localhost:3001",
+    "host": "localhost",
+    "isLoopback": true,
+    "port": 3001,
+    "protocol": "http:"
+  },
+  "missingParameterProbe": {
+    "analysisResultDelta": 0,
+    "expectedMissingParameter": "dissolvedOxygen",
+    "passed": true,
+    "responseText": "Insufficient data. Missing parameters: dissolvedOxygen.",
+    "status": 400,
+    "window": {
+      "end": "2026-01-09T00:01:00.000Z",
+      "start": "2026-01-09T00:00:30.000Z"
+    }
+  },
+  "passed": true,
+  "scenarios": [
+    {
+      "comparison": {
+        "metricComparisons": [
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.executionStats.dataCoverage.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 20,
+            "expected": 20,
+            "passed": true,
+            "path": "metadata.maximumContinuityGapSeconds",
+            "tolerance": 0
+          },
+          {
+            "absoluteError": 0,
+            "actual": 70,
+            "expected": 70,
+            "passed": true,
+            "path": "metadata.minimumCoveragePercentage",
+            "tolerance": 0
+          },
+          {
+            "absoluteError": 0,
+            "actual": 50,
+            "expected": 50,
+            "passed": true,
+            "path": "metadata.criticalThreshold",
+            "tolerance": 0
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.28,
+            "expected": 0.28,
+            "passed": true,
+            "path": "metadata.parameterWeights.temperature",
+            "tolerance": 1e-12
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.22,
+            "expected": 0.22,
+            "passed": true,
+            "path": "metadata.parameterWeights.ph",
+            "tolerance": 1e-12
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.17,
+            "expected": 0.17,
+            "passed": true,
+            "path": "metadata.parameterWeights.salinity",
+            "tolerance": 1e-12
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.33,
+            "expected": 0.33,
+            "passed": true,
+            "path": "metadata.parameterWeights.dissolvedOxygen",
+            "tolerance": 1e-12
+          }
+        ],
+        "passed": true,
+        "scoreComparisons": [
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "finalScore",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "parameterScores.temperature",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "parameterScores.ph",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "parameterScores.salinity",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "parameterScores.dissolvedOxygen",
+            "tolerance": 0.05
+          }
+        ],
+        "scoreErrorSummary": {
+          "comparisonCount": 5,
+          "maximumAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "passed": true,
+          "targets": {
+            "maximumAbsoluteError": 0.05,
+            "meanAbsoluteError": 0.01
+          }
+        },
+        "structuralComparisons": [
+          {
+            "actual": null,
+            "expected": null,
+            "passed": true,
+            "path": "aiSummary"
+          },
+          {
+            "actual": 1,
+            "expected": 1,
+            "passed": true,
+            "path": "pondId"
+          },
+          {
+            "actual": "2026-01-01T00:00:00.000Z",
+            "expected": "2026-01-01T00:00:00.000Z",
+            "passed": true,
+            "path": "startDate"
+          },
+          {
+            "actual": "2026-01-01T00:01:40.000Z",
+            "expected": "2026-01-01T00:01:40.000Z",
+            "passed": true,
+            "path": "endDate"
+          },
+          {
+            "actual": "[start,end)",
+            "expected": "[start,end)",
+            "passed": true,
+            "path": "metadata.windowConvention"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "metadata.executionStats.dataCoverage.hasSufficientCoverage"
+          },
+          {
+            "actual": [],
+            "expected": [],
+            "passed": true,
+            "path": "metadata.executionStats.dataCoverage.missingParameters"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "executionTimings.includedPhases.databaseQuery"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "executionTimings.includedPhases.deterministicScore"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "executionTimings.includedPhases.embedding"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "executionTimings.includedPhases.persistence"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "executionTimings.includedPhases.serialization"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "executionTimings.includedPhases.summary"
+          }
+        ]
+      },
+      "databaseFixturePassed": true,
+      "httpDurationMs": 24.721200000000003,
+      "httpStatus": 200,
+      "passed": true,
+      "persistence": {
+        "analysisId": 42,
+        "analysisResultDelta": 1,
+        "embeddingCount": 0,
+        "passed": true,
+        "summaryCount": 0
+      },
+      "responseText": "{\"aiSummary\":null,\"endDate\":\"2026-01-01T00:01:40.000Z\",\"finalScore\":100,\"metadata\":{\"criticalThreshold\":50,\"executionStats\":{\"dataCoverage\":{\"coveragePercentage\":100,\"hasSufficientCoverage\":true,\"minimumRequiredPercentage\":70,\"missingParameters\":[],\"parameterCoverage\":{\"dissolvedOxygen\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0},\"temperature\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0},\"ph\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0},\"salinity\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0}},\"presentParameters\":[\"dissolvedOxygen\",\"temperature\",\"ph\",\"salinity\"]},\"measurementsByParameter\":{\"dissolvedOxygen\":10,\"temperature\":10,\"ph\":10,\"salinity\":10},\"timeRange\":{\"actualEnd\":\"2026-01-01T00:01:30.000Z\",\"actualStart\":\"2026-01-01T00:00:00.000Z\",\"requestedEnd\":\"2026-01-01T00:01:40.000Z\",\"requestedStart\":\"2026-01-01T00:00:00.000Z\"},\"totalMeasurements\":40},\"maximumContinuityGapSeconds\":20,\"minimumCoveragePercentage\":70,\"parameterStats\":{\"dissolvedOxygen\":{\"normalizedScores\":{\"count\":10,\"max\":100,\"mean\":100,\"min\":100},\"rawValues\":{\"count\":10,\"max\":5,\"mean\":5,\"min\":5},\"temporalMetrics\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0,\"pLow\":0,\"unfavorableDurationSeconds\":0,\"unfavorableIntervals\":[],\"weightedMeanScore\":100}},\"temperature\":{\"normalizedScores\":{\"count\":10,\"max\":100,\"mean\":100,\"min\":100},\"rawValues\":{\"count\":10,\"max\":30,\"mean\":30,\"min\":30},\"temporalMetrics\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0,\"pLow\":0,\"unfavorableDurationSeconds\":0,\"unfavorableIntervals\":[],\"weightedMeanScore\":100}},\"ph\":{\"normalizedScores\":{\"count\":10,\"max\":100,\"mean\":100,\"min\":100},\"rawValues\":{\"count\":10,\"max\":8,\"mean\":8,\"min\":8},\"temporalMetrics\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0,\"pLow\":0,\"unfavorableDurationSeconds\":…",
+      "scenarioId": "C1",
+      "timings": {
+        "databaseQueryMs": 13.139899999834597,
+        "deterministicScoreMs": 0.4055000003427267,
+        "embeddingMs": 0,
+        "overheadMs": 0.240300000179559,
+        "persistenceMs": 6.486499999649823,
+        "summaryMs": 0,
+        "totalMs": 20.272200000006706
+      }
+    },
+    {
+      "comparison": {
+        "metricComparisons": [
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.executionStats.dataCoverage.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 20,
+            "expected": 20,
+            "passed": true,
+            "path": "metadata.maximumContinuityGapSeconds",
+            "tolerance": 0
+          },
+          {
+            "absoluteError": 0,
+            "actual": 70,
+            "expected": 70,
+            "passed": true,
+            "path": "metadata.minimumCoveragePercentage",
+            "tolerance": 0
+          },
+          {
+            "absoluteError": 0,
+            "actual": 50,
+            "expected": 50,
+            "passed": true,
+            "path": "metadata.criticalThreshold",
+            "tolerance": 0
+          },
+          {
+            "absoluteError": 0,
+            "actual": 94.64998742176978,
+            "expected": 94.64998742176978,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.28,
+            "expected": 0.28,
+            "passed": true,
+            "path": "metadata.parameterWeights.temperature",
+            "tolerance": 1e-12
+          },
+          {
+            "absoluteError": 0,
+            "actual": 94.64998742176978,
+            "expected": 94.64998742176978,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.22,
+            "expected": 0.22,
+            "passed": true,
+            "path": "metadata.parameterWeights.ph",
+            "tolerance": 1e-12
+          },
+          {
+            "absoluteError": 0,
+            "actual": 94.64998742176978,
+            "expected": 94.64998742176978,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.17,
+            "expected": 0.17,
+            "passed": true,
+            "path": "metadata.parameterWeights.salinity",
+            "tolerance": 1e-12
+          },
+          {
+            "absoluteError": 0,
+            "actual": 75.25,
+            "expected": 75.25,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.33,
+            "expected": 0.33,
+            "passed": true,
+            "path": "metadata.parameterWeights.dissolvedOxygen",
+            "tolerance": 1e-12
+          }
+        ],
+        "passed": true,
+        "scoreComparisons": [
+          {
+            "absoluteError": 0,
+            "actual": 94.12399578629288,
+            "expected": 94.12399578629288,
+            "passed": true,
+            "path": "finalScore",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 97.32499371088488,
+            "expected": 97.32499371088488,
+            "passed": true,
+            "path": "parameterScores.temperature",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 97.32499371088488,
+            "expected": 97.32499371088488,
+            "passed": true,
+            "path": "parameterScores.ph",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 97.32499371088488,
+            "expected": 97.32499371088488,
+            "passed": true,
+            "path": "parameterScores.salinity",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 87.625,
+            "expected": 87.625,
+            "passed": true,
+            "path": "parameterScores.dissolvedOxygen",
+            "tolerance": 0.05
+          }
+        ],
+        "scoreErrorSummary": {
+          "comparisonCount": 5,
+          "maximumAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "passed": true,
+          "targets": {
+            "maximumAbsoluteError": 0.05,
+            "meanAbsoluteError": 0.01
+          }
+        },
+        "structuralComparisons": [
+          {
+            "actual": null,
+            "expected": null,
+            "passed": true,
+            "path": "aiSummary"
+          },
+          {
+            "actual": 1,
+            "expected": 1,
+            "passed": true,
+            "path": "pondId"
+          },
+          {
+            "actual": "2026-01-02T00:00:00.000Z",
+            "expected": "2026-01-02T00:00:00.000Z",
+            "passed": true,
+            "path": "startDate"
+          },
+          {
+            "actual": "2026-01-02T00:01:40.000Z",
+            "expected": "2026-01-02T00:01:40.000Z",
+            "passed": true,
+            "path": "endDate"
+          },
+          {
+            "actual": "[start,end)",
+            "expected": "[start,end)",
+            "passed": true,
+            "path": "metadata.windowConvention"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "metadata.executionStats.dataCoverage.hasSufficientCoverage"
+          },
+          {
+            "actual": [],
+            "expected": [],
+            "passed": true,
+            "path": "metadata.executionStats.dataCoverage.missingParameters"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "executionTimings.includedPhases.databaseQuery"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "executionTimings.includedPhases.deterministicScore"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "executionTimings.includedPhases.embedding"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "executionTimings.includedPhases.persistence"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "executionTimings.includedPhases.serialization"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "executionTimings.includedPhases.summary"
+          }
+        ]
+      },
+      "databaseFixturePassed": true,
+      "httpDurationMs": 16.16069999999999,
+      "httpStatus": 200,
+      "passed": true,
+      "persistence": {
+        "analysisId": 43,
+        "analysisResultDelta": 1,
+        "embeddingCount": 0,
+        "passed": true,
+        "summaryCount": 0
+      },
+      "responseText": "{\"aiSummary\":null,\"endDate\":\"2026-01-02T00:01:40.000Z\",\"finalScore\":94.12399578629288,\"metadata\":{\"criticalThreshold\":50,\"executionStats\":{\"dataCoverage\":{\"coveragePercentage\":100,\"hasSufficientCoverage\":true,\"minimumRequiredPercentage\":70,\"missingParameters\":[],\"parameterCoverage\":{\"dissolvedOxygen\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0},\"temperature\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0},\"ph\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0},\"salinity\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0}},\"presentParameters\":[\"dissolvedOxygen\",\"temperature\",\"ph\",\"salinity\"]},\"measurementsByParameter\":{\"dissolvedOxygen\":10,\"temperature\":10,\"ph\":10,\"salinity\":10},\"timeRange\":{\"actualEnd\":\"2026-01-02T00:01:30.000Z\",\"actualStart\":\"2026-01-02T00:00:00.000Z\",\"requestedEnd\":\"2026-01-02T00:01:40.000Z\",\"requestedStart\":\"2026-01-02T00:00:00.000Z\"},\"totalMeasurements\":40},\"maximumContinuityGapSeconds\":20,\"minimumCoveragePercentage\":70,\"parameterStats\":{\"dissolvedOxygen\":{\"normalizedScores\":{\"count\":10,\"max\":75.25,\"mean\":75.25,\"min\":75.25},\"rawValues\":{\"count\":10,\"max\":4.5,\"mean\":4.5,\"min\":4.5},\"temporalMetrics\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0,\"pLow\":0,\"unfavorableDurationSeconds\":0,\"unfavorableIntervals\":[],\"weightedMeanScore\":75.25}},\"temperature\":{\"normalizedScores\":{\"count\":10,\"max\":94.64998742176978,\"mean\":94.64998742176978,\"min\":94.64998742176978},\"rawValues\":{\"count\":10,\"max\":29,\"mean\":29,\"min\":29},\"temporalMetrics\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0,\"pLow\":0,\"unfavorableDurationSeconds\":0,\"unfavorableIntervals\":[],\"weightedMeanScore\":94.64998742176978}},\"ph\":{\"normalizedScores\":{\"count\":10,\"max\":94.64998742176978,\"mean\":94.64998742176978,\"min\":94.64998742176978},\"rawValues\":{\"count\":10,\"max\":7.75,\"mean\":7.75,\"min\":7.75},\"te…",
+      "scenarioId": "C2",
+      "timings": {
+        "databaseQueryMs": 9.552199999801815,
+        "deterministicScoreMs": 0.15159999998286366,
+        "embeddingMs": 0,
+        "overheadMs": 0.10370000032708049,
+        "persistenceMs": 4.478499999735504,
+        "summaryMs": 0,
+        "totalMs": 14.285999999847263
+      }
+    },
+    {
+      "comparison": {
+        "metricComparisons": [
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.executionStats.dataCoverage.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 20,
+            "expected": 20,
+            "passed": true,
+            "path": "metadata.maximumContinuityGapSeconds",
+            "tolerance": 0
+          },
+          {
+            "absoluteError": 0,
+            "actual": 70,
+            "expected": 70,
+            "passed": true,
+            "path": "metadata.minimumCoveragePercentage",
+            "tolerance": 0
+          },
+          {
+            "absoluteError": 0,
+            "actual": 50,
+            "expected": 50,
+            "passed": true,
+            "path": "metadata.criticalThreshold",
+            "tolerance": 0
+          },
+          {
+            "absoluteError": 1.4210854715202004e-14,
+            "actual": 85.4250291900529,
+            "expected": 85.42502919005288,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.25,
+            "expected": 0.25,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 400,
+            "expected": 400,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.28,
+            "expected": 0.28,
+            "passed": true,
+            "path": "metadata.parameterWeights.temperature",
+            "tolerance": 1e-12
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 400,
+            "expected": 400,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.22,
+            "expected": 0.22,
+            "passed": true,
+            "path": "metadata.parameterWeights.ph",
+            "tolerance": 1e-12
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 400,
+            "expected": 400,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.17,
+            "expected": 0.17,
+            "passed": true,
+            "path": "metadata.parameterWeights.salinity",
+            "tolerance": 1e-12
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 400,
+            "expected": 400,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.33,
+            "expected": 0.33,
+            "passed": true,
+            "path": "metadata.parameterWeights.dissolvedOxygen",
+            "tolerance": 1e-12
+          }
+        ],
+        "passed": true,
+        "scoreComparisons": [
+          {
+            "absoluteError": 0,
+            "actual": 94.4945040866074,
+            "expected": 94.4945040866074,
+            "passed": true,
+            "path": "finalScore",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 80.33751459502645,
+            "expected": 80.33751459502645,
+            "passed": true,
+            "path": "parameterScores.temperature",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "parameterScores.ph",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "parameterScores.salinity",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "parameterScores.dissolvedOxygen",
+            "tolerance": 0.05
+          }
+        ],
+        "scoreErrorSummary": {
+          "comparisonCount": 5,
+          "maximumAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "passed": true,
+          "targets": {
+            "maximumAbsoluteError": 0.05,
+            "meanAbsoluteError": 0.01
+          }
+        },
+        "structuralComparisons": [
+          {
+            "actual": null,
+            "expected": null,
+            "passed": true,
+            "path": "aiSummary"
+          },
+          {
+            "actual": 1,
+            "expected": 1,
+            "passed": true,
+            "path": "pondId"
+          },
+          {
+            "actual": "2026-01-03T00:00:00.000Z",
+            "expected": "2026-01-03T00:00:00.000Z",
+            "passed": true,
+            "path": "startDate"
+          },
+          {
+            "actual": "2026-01-03T00:06:40.000Z",
+            "expected": "2026-01-03T00:06:40.000Z",
+            "passed": true,
+            "path": "endDate"
+          },
+          {
+            "actual": "[start,end)",
+            "expected": "[start,end)",
+            "passed": true,
+            "path": "metadata.windowConvention"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "metadata.executionStats.dataCoverage.hasSufficientCoverage"
+          },
+          {
+            "actual": [],
+            "expected": [],
+            "passed": true,
+            "path": "metadata.executionStats.dataCoverage.missingParameters"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "executionTimings.includedPhases.databaseQuery"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "executionTimings.includedPhases.deterministicScore"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "executionTimings.includedPhases.embedding"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "executionTimings.includedPhases.persistence"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "executionTimings.includedPhases.serialization"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "executionTimings.includedPhases.summary"
+          }
+        ]
+      },
+      "databaseFixturePassed": true,
+      "httpDurationMs": 17.573700000000002,
+      "httpStatus": 200,
+      "passed": true,
+      "persistence": {
+        "analysisId": 44,
+        "analysisResultDelta": 1,
+        "embeddingCount": 0,
+        "passed": true,
+        "summaryCount": 0
+      },
+      "responseText": "{\"aiSummary\":null,\"endDate\":\"2026-01-03T00:06:40.000Z\",\"finalScore\":94.4945040866074,\"metadata\":{\"criticalThreshold\":50,\"executionStats\":{\"dataCoverage\":{\"coveragePercentage\":100,\"hasSufficientCoverage\":true,\"minimumRequiredPercentage\":70,\"missingParameters\":[],\"parameterCoverage\":{\"dissolvedOxygen\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":400,\"missingDurationSeconds\":0},\"temperature\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":400,\"missingDurationSeconds\":0},\"ph\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":400,\"missingDurationSeconds\":0},\"salinity\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":400,\"missingDurationSeconds\":0}},\"presentParameters\":[\"dissolvedOxygen\",\"temperature\",\"ph\",\"salinity\"]},\"measurementsByParameter\":{\"dissolvedOxygen\":40,\"temperature\":40,\"ph\":40,\"salinity\":40},\"timeRange\":{\"actualEnd\":\"2026-01-03T00:06:30.000Z\",\"actualStart\":\"2026-01-03T00:00:00.000Z\",\"requestedEnd\":\"2026-01-03T00:06:40.000Z\",\"requestedStart\":\"2026-01-03T00:00:00.000Z\"},\"totalMeasurements\":160},\"maximumContinuityGapSeconds\":20,\"minimumCoveragePercentage\":70,\"parameterStats\":{\"dissolvedOxygen\":{\"normalizedScores\":{\"count\":40,\"max\":100,\"mean\":100,\"min\":100},\"rawValues\":{\"count\":40,\"max\":5,\"mean\":5,\"min\":5},\"temporalMetrics\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":400,\"missingDurationSeconds\":0,\"pLow\":0,\"unfavorableDurationSeconds\":0,\"unfavorableIntervals\":[],\"weightedMeanScore\":100}},\"temperature\":{\"normalizedScores\":{\"count\":40,\"max\":100,\"mean\":85.4250291900529,\"min\":41.70011676021156},\"rawValues\":{\"count\":40,\"max\":30,\"mean\":29,\"min\":26},\"temporalMetrics\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":400,\"missingDurationSeconds\":0,\"pLow\":0.25,\"unfavorableDurationSeconds\":100,\"unfavorableIntervals\":[{\"durationSeconds\":100,\"end\":\"2026-01-03T00:01:40.000Z\",\"start\":\"2026-01-03T00:00:00.000Z\"}],\"weightedMeanScore\":85.4250291900529}},\"ph\":{\"normalizedScores\":{\"count\":40,\"max\":100,\"mean\":100,\"min\":100},\"rawValues\":{\"count\":40,\"max\":8,\"mean\"…",
+      "scenarioId": "C3-25",
+      "timings": {
+        "databaseQueryMs": 10.257499999832362,
+        "deterministicScoreMs": 0.25080000003799796,
+        "embeddingMs": 0,
+        "overheadMs": 0.06180000025779009,
+        "persistenceMs": 4.874199999962002,
+        "summaryMs": 0,
+        "totalMs": 15.444300000090152
+      }
+    },
+    {
+      "comparison": {
+        "metricComparisons": [
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.executionStats.dataCoverage.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 20,
+            "expected": 20,
+            "passed": true,
+            "path": "metadata.maximumContinuityGapSeconds",
+            "tolerance": 0
+          },
+          {
+            "absoluteError": 0,
+            "actual": 70,
+            "expected": 70,
+            "passed": true,
+            "path": "metadata.minimumCoveragePercentage",
+            "tolerance": 0
+          },
+          {
+            "absoluteError": 0,
+            "actual": 50,
+            "expected": 50,
+            "passed": true,
+            "path": "metadata.criticalThreshold",
+            "tolerance": 0
+          },
+          {
+            "absoluteError": 0,
+            "actual": 70.85005838010578,
+            "expected": 70.85005838010578,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.5,
+            "expected": 0.5,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 400,
+            "expected": 400,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 200,
+            "expected": 200,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.28,
+            "expected": 0.28,
+            "passed": true,
+            "path": "metadata.parameterWeights.temperature",
+            "tolerance": 1e-12
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 400,
+            "expected": 400,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.22,
+            "expected": 0.22,
+            "passed": true,
+            "path": "metadata.parameterWeights.ph",
+            "tolerance": 1e-12
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 400,
+            "expected": 400,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.17,
+            "expected": 0.17,
+            "passed": true,
+            "path": "metadata.parameterWeights.salinity",
+            "tolerance": 1e-12
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 400,
+            "expected": 400,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.33,
+            "expected": 0.33,
+            "passed": true,
+            "path": "metadata.parameterWeights.dissolvedOxygen",
+            "tolerance": 1e-12
+          }
+        ],
+        "passed": true,
+        "scoreComparisons": [
+          {
+            "absoluteError": 0,
+            "actual": 88.98900817321481,
+            "expected": 88.98900817321481,
+            "passed": true,
+            "path": "finalScore",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 60.67502919005289,
+            "expected": 60.67502919005289,
+            "passed": true,
+            "path": "parameterScores.temperature",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "parameterScores.ph",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "parameterScores.salinity",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "parameterScores.dissolvedOxygen",
+            "tolerance": 0.05
+          }
+        ],
+        "scoreErrorSummary": {
+          "comparisonCount": 5,
+          "maximumAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "passed": true,
+          "targets": {
+            "maximumAbsoluteError": 0.05,
+            "meanAbsoluteError": 0.01
+          }
+        },
+        "structuralComparisons": [
+          {
+            "actual": null,
+            "expected": null,
+            "passed": true,
+            "path": "aiSummary"
+          },
+          {
+            "actual": 1,
+            "expected": 1,
+            "passed": true,
+            "path": "pondId"
+          },
+          {
+            "actual": "2026-01-04T00:00:00.000Z",
+            "expected": "2026-01-04T00:00:00.000Z",
+            "passed": true,
+            "path": "startDate"
+          },
+          {
+            "actual": "2026-01-04T00:06:40.000Z",
+            "expected": "2026-01-04T00:06:40.000Z",
+            "passed": true,
+            "path": "endDate"
+          },
+          {
+            "actual": "[start,end)",
+            "expected": "[start,end)",
+            "passed": true,
+            "path": "metadata.windowConvention"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "metadata.executionStats.dataCoverage.hasSufficientCoverage"
+          },
+          {
+            "actual": [],
+            "expected": [],
+            "passed": true,
+            "path": "metadata.executionStats.dataCoverage.missingParameters"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "executionTimings.includedPhases.databaseQuery"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "executionTimings.includedPhases.deterministicScore"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "executionTimings.includedPhases.embedding"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "executionTimings.includedPhases.persistence"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "executionTimings.includedPhases.serialization"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "executionTimings.includedPhases.summary"
+          }
+        ]
+      },
+      "databaseFixturePassed": true,
+      "httpDurationMs": 21.0274,
+      "httpStatus": 200,
+      "passed": true,
+      "persistence": {
+        "analysisId": 45,
+        "analysisResultDelta": 1,
+        "embeddingCount": 0,
+        "passed": true,
+        "summaryCount": 0
+      },
+      "responseText": "{\"aiSummary\":null,\"endDate\":\"2026-01-04T00:06:40.000Z\",\"finalScore\":88.98900817321481,\"metadata\":{\"criticalThreshold\":50,\"executionStats\":{\"dataCoverage\":{\"coveragePercentage\":100,\"hasSufficientCoverage\":true,\"minimumRequiredPercentage\":70,\"missingParameters\":[],\"parameterCoverage\":{\"dissolvedOxygen\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":400,\"missingDurationSeconds\":0},\"temperature\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":400,\"missingDurationSeconds\":0},\"ph\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":400,\"missingDurationSeconds\":0},\"salinity\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":400,\"missingDurationSeconds\":0}},\"presentParameters\":[\"dissolvedOxygen\",\"temperature\",\"ph\",\"salinity\"]},\"measurementsByParameter\":{\"dissolvedOxygen\":40,\"temperature\":40,\"ph\":40,\"salinity\":40},\"timeRange\":{\"actualEnd\":\"2026-01-04T00:06:30.000Z\",\"actualStart\":\"2026-01-04T00:00:00.000Z\",\"requestedEnd\":\"2026-01-04T00:06:40.000Z\",\"requestedStart\":\"2026-01-04T00:00:00.000Z\"},\"totalMeasurements\":160},\"maximumContinuityGapSeconds\":20,\"minimumCoveragePercentage\":70,\"parameterStats\":{\"dissolvedOxygen\":{\"normalizedScores\":{\"count\":40,\"max\":100,\"mean\":100,\"min\":100},\"rawValues\":{\"count\":40,\"max\":5,\"mean\":5,\"min\":5},\"temporalMetrics\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":400,\"missingDurationSeconds\":0,\"pLow\":0,\"unfavorableDurationSeconds\":0,\"unfavorableIntervals\":[],\"weightedMeanScore\":100}},\"temperature\":{\"normalizedScores\":{\"count\":40,\"max\":100,\"mean\":70.85005838010579,\"min\":41.70011676021156},\"rawValues\":{\"count\":40,\"max\":30,\"mean\":28,\"min\":26},\"temporalMetrics\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":400,\"missingDurationSeconds\":0,\"pLow\":0.5,\"unfavorableDurationSeconds\":200,\"unfavorableIntervals\":[{\"durationSeconds\":200,\"end\":\"2026-01-04T00:03:20.000Z\",\"start\":\"2026-01-04T00:00:00.000Z\"}],\"weightedMeanScore\":70.85005838010578}},\"ph\":{\"normalizedScores\":{\"count\":40,\"max\":100,\"mean\":100,\"min\":100},\"rawValues\":{\"count\":40,\"max\":8,\"mea…",
+      "scenarioId": "C3-50",
+      "timings": {
+        "databaseQueryMs": 12.247299999929965,
+        "deterministicScoreMs": 0.2524000001139939,
+        "embeddingMs": 0,
+        "overheadMs": 0.06939999992027879,
+        "persistenceMs": 6.846200000029057,
+        "summaryMs": 0,
+        "totalMs": 19.415299999993294
+      }
+    },
+    {
+      "comparison": {
+        "metricComparisons": [
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.executionStats.dataCoverage.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 20,
+            "expected": 20,
+            "passed": true,
+            "path": "metadata.maximumContinuityGapSeconds",
+            "tolerance": 0
+          },
+          {
+            "absoluteError": 0,
+            "actual": 70,
+            "expected": 70,
+            "passed": true,
+            "path": "metadata.minimumCoveragePercentage",
+            "tolerance": 0
+          },
+          {
+            "absoluteError": 0,
+            "actual": 50,
+            "expected": 50,
+            "passed": true,
+            "path": "metadata.criticalThreshold",
+            "tolerance": 0
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 86400,
+            "expected": 86400,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.28,
+            "expected": 0.28,
+            "passed": true,
+            "path": "metadata.parameterWeights.temperature",
+            "tolerance": 1e-12
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 86400,
+            "expected": 86400,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.22,
+            "expected": 0.22,
+            "passed": true,
+            "path": "metadata.parameterWeights.ph",
+            "tolerance": 1e-12
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 86400,
+            "expected": 86400,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.17,
+            "expected": 0.17,
+            "passed": true,
+            "path": "metadata.parameterWeights.salinity",
+            "tolerance": 1e-12
+          },
+          {
+            "absoluteError": 0,
+            "actual": 75.25,
+            "expected": 75.25,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.25,
+            "expected": 0.25,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 86400,
+            "expected": 86400,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 21600,
+            "expected": 21600,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.33,
+            "expected": 0.33,
+            "passed": true,
+            "path": "metadata.parameterWeights.dissolvedOxygen",
+            "tolerance": 1e-12
+          }
+        ],
+        "passed": true,
+        "scoreComparisons": [
+          {
+            "absoluteError": 1.4210854715202004e-14,
+            "actual": 91.83250000000001,
+            "expected": 91.8325,
+            "passed": true,
+            "path": "finalScore",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "parameterScores.temperature",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "parameterScores.ph",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "parameterScores.salinity",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 75.25,
+            "expected": 75.25,
+            "passed": true,
+            "path": "parameterScores.dissolvedOxygen",
+            "tolerance": 0.05
+          }
+        ],
+        "scoreErrorSummary": {
+          "comparisonCount": 5,
+          "maximumAbsoluteError": 1.4210854715202004e-14,
+          "meanAbsoluteError": 2.842170943040401e-15,
+          "passed": true,
+          "targets": {
+            "maximumAbsoluteError": 0.05,
+            "meanAbsoluteError": 0.01
+          }
+        },
+        "structuralComparisons": [
+          {
+            "actual": null,
+            "expected": null,
+            "passed": true,
+            "path": "aiSummary"
+          },
+          {
+            "actual": 1,
+            "expected": 1,
+            "passed": true,
+            "path": "pondId"
+          },
+          {
+            "actual": "2026-01-05T00:00:00.000Z",
+            "expected": "2026-01-05T00:00:00.000Z",
+            "passed": true,
+            "path": "startDate"
+          },
+          {
+            "actual": "2026-01-06T00:00:00.000Z",
+            "expected": "2026-01-06T00:00:00.000Z",
+            "passed": true,
+            "path": "endDate"
+          },
+          {
+            "actual": "[start,end)",
+            "expected": "[start,end)",
+            "passed": true,
+            "path": "metadata.windowConvention"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "metadata.executionStats.dataCoverage.hasSufficientCoverage"
+          },
+          {
+            "actual": [],
+            "expected": [],
+            "passed": true,
+            "path": "metadata.executionStats.dataCoverage.missingParameters"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "executionTimings.includedPhases.databaseQuery"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "executionTimings.includedPhases.deterministicScore"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "executionTimings.includedPhases.embedding"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "executionTimings.includedPhases.persistence"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "executionTimings.includedPhases.serialization"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "executionTimings.includedPhases.summary"
+          }
+        ]
+      },
+      "databaseFixturePassed": true,
+      "httpDurationMs": 80.8637,
+      "httpStatus": 200,
+      "passed": true,
+      "persistence": {
+        "analysisId": 46,
+        "analysisResultDelta": 1,
+        "embeddingCount": 0,
+        "passed": true,
+        "summaryCount": 0
+      },
+      "responseText": "{\"aiSummary\":null,\"endDate\":\"2026-01-06T00:00:00.000Z\",\"finalScore\":91.83250000000001,\"metadata\":{\"criticalThreshold\":50,\"executionStats\":{\"dataCoverage\":{\"coveragePercentage\":100,\"hasSufficientCoverage\":true,\"minimumRequiredPercentage\":70,\"missingParameters\":[],\"parameterCoverage\":{\"dissolvedOxygen\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":86400,\"missingDurationSeconds\":0},\"temperature\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":86400,\"missingDurationSeconds\":0},\"ph\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":86400,\"missingDurationSeconds\":0},\"salinity\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":86400,\"missingDurationSeconds\":0}},\"presentParameters\":[\"dissolvedOxygen\",\"temperature\",\"ph\",\"salinity\"]},\"measurementsByParameter\":{\"dissolvedOxygen\":8640,\"temperature\":8640,\"ph\":8640,\"salinity\":8640},\"timeRange\":{\"actualEnd\":\"2026-01-05T23:59:50.000Z\",\"actualStart\":\"2026-01-05T00:00:00.000Z\",\"requestedEnd\":\"2026-01-06T00:00:00.000Z\",\"requestedStart\":\"2026-01-05T00:00:00.000Z\"},\"totalMeasurements\":34560},\"maximumContinuityGapSeconds\":20,\"minimumCoveragePercentage\":70,\"parameterStats\":{\"dissolvedOxygen\":{\"normalizedScores\":{\"count\":8640,\"max\":100,\"mean\":75.25,\"min\":1},\"rawValues\":{\"count\":8640,\"max\":5,\"mean\":4.375,\"min\":2.5},\"temporalMetrics\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":86400,\"missingDurationSeconds\":0,\"pLow\":0.25,\"unfavorableDurationSeconds\":21600,\"unfavorableIntervals\":[{\"durationSeconds\":21600,\"end\":\"2026-01-05T15:00:00.000Z\",\"start\":\"2026-01-05T09:00:00.000Z\"}],\"weightedMeanScore\":75.25}},\"temperature\":{\"normalizedScores\":{\"count\":8640,\"max\":100,\"mean\":100,\"min\":100},\"rawValues\":{\"count\":8640,\"max\":30,\"mean\":30,\"min\":30},\"temporalMetrics\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":86400,\"missingDurationSeconds\":0,\"pLow\":0,\"unfavorableDurationSeconds\":0,\"unfavorableIntervals\":[],\"weightedMeanScore\":100}},\"ph\":{\"normalizedScores\":{\"count\":8640,\"max\":100,\"mean\":100,\"min\":100},\"rawValues\":{\"count\":8640,\"max\":8…",
+      "scenarioId": "C4",
+      "timings": {
+        "databaseQueryMs": 50.11589999962598,
+        "deterministicScoreMs": 22.664900000207126,
+        "embeddingMs": 0,
+        "overheadMs": 0.09439999982714653,
+        "persistenceMs": 6.458899999968708,
+        "summaryMs": 0,
+        "totalMs": 79.33409999962896
+      }
+    },
+    {
+      "comparison": {
+        "metricComparisons": [
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.executionStats.dataCoverage.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 20,
+            "expected": 20,
+            "passed": true,
+            "path": "metadata.maximumContinuityGapSeconds",
+            "tolerance": 0
+          },
+          {
+            "absoluteError": 0,
+            "actual": 70,
+            "expected": 70,
+            "passed": true,
+            "path": "metadata.minimumCoveragePercentage",
+            "tolerance": 0
+          },
+          {
+            "absoluteError": 0,
+            "actual": 50,
+            "expected": 50,
+            "passed": true,
+            "path": "metadata.criticalThreshold",
+            "tolerance": 0
+          },
+          {
+            "absoluteError": 0,
+            "actual": 41.70011676021155,
+            "expected": 41.70011676021155,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 1,
+            "expected": 1,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.28,
+            "expected": 0.28,
+            "passed": true,
+            "path": "metadata.parameterWeights.temperature",
+            "tolerance": 1e-12
+          },
+          {
+            "absoluteError": 0,
+            "actual": 41.70011676021155,
+            "expected": 41.70011676021155,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 1,
+            "expected": 1,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.22,
+            "expected": 0.22,
+            "passed": true,
+            "path": "metadata.parameterWeights.ph",
+            "tolerance": 1e-12
+          },
+          {
+            "absoluteError": 0,
+            "actual": 41.70011676021155,
+            "expected": 41.70011676021155,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 1,
+            "expected": 1,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.17,
+            "expected": 0.17,
+            "passed": true,
+            "path": "metadata.parameterWeights.salinity",
+            "tolerance": 1e-12
+          },
+          {
+            "absoluteError": 0,
+            "actual": 1,
+            "expected": 1,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 1,
+            "expected": 1,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.33,
+            "expected": 0.33,
+            "passed": true,
+            "path": "metadata.parameterWeights.dissolvedOxygen",
+            "tolerance": 1e-12
+          }
+        ],
+        "passed": true,
+        "scoreComparisons": [
+          {
+            "absoluteError": 1.7763568394002505e-15,
+            "actual": 14.634539114670869,
+            "expected": 14.63453911467087,
+            "passed": true,
+            "path": "finalScore",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 21.350058380105775,
+            "expected": 21.350058380105775,
+            "passed": true,
+            "path": "parameterScores.temperature",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 21.350058380105775,
+            "expected": 21.350058380105775,
+            "passed": true,
+            "path": "parameterScores.ph",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 21.350058380105775,
+            "expected": 21.350058380105775,
+            "passed": true,
+            "path": "parameterScores.salinity",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 1,
+            "expected": 1,
+            "passed": true,
+            "path": "parameterScores.dissolvedOxygen",
+            "tolerance": 0.05
+          }
+        ],
+        "scoreErrorSummary": {
+          "comparisonCount": 5,
+          "maximumAbsoluteError": 1.7763568394002505e-15,
+          "meanAbsoluteError": 3.552713678800501e-16,
+          "passed": true,
+          "targets": {
+            "maximumAbsoluteError": 0.05,
+            "meanAbsoluteError": 0.01
+          }
+        },
+        "structuralComparisons": [
+          {
+            "actual": null,
+            "expected": null,
+            "passed": true,
+            "path": "aiSummary"
+          },
+          {
+            "actual": 1,
+            "expected": 1,
+            "passed": true,
+            "path": "pondId"
+          },
+          {
+            "actual": "2026-01-07T00:00:00.000Z",
+            "expected": "2026-01-07T00:00:00.000Z",
+            "passed": true,
+            "path": "startDate"
+          },
+          {
+            "actual": "2026-01-07T00:01:40.000Z",
+            "expected": "2026-01-07T00:01:40.000Z",
+            "passed": true,
+            "path": "endDate"
+          },
+          {
+            "actual": "[start,end)",
+            "expected": "[start,end)",
+            "passed": true,
+            "path": "metadata.windowConvention"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "metadata.executionStats.dataCoverage.hasSufficientCoverage"
+          },
+          {
+            "actual": [],
+            "expected": [],
+            "passed": true,
+            "path": "metadata.executionStats.dataCoverage.missingParameters"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "executionTimings.includedPhases.databaseQuery"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "executionTimings.includedPhases.deterministicScore"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "executionTimings.includedPhases.embedding"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "executionTimings.includedPhases.persistence"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "executionTimings.includedPhases.serialization"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "executionTimings.includedPhases.summary"
+          }
+        ]
+      },
+      "databaseFixturePassed": true,
+      "httpDurationMs": 14.226099999999974,
+      "httpStatus": 200,
+      "passed": true,
+      "persistence": {
+        "analysisId": 47,
+        "analysisResultDelta": 1,
+        "embeddingCount": 0,
+        "passed": true,
+        "summaryCount": 0
+      },
+      "responseText": "{\"aiSummary\":null,\"endDate\":\"2026-01-07T00:01:40.000Z\",\"finalScore\":14.634539114670869,\"metadata\":{\"criticalThreshold\":50,\"executionStats\":{\"dataCoverage\":{\"coveragePercentage\":100,\"hasSufficientCoverage\":true,\"minimumRequiredPercentage\":70,\"missingParameters\":[],\"parameterCoverage\":{\"dissolvedOxygen\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0},\"temperature\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0},\"ph\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0},\"salinity\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0}},\"presentParameters\":[\"dissolvedOxygen\",\"temperature\",\"ph\",\"salinity\"]},\"measurementsByParameter\":{\"dissolvedOxygen\":10,\"temperature\":10,\"ph\":10,\"salinity\":10},\"timeRange\":{\"actualEnd\":\"2026-01-07T00:01:30.000Z\",\"actualStart\":\"2026-01-07T00:00:00.000Z\",\"requestedEnd\":\"2026-01-07T00:01:40.000Z\",\"requestedStart\":\"2026-01-07T00:00:00.000Z\"},\"totalMeasurements\":40},\"maximumContinuityGapSeconds\":20,\"minimumCoveragePercentage\":70,\"parameterStats\":{\"dissolvedOxygen\":{\"normalizedScores\":{\"count\":10,\"max\":1,\"mean\":1,\"min\":1},\"rawValues\":{\"count\":10,\"max\":3,\"mean\":3,\"min\":3},\"temporalMetrics\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0,\"pLow\":1,\"unfavorableDurationSeconds\":100,\"unfavorableIntervals\":[{\"durationSeconds\":100,\"end\":\"2026-01-07T00:01:40.000Z\",\"start\":\"2026-01-07T00:00:00.000Z\"}],\"weightedMeanScore\":1}},\"temperature\":{\"normalizedScores\":{\"count\":10,\"max\":41.70011676021156,\"mean\":41.700116760211564,\"min\":41.70011676021156},\"rawValues\":{\"count\":10,\"max\":26,\"mean\":26,\"min\":26},\"temporalMetrics\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0,\"pLow\":1,\"unfavorableDurationSeconds\":100,\"unfavorableIntervals\":[{\"durationSeconds\":100,\"end\":\"2026-01-07T00:01:40.000Z\",\"start\":\"2026-01-07T00:00:00.000Z\"}],\"weightedMeanScore\":41.70011676021155}},\"ph\":{\"…",
+      "scenarioId": "C5",
+      "timings": {
+        "databaseQueryMs": 6.64740000013262,
+        "deterministicScoreMs": 0.08400000026449561,
+        "embeddingMs": 0,
+        "overheadMs": 0.06799999950453639,
+        "persistenceMs": 5.812799999956042,
+        "summaryMs": 0,
+        "totalMs": 12.612199999857694
+      }
+    },
+    {
+      "comparison": {
+        "metricComparisons": [
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.executionStats.dataCoverage.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 90,
+            "expected": 90,
+            "passed": true,
+            "path": "metadata.maximumContinuityGapSeconds",
+            "tolerance": 0
+          },
+          {
+            "absoluteError": 0,
+            "actual": 70,
+            "expected": 70,
+            "passed": true,
+            "path": "metadata.minimumCoveragePercentage",
+            "tolerance": 0
+          },
+          {
+            "absoluteError": 0,
+            "actual": 50,
+            "expected": 50,
+            "passed": true,
+            "path": "metadata.criticalThreshold",
+            "tolerance": 0
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.28,
+            "expected": 0.28,
+            "passed": true,
+            "path": "metadata.parameterWeights.temperature",
+            "tolerance": 1e-12
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.22,
+            "expected": 0.22,
+            "passed": true,
+            "path": "metadata.parameterWeights.ph",
+            "tolerance": 1e-12
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.17,
+            "expected": 0.17,
+            "passed": true,
+            "path": "metadata.parameterWeights.salinity",
+            "tolerance": 1e-12
+          },
+          {
+            "absoluteError": 0,
+            "actual": 10.9,
+            "expected": 10.9,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.9,
+            "expected": 0.9,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 90,
+            "expected": 90,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.33,
+            "expected": 0.33,
+            "passed": true,
+            "path": "metadata.parameterWeights.dissolvedOxygen",
+            "tolerance": 1e-12
+          }
+        ],
+        "passed": true,
+        "scoreComparisons": [
+          {
+            "absoluteError": 1.4210854715202004e-14,
+            "actual": 70.59700000000001,
+            "expected": 70.597,
+            "passed": true,
+            "path": "finalScore",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "parameterScores.temperature",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "parameterScores.ph",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "parameterScores.salinity",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 10.899999999999995,
+            "expected": 10.899999999999995,
+            "passed": true,
+            "path": "parameterScores.dissolvedOxygen",
+            "tolerance": 0.05
+          }
+        ],
+        "scoreErrorSummary": {
+          "comparisonCount": 5,
+          "maximumAbsoluteError": 1.4210854715202004e-14,
+          "meanAbsoluteError": 2.842170943040401e-15,
+          "passed": true,
+          "targets": {
+            "maximumAbsoluteError": 0.05,
+            "meanAbsoluteError": 0.01
+          }
+        },
+        "structuralComparisons": [
+          {
+            "actual": null,
+            "expected": null,
+            "passed": true,
+            "path": "aiSummary"
+          },
+          {
+            "actual": 1,
+            "expected": 1,
+            "passed": true,
+            "path": "pondId"
+          },
+          {
+            "actual": "2026-01-08T00:00:00.000Z",
+            "expected": "2026-01-08T00:00:00.000Z",
+            "passed": true,
+            "path": "startDate"
+          },
+          {
+            "actual": "2026-01-08T00:01:40.000Z",
+            "expected": "2026-01-08T00:01:40.000Z",
+            "passed": true,
+            "path": "endDate"
+          },
+          {
+            "actual": "[start,end)",
+            "expected": "[start,end)",
+            "passed": true,
+            "path": "metadata.windowConvention"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "metadata.executionStats.dataCoverage.hasSufficientCoverage"
+          },
+          {
+            "actual": [],
+            "expected": [],
+            "passed": true,
+            "path": "metadata.executionStats.dataCoverage.missingParameters"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "executionTimings.includedPhases.databaseQuery"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "executionTimings.includedPhases.deterministicScore"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "executionTimings.includedPhases.embedding"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "executionTimings.includedPhases.persistence"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "executionTimings.includedPhases.serialization"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "executionTimings.includedPhases.summary"
+          }
+        ]
+      },
+      "databaseFixturePassed": true,
+      "httpDurationMs": 14.753600000000006,
+      "httpStatus": 200,
+      "passed": true,
+      "persistence": {
+        "analysisId": 48,
+        "analysisResultDelta": 1,
+        "embeddingCount": 0,
+        "passed": true,
+        "summaryCount": 0
+      },
+      "responseText": "{\"aiSummary\":null,\"endDate\":\"2026-01-08T00:01:40.000Z\",\"finalScore\":70.59700000000001,\"metadata\":{\"criticalThreshold\":50,\"executionStats\":{\"dataCoverage\":{\"coveragePercentage\":100,\"hasSufficientCoverage\":true,\"minimumRequiredPercentage\":70,\"missingParameters\":[],\"parameterCoverage\":{\"dissolvedOxygen\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0},\"temperature\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0},\"ph\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0},\"salinity\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0}},\"presentParameters\":[\"dissolvedOxygen\",\"temperature\",\"ph\",\"salinity\"]},\"measurementsByParameter\":{\"dissolvedOxygen\":2,\"temperature\":10,\"ph\":10,\"salinity\":10},\"timeRange\":{\"actualEnd\":\"2026-01-08T00:01:30.000Z\",\"actualStart\":\"2026-01-08T00:00:00.000Z\",\"requestedEnd\":\"2026-01-08T00:01:40.000Z\",\"requestedStart\":\"2026-01-08T00:00:00.000Z\"},\"totalMeasurements\":32},\"maximumContinuityGapSeconds\":90,\"minimumCoveragePercentage\":70,\"parameterStats\":{\"dissolvedOxygen\":{\"normalizedScores\":{\"count\":2,\"max\":100,\"mean\":50.5,\"min\":1},\"rawValues\":{\"count\":2,\"max\":5,\"mean\":4,\"min\":3},\"temporalMetrics\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0,\"pLow\":0.9,\"unfavorableDurationSeconds\":90,\"unfavorableIntervals\":[{\"durationSeconds\":90,\"end\":\"2026-01-08T00:01:40.000Z\",\"start\":\"2026-01-08T00:00:10.000Z\"}],\"weightedMeanScore\":10.9}},\"temperature\":{\"normalizedScores\":{\"count\":10,\"max\":100,\"mean\":100,\"min\":100},\"rawValues\":{\"count\":10,\"max\":30,\"mean\":30,\"min\":30},\"temporalMetrics\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0,\"pLow\":0,\"unfavorableDurationSeconds\":0,\"unfavorableIntervals\":[],\"weightedMeanScore\":100}},\"ph\":{\"normalizedScores\":{\"count\":10,\"max\":100,\"mean\":100,\"min\":100},\"rawValues\":{\"count\":10,\"max\":8,\"mean\":8,\"min\":8},\"temporalMetrics\":{\"coveragePercen…",
+      "scenarioId": "C6-A",
+      "timings": {
+        "databaseQueryMs": 7.498999999836087,
+        "deterministicScoreMs": 0.10999999986961484,
+        "embeddingMs": 0,
+        "overheadMs": 0.0944000007584691,
+        "persistenceMs": 5.552699999883771,
+        "summaryMs": 0,
+        "totalMs": 13.256100000347942
+      }
+    },
+    {
+      "comparison": {
+        "metricComparisons": [
+          {
+            "absoluteError": 0,
+            "actual": 90,
+            "expected": 90,
+            "passed": true,
+            "path": "metadata.executionStats.dataCoverage.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 20,
+            "expected": 20,
+            "passed": true,
+            "path": "metadata.maximumContinuityGapSeconds",
+            "tolerance": 0
+          },
+          {
+            "absoluteError": 0,
+            "actual": 70,
+            "expected": 70,
+            "passed": true,
+            "path": "metadata.minimumCoveragePercentage",
+            "tolerance": 0
+          },
+          {
+            "absoluteError": 0,
+            "actual": 50,
+            "expected": 50,
+            "passed": true,
+            "path": "metadata.criticalThreshold",
+            "tolerance": 0
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.temperature.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.28,
+            "expected": 0.28,
+            "passed": true,
+            "path": "metadata.parameterWeights.temperature",
+            "tolerance": 1e-12
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.ph.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.22,
+            "expected": 0.22,
+            "passed": true,
+            "path": "metadata.parameterWeights.ph",
+            "tolerance": 1e-12
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.salinity.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.17,
+            "expected": 0.17,
+            "passed": true,
+            "path": "metadata.parameterWeights.salinity",
+            "tolerance": 1e-12
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.weightedMeanScore",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.pLow",
+            "tolerance": 1e-9
+          },
+          {
+            "absoluteError": 0,
+            "actual": 60,
+            "expected": 60,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.coveragePercentage",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 60,
+            "expected": 60,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.coveredDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 40,
+            "expected": 40,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.missingDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0,
+            "expected": 0,
+            "passed": true,
+            "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.unfavorableDurationSeconds",
+            "tolerance": 0.000001
+          },
+          {
+            "absoluteError": 0,
+            "actual": 0.33,
+            "expected": 0.33,
+            "passed": true,
+            "path": "metadata.parameterWeights.dissolvedOxygen",
+            "tolerance": 1e-12
+          }
+        ],
+        "passed": true,
+        "scoreComparisons": [
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "finalScore",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "parameterScores.temperature",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "parameterScores.ph",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "parameterScores.salinity",
+            "tolerance": 0.05
+          },
+          {
+            "absoluteError": 0,
+            "actual": 100,
+            "expected": 100,
+            "passed": true,
+            "path": "parameterScores.dissolvedOxygen",
+            "tolerance": 0.05
+          }
+        ],
+        "scoreErrorSummary": {
+          "comparisonCount": 5,
+          "maximumAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "passed": true,
+          "targets": {
+            "maximumAbsoluteError": 0.05,
+            "meanAbsoluteError": 0.01
+          }
+        },
+        "structuralComparisons": [
+          {
+            "actual": null,
+            "expected": null,
+            "passed": true,
+            "path": "aiSummary"
+          },
+          {
+            "actual": 1,
+            "expected": 1,
+            "passed": true,
+            "path": "pondId"
+          },
+          {
+            "actual": "2026-01-09T00:00:00.000Z",
+            "expected": "2026-01-09T00:00:00.000Z",
+            "passed": true,
+            "path": "startDate"
+          },
+          {
+            "actual": "2026-01-09T00:01:40.000Z",
+            "expected": "2026-01-09T00:01:40.000Z",
+            "passed": true,
+            "path": "endDate"
+          },
+          {
+            "actual": "[start,end)",
+            "expected": "[start,end)",
+            "passed": true,
+            "path": "metadata.windowConvention"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "metadata.executionStats.dataCoverage.hasSufficientCoverage"
+          },
+          {
+            "actual": [],
+            "expected": [],
+            "passed": true,
+            "path": "metadata.executionStats.dataCoverage.missingParameters"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "executionTimings.includedPhases.databaseQuery"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "executionTimings.includedPhases.deterministicScore"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "executionTimings.includedPhases.embedding"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "passed": true,
+            "path": "executionTimings.includedPhases.persistence"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "executionTimings.includedPhases.serialization"
+          },
+          {
+            "actual": false,
+            "expected": false,
+            "passed": true,
+            "path": "executionTimings.includedPhases.summary"
+          }
+        ]
+      },
+      "databaseFixturePassed": true,
+      "httpDurationMs": 12.869199999999978,
+      "httpStatus": 200,
+      "passed": true,
+      "persistence": {
+        "analysisId": 49,
+        "analysisResultDelta": 1,
+        "embeddingCount": 0,
+        "passed": true,
+        "summaryCount": 0
+      },
+      "responseText": "{\"aiSummary\":null,\"endDate\":\"2026-01-09T00:01:40.000Z\",\"finalScore\":100,\"metadata\":{\"criticalThreshold\":50,\"executionStats\":{\"dataCoverage\":{\"coveragePercentage\":90,\"hasSufficientCoverage\":false,\"minimumRequiredPercentage\":70,\"missingParameters\":[],\"parameterCoverage\":{\"dissolvedOxygen\":{\"coveragePercentage\":60,\"coveredDurationSeconds\":60,\"missingDurationSeconds\":40},\"temperature\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0},\"ph\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0},\"salinity\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0}},\"presentParameters\":[\"dissolvedOxygen\",\"temperature\",\"ph\",\"salinity\"]},\"measurementsByParameter\":{\"dissolvedOxygen\":5,\"temperature\":10,\"ph\":10,\"salinity\":10},\"timeRange\":{\"actualEnd\":\"2026-01-09T00:01:30.000Z\",\"actualStart\":\"2026-01-09T00:00:00.000Z\",\"requestedEnd\":\"2026-01-09T00:01:40.000Z\",\"requestedStart\":\"2026-01-09T00:00:00.000Z\"},\"totalMeasurements\":35},\"maximumContinuityGapSeconds\":20,\"minimumCoveragePercentage\":70,\"parameterStats\":{\"dissolvedOxygen\":{\"normalizedScores\":{\"count\":5,\"max\":100,\"mean\":100,\"min\":100},\"rawValues\":{\"count\":5,\"max\":5,\"mean\":5,\"min\":5},\"temporalMetrics\":{\"coveragePercentage\":60,\"coveredDurationSeconds\":60,\"missingDurationSeconds\":40,\"pLow\":0,\"unfavorableDurationSeconds\":0,\"unfavorableIntervals\":[],\"weightedMeanScore\":100}},\"temperature\":{\"normalizedScores\":{\"count\":10,\"max\":100,\"mean\":100,\"min\":100},\"rawValues\":{\"count\":10,\"max\":30,\"mean\":30,\"min\":30},\"temporalMetrics\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0,\"pLow\":0,\"unfavorableDurationSeconds\":0,\"unfavorableIntervals\":[],\"weightedMeanScore\":100}},\"ph\":{\"normalizedScores\":{\"count\":10,\"max\":100,\"mean\":100,\"min\":100},\"rawValues\":{\"count\":10,\"max\":8,\"mean\":8,\"min\":8},\"temporalMetrics\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0,\"pLow\":0,\"unfavorableDurationSeconds\":0,\"un…",
+      "scenarioId": "C6-B",
+      "timings": {
+        "databaseQueryMs": 7.152000000234693,
+        "deterministicScoreMs": 0.06009999988600612,
+        "embeddingMs": 0,
+        "overheadMs": 0.06570000015199184,
+        "persistenceMs": 4.0537999998778105,
+        "summaryMs": 0,
+        "totalMs": 11.331600000150502
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "startedAt": "2026-09-19T20:10:51.873Z"
+}

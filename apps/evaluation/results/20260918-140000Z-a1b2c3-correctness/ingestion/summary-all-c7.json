@@ -1,0 +1,351 @@
+{
+  "c7": {
+    "acceptedControls": [
+      {
+        "actualPersistenceDelta": 1,
+        "expectedPersistenceDelta": 1,
+        "fixtureId": "finite-unusual-value",
+        "passed": true,
+        "statuses": [
+          201
+        ]
+      }
+    ],
+    "invalidCases": [
+      {
+        "actualPersistenceDelta": 0,
+        "expectedPersistenceDelta": 0,
+        "fixtureId": "missing-pond-id",
+        "passed": true,
+        "statuses": [
+          422
+        ]
+      },
+      {
+        "actualPersistenceDelta": 0,
+        "expectedPersistenceDelta": 0,
+        "fixtureId": "missing-cycle-id",
+        "passed": true,
+        "statuses": [
+          422
+        ]
+      },
+      {
+        "actualPersistenceDelta": 0,
+        "expectedPersistenceDelta": 0,
+        "fixtureId": "missing-recorded-at",
+        "passed": true,
+        "statuses": [
+          422
+        ]
+      },
+      {
+        "actualPersistenceDelta": 0,
+        "expectedPersistenceDelta": 0,
+        "fixtureId": "malformed-recorded-at",
+        "passed": true,
+        "statuses": [
+          422
+        ]
+      },
+      {
+        "actualPersistenceDelta": 0,
+        "expectedPersistenceDelta": 0,
+        "fixtureId": "missing-parameter-code",
+        "passed": true,
+        "statuses": [
+          422
+        ]
+      },
+      {
+        "actualPersistenceDelta": 0,
+        "expectedPersistenceDelta": 0,
+        "fixtureId": "unsupported-parameter-code",
+        "passed": true,
+        "statuses": [
+          422
+        ]
+      },
+      {
+        "actualPersistenceDelta": 0,
+        "expectedPersistenceDelta": 0,
+        "fixtureId": "missing-value",
+        "passed": true,
+        "statuses": [
+          422
+        ]
+      },
+      {
+        "actualPersistenceDelta": 0,
+        "expectedPersistenceDelta": 0,
+        "fixtureId": "nonnumeric-value",
+        "passed": true,
+        "statuses": [
+          422
+        ]
+      },
+      {
+        "actualPersistenceDelta": 0,
+        "expectedPersistenceDelta": 0,
+        "fixtureId": "missing-source-type",
+        "passed": true,
+        "statuses": [
+          422
+        ]
+      },
+      {
+        "actualPersistenceDelta": 0,
+        "expectedPersistenceDelta": 0,
+        "fixtureId": "invalid-unit",
+        "passed": true,
+        "statuses": [
+          422
+        ]
+      },
+      {
+        "actualPersistenceDelta": 0,
+        "expectedPersistenceDelta": 0,
+        "fixtureId": "incompatible-field-types",
+        "passed": true,
+        "statuses": [
+          422
+        ]
+      },
+      {
+        "actualPersistenceDelta": 0,
+        "expectedPersistenceDelta": 0,
+        "fixtureId": "malformed-json",
+        "passed": true,
+        "statuses": [
+          400
+        ]
+      },
+      {
+        "actualPersistenceDelta": 0,
+        "expectedPersistenceDelta": 0,
+        "fixtureId": "nonexistent-pond",
+        "passed": true,
+        "statuses": [
+          422
+        ]
+      },
+      {
+        "actualPersistenceDelta": 0,
+        "expectedPersistenceDelta": 0,
+        "fixtureId": "cycle-pond-mismatch",
+        "passed": true,
+        "statuses": [
+          422
+        ]
+      },
+      {
+        "actualPersistenceDelta": 1,
+        "expectedPersistenceDelta": 1,
+        "fixtureId": "duplicate-measurement-identity",
+        "passed": true,
+        "statuses": [
+          201,
+          500
+        ]
+      }
+    ],
+    "invalidRejectionRate": 1,
+    "passed": true
+  },
+  "databaseTarget": {
+    "database": "report_flow_eval",
+    "host": "localhost",
+    "port": 5432,
+    "sslMode": null
+  },
+  "endedAt": "2026-09-19T20:04:33.894Z",
+  "httpTarget": {
+    "baseUrl": "http://localhost:3000",
+    "host": "localhost",
+    "isLoopback": true,
+    "port": 3000,
+    "protocol": "http:"
+  },
+  "passed": true,
+  "scenarios": [
+    {
+      "acceptedCount": 40,
+      "expectedCount": 40,
+      "passed": true,
+      "persistedCountAfter": 40,
+      "persistedCountBefore": 0,
+      "persistenceComparison": {
+        "actualCount": 40,
+        "duplicateActualIdentities": [],
+        "expectedCount": 40,
+        "fieldMismatchCount": 0,
+        "fieldMismatchSamples": [],
+        "missingIdentities": [],
+        "passed": true,
+        "unexpectedIdentities": []
+      },
+      "rejectedCount": 0,
+      "scenarioId": "C1",
+      "statusCounts": {
+        "201": 40
+      }
+    },
+    {
+      "acceptedCount": 40,
+      "expectedCount": 40,
+      "passed": true,
+      "persistedCountAfter": 40,
+      "persistedCountBefore": 0,
+      "persistenceComparison": {
+        "actualCount": 40,
+        "duplicateActualIdentities": [],
+        "expectedCount": 40,
+        "fieldMismatchCount": 0,
+        "fieldMismatchSamples": [],
+        "missingIdentities": [],
+        "passed": true,
+        "unexpectedIdentities": []
+      },
+      "rejectedCount": 0,
+      "scenarioId": "C2",
+      "statusCounts": {
+        "201": 40
+      }
+    },
+    {
+      "acceptedCount": 160,
+      "expectedCount": 160,
+      "passed": true,
+      "persistedCountAfter": 160,
+      "persistedCountBefore": 0,
+      "persistenceComparison": {
+        "actualCount": 160,
+        "duplicateActualIdentities": [],
+        "expectedCount": 160,
+        "fieldMismatchCount": 0,
+        "fieldMismatchSamples": [],
+        "missingIdentities": [],
+        "passed": true,
+        "unexpectedIdentities": []
+      },
+      "rejectedCount": 0,
+      "scenarioId": "C3-25",
+      "statusCounts": {
+        "201": 160
+      }
+    },
+    {
+      "acceptedCount": 160,
+      "expectedCount": 160,
+      "passed": true,
+      "persistedCountAfter": 160,
+      "persistedCountBefore": 0,
+      "persistenceComparison": {
+        "actualCount": 160,
+        "duplicateActualIdentities": [],
+        "expectedCount": 160,
+        "fieldMismatchCount": 0,
+        "fieldMismatchSamples": [],
+        "missingIdentities": [],
+        "passed": true,
+        "unexpectedIdentities": []
+      },
+      "rejectedCount": 0,
+      "scenarioId": "C3-50",
+      "statusCounts": {
+        "201": 160
+      }
+    },
+    {
+      "acceptedCount": 34560,
+      "expectedCount": 34560,
+      "passed": true,
+      "persistedCountAfter": 34560,
+      "persistedCountBefore": 0,
+      "persistenceComparison": {
+        "actualCount": 34560,
+        "duplicateActualIdentities": [],
+        "expectedCount": 34560,
+        "fieldMismatchCount": 0,
+        "fieldMismatchSamples": [],
+        "missingIdentities": [],
+        "passed": true,
+        "unexpectedIdentities": []
+      },
+      "rejectedCount": 0,
+      "scenarioId": "C4",
+      "statusCounts": {
+        "201": 34560
+      }
+    },
+    {
+      "acceptedCount": 40,
+      "expectedCount": 40,
+      "passed": true,
+      "persistedCountAfter": 40,
+      "persistedCountBefore": 0,
+      "persistenceComparison": {
+        "actualCount": 40,
+        "duplicateActualIdentities": [],
+        "expectedCount": 40,
+        "fieldMismatchCount": 0,
+        "fieldMismatchSamples": [],
+        "missingIdentities": [],
+        "passed": true,
+        "unexpectedIdentities": []
+      },
+      "rejectedCount": 0,
+      "scenarioId": "C5",
+      "statusCounts": {
+        "201": 40
+      }
+    },
+    {
+      "acceptedCount": 32,
+      "expectedCount": 32,
+      "passed": true,
+      "persistedCountAfter": 32,
+      "persistedCountBefore": 0,
+      "persistenceComparison": {
+        "actualCount": 32,
+        "duplicateActualIdentities": [],
+        "expectedCount": 32,
+        "fieldMismatchCount": 0,
+        "fieldMismatchSamples": [],
+        "missingIdentities": [],
+        "passed": true,
+        "unexpectedIdentities": []
+      },
+      "rejectedCount": 0,
+      "scenarioId": "C6-A",
+      "statusCounts": {
+        "201": 32
+      }
+    },
+    {
+      "acceptedCount": 35,
+      "expectedCount": 35,
+      "passed": true,
+      "persistedCountAfter": 35,
+      "persistedCountBefore": 0,
+      "persistenceComparison": {
+        "actualCount": 35,
+        "duplicateActualIdentities": [],
+        "expectedCount": 35,
+        "fieldMismatchCount": 0,
+        "fieldMismatchSamples": [],
+        "missingIdentities": [],
+        "passed": true,
+        "unexpectedIdentities": []
+      },
+      "rejectedCount": 0,
+      "scenarioId": "C6-B",
+      "statusCounts": {
+        "201": 35
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "startedAt": "2026-09-19T20:00:30.945Z",
+  "validPersistenceRatio": 1
+}

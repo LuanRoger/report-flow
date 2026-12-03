@@ -1,0 +1,1458 @@
+{
+  "comparison": {
+    "metricComparisons": [
+      {
+        "absoluteError": 0,
+        "actual": 100,
+        "expected": 100,
+        "passed": true,
+        "path": "metadata.executionStats.dataCoverage.coveragePercentage",
+        "tolerance": 0.000001
+      },
+      {
+        "absoluteError": 0,
+        "actual": 20,
+        "expected": 20,
+        "passed": true,
+        "path": "metadata.maximumContinuityGapSeconds",
+        "tolerance": 0
+      },
+      {
+        "absoluteError": 0,
+        "actual": 70,
+        "expected": 70,
+        "passed": true,
+        "path": "metadata.minimumCoveragePercentage",
+        "tolerance": 0
+      },
+      {
+        "absoluteError": 0,
+        "actual": 50,
+        "expected": 50,
+        "passed": true,
+        "path": "metadata.criticalThreshold",
+        "tolerance": 0
+      },
+      {
+        "absoluteError": 0,
+        "actual": 41.70011676021155,
+        "expected": 41.70011676021155,
+        "passed": true,
+        "path": "metadata.parameterStats.temperature.temporalMetrics.weightedMeanScore",
+        "tolerance": 0.000001
+      },
+      {
+        "absoluteError": 0,
+        "actual": 1,
+        "expected": 1,
+        "passed": true,
+        "path": "metadata.parameterStats.temperature.temporalMetrics.pLow",
+        "tolerance": 1e-9
+      },
+      {
+        "absoluteError": 0,
+        "actual": 100,
+        "expected": 100,
+        "passed": true,
+        "path": "metadata.parameterStats.temperature.temporalMetrics.coveragePercentage",
+        "tolerance": 0.000001
+      },
+      {
+        "absoluteError": 0,
+        "actual": 100,
+        "expected": 100,
+        "passed": true,
+        "path": "metadata.parameterStats.temperature.temporalMetrics.coveredDurationSeconds",
+        "tolerance": 0.000001
+      },
+      {
+        "absoluteError": 0,
+        "actual": 0,
+        "expected": 0,
+        "passed": true,
+        "path": "metadata.parameterStats.temperature.temporalMetrics.missingDurationSeconds",
+        "tolerance": 0.000001
+      },
+      {
+        "absoluteError": 0,
+        "actual": 100,
+        "expected": 100,
+        "passed": true,
+        "path": "metadata.parameterStats.temperature.temporalMetrics.unfavorableDurationSeconds",
+        "tolerance": 0.000001
+      },
+      {
+        "absoluteError": 0,
+        "actual": 0.28,
+        "expected": 0.28,
+        "passed": true,
+        "path": "metadata.parameterWeights.temperature",
+        "tolerance": 1e-12
+      },
+      {
+        "absoluteError": 0,
+        "actual": 41.70011676021155,
+        "expected": 41.70011676021155,
+        "passed": true,
+        "path": "metadata.parameterStats.ph.temporalMetrics.weightedMeanScore",
+        "tolerance": 0.000001
+      },
+      {
+        "absoluteError": 0,
+        "actual": 1,
+        "expected": 1,
+        "passed": true,
+        "path": "metadata.parameterStats.ph.temporalMetrics.pLow",
+        "tolerance": 1e-9
+      },
+      {
+        "absoluteError": 0,
+        "actual": 100,
+        "expected": 100,
+        "passed": true,
+        "path": "metadata.parameterStats.ph.temporalMetrics.coveragePercentage",
+        "tolerance": 0.000001
+      },
+      {
+        "absoluteError": 0,
+        "actual": 100,
+        "expected": 100,
+        "passed": true,
+        "path": "metadata.parameterStats.ph.temporalMetrics.coveredDurationSeconds",
+        "tolerance": 0.000001
+      },
+      {
+        "absoluteError": 0,
+        "actual": 0,
+        "expected": 0,
+        "passed": true,
+        "path": "metadata.parameterStats.ph.temporalMetrics.missingDurationSeconds",
+        "tolerance": 0.000001
+      },
+      {
+        "absoluteError": 0,
+        "actual": 100,
+        "expected": 100,
+        "passed": true,
+        "path": "metadata.parameterStats.ph.temporalMetrics.unfavorableDurationSeconds",
+        "tolerance": 0.000001
+      },
+      {
+        "absoluteError": 0,
+        "actual": 0.22,
+        "expected": 0.22,
+        "passed": true,
+        "path": "metadata.parameterWeights.ph",
+        "tolerance": 1e-12
+      },
+      {
+        "absoluteError": 0,
+        "actual": 41.70011676021155,
+        "expected": 41.70011676021155,
+        "passed": true,
+        "path": "metadata.parameterStats.salinity.temporalMetrics.weightedMeanScore",
+        "tolerance": 0.000001
+      },
+      {
+        "absoluteError": 0,
+        "actual": 1,
+        "expected": 1,
+        "passed": true,
+        "path": "metadata.parameterStats.salinity.temporalMetrics.pLow",
+        "tolerance": 1e-9
+      },
+      {
+        "absoluteError": 0,
+        "actual": 100,
+        "expected": 100,
+        "passed": true,
+        "path": "metadata.parameterStats.salinity.temporalMetrics.coveragePercentage",
+        "tolerance": 0.000001
+      },
+      {
+        "absoluteError": 0,
+        "actual": 100,
+        "expected": 100,
+        "passed": true,
+        "path": "metadata.parameterStats.salinity.temporalMetrics.coveredDurationSeconds",
+        "tolerance": 0.000001
+      },
+      {
+        "absoluteError": 0,
+        "actual": 0,
+        "expected": 0,
+        "passed": true,
+        "path": "metadata.parameterStats.salinity.temporalMetrics.missingDurationSeconds",
+        "tolerance": 0.000001
+      },
+      {
+        "absoluteError": 0,
+        "actual": 100,
+        "expected": 100,
+        "passed": true,
+        "path": "metadata.parameterStats.salinity.temporalMetrics.unfavorableDurationSeconds",
+        "tolerance": 0.000001
+      },
+      {
+        "absoluteError": 0,
+        "actual": 0.17,
+        "expected": 0.17,
+        "passed": true,
+        "path": "metadata.parameterWeights.salinity",
+        "tolerance": 1e-12
+      },
+      {
+        "absoluteError": 0,
+        "actual": 1,
+        "expected": 1,
+        "passed": true,
+        "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.weightedMeanScore",
+        "tolerance": 0.000001
+      },
+      {
+        "absoluteError": 0,
+        "actual": 1,
+        "expected": 1,
+        "passed": true,
+        "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.pLow",
+        "tolerance": 1e-9
+      },
+      {
+        "absoluteError": 0,
+        "actual": 100,
+        "expected": 100,
+        "passed": true,
+        "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.coveragePercentage",
+        "tolerance": 0.000001
+      },
+      {
+        "absoluteError": 0,
+        "actual": 100,
+        "expected": 100,
+        "passed": true,
+        "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.coveredDurationSeconds",
+        "tolerance": 0.000001
+      },
+      {
+        "absoluteError": 0,
+        "actual": 0,
+        "expected": 0,
+        "passed": true,
+        "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.missingDurationSeconds",
+        "tolerance": 0.000001
+      },
+      {
+        "absoluteError": 0,
+        "actual": 100,
+        "expected": 100,
+        "passed": true,
+        "path": "metadata.parameterStats.dissolvedOxygen.temporalMetrics.unfavorableDurationSeconds",
+        "tolerance": 0.000001
+      },
+      {
+        "absoluteError": 0,
+        "actual": 0.33,
+        "expected": 0.33,
+        "passed": true,
+        "path": "metadata.parameterWeights.dissolvedOxygen",
+        "tolerance": 1e-12
+      }
+    ],
+    "passed": true,
+    "scoreComparisons": [
+      {
+        "absoluteError": 1.7763568394002505e-15,
+        "actual": 14.634539114670869,
+        "expected": 14.63453911467087,
+        "passed": true,
+        "path": "finalScore",
+        "tolerance": 0.05
+      },
+      {
+        "absoluteError": 0,
+        "actual": 21.350058380105775,
+        "expected": 21.350058380105775,
+        "passed": true,
+        "path": "parameterScores.temperature",
+        "tolerance": 0.05
+      },
+      {
+        "absoluteError": 0,
+        "actual": 21.350058380105775,
+        "expected": 21.350058380105775,
+        "passed": true,
+        "path": "parameterScores.ph",
+        "tolerance": 0.05
+      },
+      {
+        "absoluteError": 0,
+        "actual": 21.350058380105775,
+        "expected": 21.350058380105775,
+        "passed": true,
+        "path": "parameterScores.salinity",
+        "tolerance": 0.05
+      },
+      {
+        "absoluteError": 0,
+        "actual": 1,
+        "expected": 1,
+        "passed": true,
+        "path": "parameterScores.dissolvedOxygen",
+        "tolerance": 0.05
+      }
+    ],
+    "scoreErrorSummary": {
+      "comparisonCount": 5,
+      "maximumAbsoluteError": 1.7763568394002505e-15,
+      "meanAbsoluteError": 3.552713678800501e-16,
+      "passed": true,
+      "targets": {
+        "maximumAbsoluteError": 0.05,
+        "meanAbsoluteError": 0.01
+      }
+    },
+    "structuralComparisons": [
+      {
+        "actual": null,
+        "expected": null,
+        "passed": true,
+        "path": "aiSummary"
+      },
+      {
+        "actual": 1,
+        "expected": 1,
+        "passed": true,
+        "path": "pondId"
+      },
+      {
+        "actual": "2026-01-07T00:00:00.000Z",
+        "expected": "2026-01-07T00:00:00.000Z",
+        "passed": true,
+        "path": "startDate"
+      },
+      {
+        "actual": "2026-01-07T00:01:40.000Z",
+        "expected": "2026-01-07T00:01:40.000Z",
+        "passed": true,
+        "path": "endDate"
+      },
+      {
+        "actual": "[start,end)",
+        "expected": "[start,end)",
+        "passed": true,
+        "path": "metadata.windowConvention"
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "passed": true,
+        "path": "metadata.executionStats.dataCoverage.hasSufficientCoverage"
+      },
+      {
+        "actual": [],
+        "expected": [],
+        "passed": true,
+        "path": "metadata.executionStats.dataCoverage.missingParameters"
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "passed": true,
+        "path": "executionTimings.includedPhases.databaseQuery"
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "passed": true,
+        "path": "executionTimings.includedPhases.deterministicScore"
+      },
+      {
+        "actual": false,
+        "expected": false,
+        "passed": true,
+        "path": "executionTimings.includedPhases.embedding"
+      },
+      {
+        "actual": true,
+        "expected": true,
+        "passed": true,
+        "path": "executionTimings.includedPhases.persistence"
+      },
+      {
+        "actual": false,
+        "expected": false,
+        "passed": true,
+        "path": "executionTimings.includedPhases.serialization"
+      },
+      {
+        "actual": false,
+        "expected": false,
+        "passed": true,
+        "path": "executionTimings.includedPhases.summary"
+      }
+    ]
+  },
+  "databaseFixturePassed": true,
+  "fixtureComparison": {
+    "actualCount": 40,
+    "duplicateActualIdentities": [],
+    "expectedCount": 40,
+    "fieldMismatchCount": 0,
+    "fieldMismatchSamples": [],
+    "missingIdentities": [],
+    "passed": true,
+    "unexpectedIdentities": []
+  },
+  "httpDurationMs": 14.226099999999974,
+  "httpStatus": 200,
+  "oracle": {
+    "finalScore": 14.63453911467087,
+    "hasSufficientCoverage": true,
+    "insufficientParameters": [],
+    "maximumContinuityGapSeconds": 20,
+    "minimumCoveragePerParameter": 0.7,
+    "overallCoverage": 1,
+    "parameterResults": {
+      "dissolvedOxygen": {
+        "coverage": 1,
+        "coveredDurationSeconds": 100,
+        "durationWeightedMean": 1,
+        "hasSufficientCoverage": true,
+        "insufficiencyReason": null,
+        "missingDurationSeconds": 0,
+        "missingIntervals": [],
+        "normalizedReadings": [
+          {
+            "recordedAt": "2026-01-07T00:00:00.000Z",
+            "score": 1,
+            "value": 3
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:10.000Z",
+            "score": 1,
+            "value": 3
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:20.000Z",
+            "score": 1,
+            "value": 3
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:30.000Z",
+            "score": 1,
+            "value": 3
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:40.000Z",
+            "score": 1,
+            "value": 3
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:50.000Z",
+            "score": 1,
+            "value": 3
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:00.000Z",
+            "score": 1,
+            "value": 3
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:10.000Z",
+            "score": 1,
+            "value": 3
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:20.000Z",
+            "score": 1,
+            "value": 3
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:30.000Z",
+            "score": 1,
+            "value": 3
+          }
+        ],
+        "parameterCode": "dissolvedOxygen",
+        "pLow": 1,
+        "rawReadings": [
+          {
+            "recordedAt": "2026-01-07T00:00:00.000Z",
+            "value": 3
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:10.000Z",
+            "value": 3
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:20.000Z",
+            "value": 3
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:30.000Z",
+            "value": 3
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:40.000Z",
+            "value": 3
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:50.000Z",
+            "value": 3
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:00.000Z",
+            "value": 3
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:10.000Z",
+            "value": 3
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:20.000Z",
+            "value": 3
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:30.000Z",
+            "value": 3
+          }
+        ],
+        "representedIntervals": [
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:00:10.000Z",
+            "readingRecordedAt": "2026-01-07T00:00:00.000Z",
+            "score": 1,
+            "start": "2026-01-07T00:00:00.000Z",
+            "unfavorable": true,
+            "value": 3
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:00:20.000Z",
+            "readingRecordedAt": "2026-01-07T00:00:10.000Z",
+            "score": 1,
+            "start": "2026-01-07T00:00:10.000Z",
+            "unfavorable": true,
+            "value": 3
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:00:30.000Z",
+            "readingRecordedAt": "2026-01-07T00:00:20.000Z",
+            "score": 1,
+            "start": "2026-01-07T00:00:20.000Z",
+            "unfavorable": true,
+            "value": 3
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:00:40.000Z",
+            "readingRecordedAt": "2026-01-07T00:00:30.000Z",
+            "score": 1,
+            "start": "2026-01-07T00:00:30.000Z",
+            "unfavorable": true,
+            "value": 3
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:00:50.000Z",
+            "readingRecordedAt": "2026-01-07T00:00:40.000Z",
+            "score": 1,
+            "start": "2026-01-07T00:00:40.000Z",
+            "unfavorable": true,
+            "value": 3
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:01:00.000Z",
+            "readingRecordedAt": "2026-01-07T00:00:50.000Z",
+            "score": 1,
+            "start": "2026-01-07T00:00:50.000Z",
+            "unfavorable": true,
+            "value": 3
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:01:10.000Z",
+            "readingRecordedAt": "2026-01-07T00:01:00.000Z",
+            "score": 1,
+            "start": "2026-01-07T00:01:00.000Z",
+            "unfavorable": true,
+            "value": 3
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:01:20.000Z",
+            "readingRecordedAt": "2026-01-07T00:01:10.000Z",
+            "score": 1,
+            "start": "2026-01-07T00:01:10.000Z",
+            "unfavorable": true,
+            "value": 3
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:01:30.000Z",
+            "readingRecordedAt": "2026-01-07T00:01:20.000Z",
+            "score": 1,
+            "start": "2026-01-07T00:01:20.000Z",
+            "unfavorable": true,
+            "value": 3
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:01:40.000Z",
+            "readingRecordedAt": "2026-01-07T00:01:30.000Z",
+            "score": 1,
+            "start": "2026-01-07T00:01:30.000Z",
+            "unfavorable": true,
+            "value": 3
+          }
+        ],
+        "requestedDurationSeconds": 100,
+        "status": "sufficient",
+        "temporalScore": 1,
+        "unfavorableDurationSeconds": 100
+      },
+      "ph": {
+        "coverage": 1,
+        "coveredDurationSeconds": 100,
+        "durationWeightedMean": 41.70011676021155,
+        "hasSufficientCoverage": true,
+        "insufficiencyReason": null,
+        "missingDurationSeconds": 0,
+        "missingIntervals": [],
+        "normalizedReadings": [
+          {
+            "recordedAt": "2026-01-07T00:00:00.000Z",
+            "score": 41.70011676021156,
+            "value": 7
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:10.000Z",
+            "score": 41.70011676021156,
+            "value": 7
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:20.000Z",
+            "score": 41.70011676021156,
+            "value": 7
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:30.000Z",
+            "score": 41.70011676021156,
+            "value": 7
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:40.000Z",
+            "score": 41.70011676021156,
+            "value": 7
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:50.000Z",
+            "score": 41.70011676021156,
+            "value": 7
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:00.000Z",
+            "score": 41.70011676021156,
+            "value": 7
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:10.000Z",
+            "score": 41.70011676021156,
+            "value": 7
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:20.000Z",
+            "score": 41.70011676021156,
+            "value": 7
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:30.000Z",
+            "score": 41.70011676021156,
+            "value": 7
+          }
+        ],
+        "parameterCode": "ph",
+        "pLow": 1,
+        "rawReadings": [
+          {
+            "recordedAt": "2026-01-07T00:00:00.000Z",
+            "value": 7
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:10.000Z",
+            "value": 7
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:20.000Z",
+            "value": 7
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:30.000Z",
+            "value": 7
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:40.000Z",
+            "value": 7
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:50.000Z",
+            "value": 7
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:00.000Z",
+            "value": 7
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:10.000Z",
+            "value": 7
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:20.000Z",
+            "value": 7
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:30.000Z",
+            "value": 7
+          }
+        ],
+        "representedIntervals": [
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:00:10.000Z",
+            "readingRecordedAt": "2026-01-07T00:00:00.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:00:00.000Z",
+            "unfavorable": true,
+            "value": 7
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:00:20.000Z",
+            "readingRecordedAt": "2026-01-07T00:00:10.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:00:10.000Z",
+            "unfavorable": true,
+            "value": 7
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:00:30.000Z",
+            "readingRecordedAt": "2026-01-07T00:00:20.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:00:20.000Z",
+            "unfavorable": true,
+            "value": 7
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:00:40.000Z",
+            "readingRecordedAt": "2026-01-07T00:00:30.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:00:30.000Z",
+            "unfavorable": true,
+            "value": 7
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:00:50.000Z",
+            "readingRecordedAt": "2026-01-07T00:00:40.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:00:40.000Z",
+            "unfavorable": true,
+            "value": 7
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:01:00.000Z",
+            "readingRecordedAt": "2026-01-07T00:00:50.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:00:50.000Z",
+            "unfavorable": true,
+            "value": 7
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:01:10.000Z",
+            "readingRecordedAt": "2026-01-07T00:01:00.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:01:00.000Z",
+            "unfavorable": true,
+            "value": 7
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:01:20.000Z",
+            "readingRecordedAt": "2026-01-07T00:01:10.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:01:10.000Z",
+            "unfavorable": true,
+            "value": 7
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:01:30.000Z",
+            "readingRecordedAt": "2026-01-07T00:01:20.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:01:20.000Z",
+            "unfavorable": true,
+            "value": 7
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:01:40.000Z",
+            "readingRecordedAt": "2026-01-07T00:01:30.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:01:30.000Z",
+            "unfavorable": true,
+            "value": 7
+          }
+        ],
+        "requestedDurationSeconds": 100,
+        "status": "sufficient",
+        "temporalScore": 21.350058380105775,
+        "unfavorableDurationSeconds": 100
+      },
+      "salinity": {
+        "coverage": 1,
+        "coveredDurationSeconds": 100,
+        "durationWeightedMean": 41.70011676021155,
+        "hasSufficientCoverage": true,
+        "insufficiencyReason": null,
+        "missingDurationSeconds": 0,
+        "missingIntervals": [],
+        "normalizedReadings": [
+          {
+            "recordedAt": "2026-01-07T00:00:00.000Z",
+            "score": 41.70011676021156,
+            "value": 30
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:10.000Z",
+            "score": 41.70011676021156,
+            "value": 30
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:20.000Z",
+            "score": 41.70011676021156,
+            "value": 30
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:30.000Z",
+            "score": 41.70011676021156,
+            "value": 30
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:40.000Z",
+            "score": 41.70011676021156,
+            "value": 30
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:50.000Z",
+            "score": 41.70011676021156,
+            "value": 30
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:00.000Z",
+            "score": 41.70011676021156,
+            "value": 30
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:10.000Z",
+            "score": 41.70011676021156,
+            "value": 30
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:20.000Z",
+            "score": 41.70011676021156,
+            "value": 30
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:30.000Z",
+            "score": 41.70011676021156,
+            "value": 30
+          }
+        ],
+        "parameterCode": "salinity",
+        "pLow": 1,
+        "rawReadings": [
+          {
+            "recordedAt": "2026-01-07T00:00:00.000Z",
+            "value": 30
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:10.000Z",
+            "value": 30
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:20.000Z",
+            "value": 30
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:30.000Z",
+            "value": 30
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:40.000Z",
+            "value": 30
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:50.000Z",
+            "value": 30
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:00.000Z",
+            "value": 30
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:10.000Z",
+            "value": 30
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:20.000Z",
+            "value": 30
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:30.000Z",
+            "value": 30
+          }
+        ],
+        "representedIntervals": [
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:00:10.000Z",
+            "readingRecordedAt": "2026-01-07T00:00:00.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:00:00.000Z",
+            "unfavorable": true,
+            "value": 30
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:00:20.000Z",
+            "readingRecordedAt": "2026-01-07T00:00:10.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:00:10.000Z",
+            "unfavorable": true,
+            "value": 30
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:00:30.000Z",
+            "readingRecordedAt": "2026-01-07T00:00:20.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:00:20.000Z",
+            "unfavorable": true,
+            "value": 30
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:00:40.000Z",
+            "readingRecordedAt": "2026-01-07T00:00:30.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:00:30.000Z",
+            "unfavorable": true,
+            "value": 30
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:00:50.000Z",
+            "readingRecordedAt": "2026-01-07T00:00:40.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:00:40.000Z",
+            "unfavorable": true,
+            "value": 30
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:01:00.000Z",
+            "readingRecordedAt": "2026-01-07T00:00:50.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:00:50.000Z",
+            "unfavorable": true,
+            "value": 30
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:01:10.000Z",
+            "readingRecordedAt": "2026-01-07T00:01:00.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:01:00.000Z",
+            "unfavorable": true,
+            "value": 30
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:01:20.000Z",
+            "readingRecordedAt": "2026-01-07T00:01:10.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:01:10.000Z",
+            "unfavorable": true,
+            "value": 30
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:01:30.000Z",
+            "readingRecordedAt": "2026-01-07T00:01:20.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:01:20.000Z",
+            "unfavorable": true,
+            "value": 30
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:01:40.000Z",
+            "readingRecordedAt": "2026-01-07T00:01:30.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:01:30.000Z",
+            "unfavorable": true,
+            "value": 30
+          }
+        ],
+        "requestedDurationSeconds": 100,
+        "status": "sufficient",
+        "temporalScore": 21.350058380105775,
+        "unfavorableDurationSeconds": 100
+      },
+      "temperature": {
+        "coverage": 1,
+        "coveredDurationSeconds": 100,
+        "durationWeightedMean": 41.70011676021155,
+        "hasSufficientCoverage": true,
+        "insufficiencyReason": null,
+        "missingDurationSeconds": 0,
+        "missingIntervals": [],
+        "normalizedReadings": [
+          {
+            "recordedAt": "2026-01-07T00:00:00.000Z",
+            "score": 41.70011676021156,
+            "value": 26
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:10.000Z",
+            "score": 41.70011676021156,
+            "value": 26
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:20.000Z",
+            "score": 41.70011676021156,
+            "value": 26
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:30.000Z",
+            "score": 41.70011676021156,
+            "value": 26
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:40.000Z",
+            "score": 41.70011676021156,
+            "value": 26
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:50.000Z",
+            "score": 41.70011676021156,
+            "value": 26
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:00.000Z",
+            "score": 41.70011676021156,
+            "value": 26
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:10.000Z",
+            "score": 41.70011676021156,
+            "value": 26
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:20.000Z",
+            "score": 41.70011676021156,
+            "value": 26
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:30.000Z",
+            "score": 41.70011676021156,
+            "value": 26
+          }
+        ],
+        "parameterCode": "temperature",
+        "pLow": 1,
+        "rawReadings": [
+          {
+            "recordedAt": "2026-01-07T00:00:00.000Z",
+            "value": 26
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:10.000Z",
+            "value": 26
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:20.000Z",
+            "value": 26
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:30.000Z",
+            "value": 26
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:40.000Z",
+            "value": 26
+          },
+          {
+            "recordedAt": "2026-01-07T00:00:50.000Z",
+            "value": 26
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:00.000Z",
+            "value": 26
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:10.000Z",
+            "value": 26
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:20.000Z",
+            "value": 26
+          },
+          {
+            "recordedAt": "2026-01-07T00:01:30.000Z",
+            "value": 26
+          }
+        ],
+        "representedIntervals": [
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:00:10.000Z",
+            "readingRecordedAt": "2026-01-07T00:00:00.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:00:00.000Z",
+            "unfavorable": true,
+            "value": 26
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:00:20.000Z",
+            "readingRecordedAt": "2026-01-07T00:00:10.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:00:10.000Z",
+            "unfavorable": true,
+            "value": 26
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:00:30.000Z",
+            "readingRecordedAt": "2026-01-07T00:00:20.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:00:20.000Z",
+            "unfavorable": true,
+            "value": 26
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:00:40.000Z",
+            "readingRecordedAt": "2026-01-07T00:00:30.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:00:30.000Z",
+            "unfavorable": true,
+            "value": 26
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:00:50.000Z",
+            "readingRecordedAt": "2026-01-07T00:00:40.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:00:40.000Z",
+            "unfavorable": true,
+            "value": 26
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:01:00.000Z",
+            "readingRecordedAt": "2026-01-07T00:00:50.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:00:50.000Z",
+            "unfavorable": true,
+            "value": 26
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:01:10.000Z",
+            "readingRecordedAt": "2026-01-07T00:01:00.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:01:00.000Z",
+            "unfavorable": true,
+            "value": 26
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:01:20.000Z",
+            "readingRecordedAt": "2026-01-07T00:01:10.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:01:10.000Z",
+            "unfavorable": true,
+            "value": 26
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:01:30.000Z",
+            "readingRecordedAt": "2026-01-07T00:01:20.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:01:20.000Z",
+            "unfavorable": true,
+            "value": 26
+          },
+          {
+            "durationSeconds": 10,
+            "end": "2026-01-07T00:01:40.000Z",
+            "readingRecordedAt": "2026-01-07T00:01:30.000Z",
+            "score": 41.70011676021156,
+            "start": "2026-01-07T00:01:30.000Z",
+            "unfavorable": true,
+            "value": 26
+          }
+        ],
+        "requestedDurationSeconds": 100,
+        "status": "sufficient",
+        "temporalScore": 21.350058380105775,
+        "unfavorableDurationSeconds": 100
+      }
+    },
+    "requestedWindow": {
+      "convention": "[start,end)",
+      "durationSeconds": 100,
+      "end": "2026-01-07T00:01:40.000Z",
+      "start": "2026-01-07T00:00:00.000Z"
+    },
+    "status": "sufficient"
+  },
+  "passed": true,
+  "persistence": {
+    "analysisId": 47,
+    "analysisResultDelta": 1,
+    "embeddingCount": 0,
+    "passed": true,
+    "summaryCount": 0
+  },
+  "response": {
+    "aiSummary": null,
+    "endDate": "2026-01-07T00:01:40.000Z",
+    "executionTimings": {
+      "databaseQueryMs": 6.64740000013262,
+      "deterministicScoreMs": 0.08400000026449561,
+      "embeddingMs": 0,
+      "includedPhases": {
+        "databaseQuery": true,
+        "deterministicScore": true,
+        "embedding": false,
+        "persistence": true,
+        "serialization": false,
+        "summary": false
+      },
+      "overheadMs": 0.06799999950453639,
+      "persistenceMs": 5.812799999956042,
+      "summaryMs": 0,
+      "totalMs": 12.612199999857694
+    },
+    "finalScore": 14.634539114670869,
+    "metadata": {
+      "criticalThreshold": 50,
+      "executionStats": {
+        "dataCoverage": {
+          "coveragePercentage": 100,
+          "hasSufficientCoverage": true,
+          "minimumRequiredPercentage": 70,
+          "missingParameters": [],
+          "parameterCoverage": {
+            "dissolvedOxygen": {
+              "coveragePercentage": 100,
+              "coveredDurationSeconds": 100,
+              "missingDurationSeconds": 0
+            },
+            "ph": {
+              "coveragePercentage": 100,
+              "coveredDurationSeconds": 100,
+              "missingDurationSeconds": 0
+            },
+            "salinity": {
+              "coveragePercentage": 100,
+              "coveredDurationSeconds": 100,
+              "missingDurationSeconds": 0
+            },
+            "temperature": {
+              "coveragePercentage": 100,
+              "coveredDurationSeconds": 100,
+              "missingDurationSeconds": 0
+            }
+          },
+          "presentParameters": [
+            "dissolvedOxygen",
+            "temperature",
+            "ph",
+            "salinity"
+          ]
+        },
+        "measurementsByParameter": {
+          "dissolvedOxygen": 10,
+          "ph": 10,
+          "salinity": 10,
+          "temperature": 10
+        },
+        "timeRange": {
+          "actualEnd": "2026-01-07T00:01:30.000Z",
+          "actualStart": "2026-01-07T00:00:00.000Z",
+          "requestedEnd": "2026-01-07T00:01:40.000Z",
+          "requestedStart": "2026-01-07T00:00:00.000Z"
+        },
+        "totalMeasurements": 40
+      },
+      "maximumContinuityGapSeconds": 20,
+      "minimumCoveragePercentage": 70,
+      "parameterStats": {
+        "dissolvedOxygen": {
+          "normalizedScores": {
+            "count": 10,
+            "max": 1,
+            "mean": 1,
+            "min": 1
+          },
+          "rawValues": {
+            "count": 10,
+            "max": 3,
+            "mean": 3,
+            "min": 3
+          },
+          "temporalMetrics": {
+            "coveragePercentage": 100,
+            "coveredDurationSeconds": 100,
+            "missingDurationSeconds": 0,
+            "pLow": 1,
+            "unfavorableDurationSeconds": 100,
+            "unfavorableIntervals": [
+              {
+                "durationSeconds": 100,
+                "end": "2026-01-07T00:01:40.000Z",
+                "start": "2026-01-07T00:00:00.000Z"
+              }
+            ],
+            "weightedMeanScore": 1
+          }
+        },
+        "ph": {
+          "normalizedScores": {
+            "count": 10,
+            "max": 41.70011676021156,
+            "mean": 41.700116760211564,
+            "min": 41.70011676021156
+          },
+          "rawValues": {
+            "count": 10,
+            "max": 7,
+            "mean": 7,
+            "min": 7
+          },
+          "temporalMetrics": {
+            "coveragePercentage": 100,
+            "coveredDurationSeconds": 100,
+            "missingDurationSeconds": 0,
+            "pLow": 1,
+            "unfavorableDurationSeconds": 100,
+            "unfavorableIntervals": [
+              {
+                "durationSeconds": 100,
+                "end": "2026-01-07T00:01:40.000Z",
+                "start": "2026-01-07T00:00:00.000Z"
+              }
+            ],
+            "weightedMeanScore": 41.70011676021155
+          }
+        },
+        "salinity": {
+          "normalizedScores": {
+            "count": 10,
+            "max": 41.70011676021156,
+            "mean": 41.700116760211564,
+            "min": 41.70011676021156
+          },
+          "rawValues": {
+            "count": 10,
+            "max": 30,
+            "mean": 30,
+            "min": 30
+          },
+          "temporalMetrics": {
+            "coveragePercentage": 100,
+            "coveredDurationSeconds": 100,
+            "missingDurationSeconds": 0,
+            "pLow": 1,
+            "unfavorableDurationSeconds": 100,
+            "unfavorableIntervals": [
+              {
+                "durationSeconds": 100,
+                "end": "2026-01-07T00:01:40.000Z",
+                "start": "2026-01-07T00:00:00.000Z"
+              }
+            ],
+            "weightedMeanScore": 41.70011676021155
+          }
+        },
+        "temperature": {
+          "normalizedScores": {
+            "count": 10,
+            "max": 41.70011676021156,
+            "mean": 41.700116760211564,
+            "min": 41.70011676021156
+          },
+          "rawValues": {
+            "count": 10,
+            "max": 26,
+            "mean": 26,
+            "min": 26
+          },
+          "temporalMetrics": {
+            "coveragePercentage": 100,
+            "coveredDurationSeconds": 100,
+            "missingDurationSeconds": 0,
+            "pLow": 1,
+            "unfavorableDurationSeconds": 100,
+            "unfavorableIntervals": [
+              {
+                "durationSeconds": 100,
+                "end": "2026-01-07T00:01:40.000Z",
+                "start": "2026-01-07T00:00:00.000Z"
+              }
+            ],
+            "weightedMeanScore": 41.70011676021155
+          }
+        }
+      },
+      "parameterWeights": {
+        "dissolvedOxygen": 0.33,
+        "ph": 0.22,
+        "salinity": 0.17,
+        "temperature": 0.28
+      },
+      "scoringModelVersion": "tcc-symmetric-oxygen-v1",
+      "windowConvention": "[start,end)"
+    },
+    "parameterScores": {
+      "dissolvedOxygen": 1,
+      "ph": 21.350058380105775,
+      "salinity": 21.350058380105775,
+      "temperature": 21.350058380105775
+    },
+    "pondId": 1,
+    "startDate": "2026-01-07T00:00:00.000Z"
+  },
+  "responseText": "{\"aiSummary\":null,\"endDate\":\"2026-01-07T00:01:40.000Z\",\"finalScore\":14.634539114670869,\"metadata\":{\"criticalThreshold\":50,\"executionStats\":{\"dataCoverage\":{\"coveragePercentage\":100,\"hasSufficientCoverage\":true,\"minimumRequiredPercentage\":70,\"missingParameters\":[],\"parameterCoverage\":{\"dissolvedOxygen\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0},\"temperature\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0},\"ph\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0},\"salinity\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0}},\"presentParameters\":[\"dissolvedOxygen\",\"temperature\",\"ph\",\"salinity\"]},\"measurementsByParameter\":{\"dissolvedOxygen\":10,\"temperature\":10,\"ph\":10,\"salinity\":10},\"timeRange\":{\"actualEnd\":\"2026-01-07T00:01:30.000Z\",\"actualStart\":\"2026-01-07T00:00:00.000Z\",\"requestedEnd\":\"2026-01-07T00:01:40.000Z\",\"requestedStart\":\"2026-01-07T00:00:00.000Z\"},\"totalMeasurements\":40},\"maximumContinuityGapSeconds\":20,\"minimumCoveragePercentage\":70,\"parameterStats\":{\"dissolvedOxygen\":{\"normalizedScores\":{\"count\":10,\"max\":1,\"mean\":1,\"min\":1},\"rawValues\":{\"count\":10,\"max\":3,\"mean\":3,\"min\":3},\"temporalMetrics\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0,\"pLow\":1,\"unfavorableDurationSeconds\":100,\"unfavorableIntervals\":[{\"durationSeconds\":100,\"end\":\"2026-01-07T00:01:40.000Z\",\"start\":\"2026-01-07T00:00:00.000Z\"}],\"weightedMeanScore\":1}},\"temperature\":{\"normalizedScores\":{\"count\":10,\"max\":41.70011676021156,\"mean\":41.700116760211564,\"min\":41.70011676021156},\"rawValues\":{\"count\":10,\"max\":26,\"mean\":26,\"min\":26},\"temporalMetrics\":{\"coveragePercentage\":100,\"coveredDurationSeconds\":100,\"missingDurationSeconds\":0,\"pLow\":1,\"unfavorableDurationSeconds\":100,\"unfavorableIntervals\":[{\"durationSeconds\":100,\"end\":\"2026-01-07T00:01:40.000Z\",\"start\":\"2026-01-07T00:00:00.000Z\"}],\"weightedMeanScore\":41.70011676021155}},\"ph\":{\"…",
+  "scenarioId": "C5",
+  "timings": {
+    "databaseQueryMs": 6.64740000013262,
+    "deterministicScoreMs": 0.08400000026449561,
+    "embeddingMs": 0,
+    "overheadMs": 0.06799999950453639,
+    "persistenceMs": 5.812799999956042,
+    "summaryMs": 0,
+    "totalMs": 12.612199999857694
+  }
+}

@@ -1,0 +1,2787 @@
+{
+  "answerableExecutionCount": 90,
+  "captureChecksum": "sha256:66246492f645840255552fd6398c1edf3d7e10a19eafdfe99a806a915cd90873",
+  "completeThreeTrialsPerCase": true,
+  "executions": [
+    {
+      "actualContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-direct-01",
+      "expectedContextIds": [
+        "ctx:c1:pond-001:7d:p01"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-direct-01",
+      "expectedContextIds": [
+        "ctx:c1:pond-001:7d:p01"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-direct-01",
+      "expectedContextIds": [
+        "ctx:c1:pond-001:7d:p01"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "caseId": "rag-direct-02",
+      "expectedContextIds": [
+        "ctx:c1:pond-001:7d:p01"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c2:pond-001:7d:p02"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "caseId": "rag-direct-02",
+      "expectedContextIds": [
+        "ctx:c1:pond-001:7d:p01"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c2:pond-001:7d:p02"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "caseId": "rag-direct-02",
+      "expectedContextIds": [
+        "ctx:c1:pond-001:7d:p01"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c2:pond-001:7d:p02"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c1:pond-001:7d:p01"
+      ],
+      "caseId": "rag-direct-03",
+      "expectedContextIds": [
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c1:pond-001:7d:p01"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c1:pond-001:7d:p01"
+      ],
+      "caseId": "rag-direct-03",
+      "expectedContextIds": [
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c1:pond-001:7d:p01"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c1:pond-001:7d:p01"
+      ],
+      "caseId": "rag-direct-03",
+      "expectedContextIds": [
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c1:pond-001:7d:p01"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "caseId": "rag-direct-04",
+      "expectedContextIds": [
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-b:pond-001:100s:p08"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "caseId": "rag-direct-04",
+      "expectedContextIds": [
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-b:pond-001:100s:p08"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "caseId": "rag-direct-04",
+      "expectedContextIds": [
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-b:pond-001:100s:p08"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "caseId": "rag-direct-05",
+      "expectedContextIds": [
+        "ctx:c3-25:pond-001:7d:p03"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:7d:p05"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "caseId": "rag-direct-05",
+      "expectedContextIds": [
+        "ctx:c3-25:pond-001:7d:p03"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:7d:p05"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "caseId": "rag-direct-05",
+      "expectedContextIds": [
+        "ctx:c3-25:pond-001:7d:p03"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:7d:p05"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "caseId": "rag-direct-06",
+      "expectedContextIds": [
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:7d:p05"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "caseId": "rag-direct-06",
+      "expectedContextIds": [
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:7d:p05"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "caseId": "rag-direct-06",
+      "expectedContextIds": [
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:7d:p05"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-direct-07",
+      "expectedContextIds": [
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-direct-07",
+      "expectedContextIds": [
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-direct-07",
+      "expectedContextIds": [
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-direct-08",
+      "expectedContextIds": [
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-direct-08",
+      "expectedContextIds": [
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-direct-08",
+      "expectedContextIds": [
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "caseId": "rag-direct-09",
+      "expectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "caseId": "rag-direct-09",
+      "expectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "caseId": "rag-direct-09",
+      "expectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "caseId": "rag-direct-10",
+      "expectedContextIds": [
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "caseId": "rag-direct-10",
+      "expectedContextIds": [
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "caseId": "rag-direct-10",
+      "expectedContextIds": [
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:30d:p09"
+      ],
+      "caseId": "rag-comparison-01",
+      "expectedContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:30d:p09"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:30d:p09"
+      ],
+      "caseId": "rag-comparison-01",
+      "expectedContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:30d:p09"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:30d:p09"
+      ],
+      "caseId": "rag-comparison-01",
+      "expectedContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:30d:p09"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:30d:p09"
+      ],
+      "caseId": "rag-comparison-02",
+      "expectedContextIds": [
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:30d:p09"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:30d:p09"
+      ],
+      "caseId": "rag-comparison-02",
+      "expectedContextIds": [
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:30d:p09"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:30d:p09"
+      ],
+      "caseId": "rag-comparison-02",
+      "expectedContextIds": [
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:30d:p09"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c1:pond-001:7d:p01"
+      ],
+      "caseId": "rag-comparison-03",
+      "expectedContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c1:pond-001:7d:p01"
+      ],
+      "caseId": "rag-comparison-03",
+      "expectedContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c1:pond-001:7d:p01"
+      ],
+      "caseId": "rag-comparison-03",
+      "expectedContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-comparison-04",
+      "expectedContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-comparison-04",
+      "expectedContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-comparison-04",
+      "expectedContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "caseId": "rag-comparison-05",
+      "expectedContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c6-b:pond-001:100s:p08"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "caseId": "rag-comparison-05",
+      "expectedContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c6-b:pond-001:100s:p08"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "caseId": "rag-comparison-05",
+      "expectedContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c6-b:pond-001:100s:p08"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:30d:p09"
+      ],
+      "caseId": "rag-comparison-06",
+      "expectedContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:30d:p09"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:30d:p09"
+      ],
+      "caseId": "rag-comparison-06",
+      "expectedContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:30d:p09"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:30d:p09"
+      ],
+      "caseId": "rag-comparison-06",
+      "expectedContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:30d:p09"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "caseId": "rag-comparison-07",
+      "expectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c2:pond-001:7d:p02"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "caseId": "rag-comparison-07",
+      "expectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c2:pond-001:7d:p02"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "caseId": "rag-comparison-07",
+      "expectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c2:pond-001:7d:p02"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "caseId": "rag-comparison-08",
+      "expectedContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "pondScopePassed": true,
+      "recallAt5": 0.5,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-b:pond-001:100s:p08"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "caseId": "rag-comparison-08",
+      "expectedContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "pondScopePassed": true,
+      "recallAt5": 0.5,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-b:pond-001:100s:p08"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "caseId": "rag-comparison-08",
+      "expectedContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "pondScopePassed": true,
+      "recallAt5": 0.5,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-b:pond-001:100s:p08"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c6-a:pond-001:100s:p07"
+      ],
+      "caseId": "rag-comparison-09",
+      "expectedContextIds": [
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c6-a:pond-001:100s:p07"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c6-a:pond-001:100s:p07"
+      ],
+      "caseId": "rag-comparison-09",
+      "expectedContextIds": [
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c6-a:pond-001:100s:p07"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c6-a:pond-001:100s:p07"
+      ],
+      "caseId": "rag-comparison-09",
+      "expectedContextIds": [
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c6-a:pond-001:100s:p07"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-comparison-10",
+      "expectedContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-comparison-10",
+      "expectedContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-comparison-10",
+      "expectedContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "caseId": "rag-event-01",
+      "expectedContextIds": [
+        "ctx:c3-25:pond-001:7d:p03"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c6-b:pond-001:100s:p08"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "caseId": "rag-event-01",
+      "expectedContextIds": [
+        "ctx:c3-25:pond-001:7d:p03"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c6-b:pond-001:100s:p08"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "caseId": "rag-event-01",
+      "expectedContextIds": [
+        "ctx:c3-25:pond-001:7d:p03"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c6-b:pond-001:100s:p08"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "caseId": "rag-event-02",
+      "expectedContextIds": [
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c5:pond-001:7d:p06"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "caseId": "rag-event-02",
+      "expectedContextIds": [
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c5:pond-001:7d:p06"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "caseId": "rag-event-02",
+      "expectedContextIds": [
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c5:pond-001:7d:p06"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-event-03",
+      "expectedContextIds": [
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-event-03",
+      "expectedContextIds": [
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-event-03",
+      "expectedContextIds": [
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "caseId": "rag-event-04",
+      "expectedContextIds": [
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c2:pond-001:7d:p02"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "caseId": "rag-event-04",
+      "expectedContextIds": [
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c2:pond-001:7d:p02"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "caseId": "rag-event-04",
+      "expectedContextIds": [
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c2:pond-001:7d:p02"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c6-a:pond-001:100s:p07"
+      ],
+      "caseId": "rag-event-05",
+      "expectedContextIds": [
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c6-a:pond-001:100s:p07"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c6-a:pond-001:100s:p07"
+      ],
+      "caseId": "rag-event-05",
+      "expectedContextIds": [
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c6-a:pond-001:100s:p07"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c6-a:pond-001:100s:p07"
+      ],
+      "caseId": "rag-event-05",
+      "expectedContextIds": [
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c6-a:pond-001:100s:p07"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-event-06",
+      "expectedContextIds": [
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-event-06",
+      "expectedContextIds": [
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-event-06",
+      "expectedContextIds": [
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-event-07",
+      "expectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-event-07",
+      "expectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-event-07",
+      "expectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "caseId": "rag-event-08",
+      "expectedContextIds": [
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "caseId": "rag-event-08",
+      "expectedContextIds": [
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "caseId": "rag-event-08",
+      "expectedContextIds": [
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c3-25:pond-001:7d:p03"
+      ],
+      "caseId": "rag-event-09",
+      "expectedContextIds": [
+        "ctx:c1:pond-001:7d:p01"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c3-25:pond-001:7d:p03"
+      ],
+      "caseId": "rag-event-09",
+      "expectedContextIds": [
+        "ctx:c1:pond-001:7d:p01"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c3-25:pond-001:7d:p03"
+      ],
+      "caseId": "rag-event-09",
+      "expectedContextIds": [
+        "ctx:c1:pond-001:7d:p01"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c1:pond-001:7d:p01"
+      ],
+      "caseId": "rag-event-10",
+      "expectedContextIds": [
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c1:pond-001:7d:p01"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c1:pond-001:7d:p01"
+      ],
+      "caseId": "rag-event-10",
+      "expectedContextIds": [
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c1:pond-001:7d:p01"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c1:pond-001:7d:p01"
+      ],
+      "caseId": "rag-event-10",
+      "expectedContextIds": [
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": 1,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c1:pond-001:7d:p01"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "caseId": "rag-insufficient-01",
+      "expectedContextIds": [],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c4:pond-001:7d:p05"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "caseId": "rag-insufficient-01",
+      "expectedContextIds": [],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c4:pond-001:7d:p05"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "caseId": "rag-insufficient-01",
+      "expectedContextIds": [],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c4:pond-001:7d:p05"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "caseId": "rag-insufficient-02",
+      "expectedContextIds": [
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:30d:p09"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "caseId": "rag-insufficient-02",
+      "expectedContextIds": [
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:30d:p09"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "caseId": "rag-insufficient-02",
+      "expectedContextIds": [
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:30d:p09"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "caseId": "rag-insufficient-03",
+      "expectedContextIds": [
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c5:pond-001:7d:p06"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "caseId": "rag-insufficient-03",
+      "expectedContextIds": [
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c5:pond-001:7d:p06"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "caseId": "rag-insufficient-03",
+      "expectedContextIds": [
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c5:pond-001:7d:p06"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "caseId": "rag-insufficient-04",
+      "expectedContextIds": [
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c2:pond-001:7d:p02"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "caseId": "rag-insufficient-04",
+      "expectedContextIds": [
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c2:pond-001:7d:p02"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "caseId": "rag-insufficient-04",
+      "expectedContextIds": [
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c3-25:pond-001:7d:p03",
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c2:pond-001:7d:p02"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-insufficient-05",
+      "expectedContextIds": [
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-insufficient-05",
+      "expectedContextIds": [
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-insufficient-05",
+      "expectedContextIds": [
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-insufficient-06",
+      "expectedContextIds": [
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-insufficient-06",
+      "expectedContextIds": [
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-50:pond-001:7d:p04"
+      ],
+      "caseId": "rag-insufficient-06",
+      "expectedContextIds": [
+        "ctx:c4:pond-001:7d:p05"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-50:pond-001:7d:p04"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "caseId": "rag-insufficient-07",
+      "expectedContextIds": [
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-b:pond-001:100s:p08"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "caseId": "rag-insufficient-07",
+      "expectedContextIds": [
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-b:pond-001:100s:p08"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c5:pond-001:7d:p06",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "caseId": "rag-insufficient-07",
+      "expectedContextIds": [
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c6-b:pond-001:100s:p08"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "caseId": "rag-insufficient-08",
+      "expectedContextIds": [
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "caseId": "rag-insufficient-08",
+      "expectedContextIds": [
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "caseId": "rag-insufficient-08",
+      "expectedContextIds": [
+        "ctx:c6-b:pond-001:100s:p08"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c6-a:pond-001:100s:p07",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c4:pond-001:30d:p09",
+        "ctx:c5:pond-001:7d:p06"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c4:pond-001:30d:p09"
+      ],
+      "caseId": "rag-insufficient-09",
+      "expectedContextIds": [
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c4:pond-001:30d:p09"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c4:pond-001:30d:p09"
+      ],
+      "caseId": "rag-insufficient-09",
+      "expectedContextIds": [
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c4:pond-001:30d:p09"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c4:pond-001:30d:p09"
+      ],
+      "caseId": "rag-insufficient-09",
+      "expectedContextIds": [
+        "ctx:c2:pond-001:7d:p02"
+      ],
+      "missingContextIds": [],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c4:pond-001:7d:p05",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c4:pond-001:30d:p09"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-25:pond-001:7d:p03"
+      ],
+      "caseId": "rag-insufficient-10",
+      "expectedContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 1,
+      "unexpectedContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-25:pond-001:7d:p03"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-25:pond-001:7d:p03"
+      ],
+      "caseId": "rag-insufficient-10",
+      "expectedContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 2,
+      "unexpectedContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-25:pond-001:7d:p03"
+      ]
+    },
+    {
+      "actualContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-25:pond-001:7d:p03"
+      ],
+      "caseId": "rag-insufficient-10",
+      "expectedContextIds": [
+        "ctx:c1:pond-001:7d:p01",
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "missingContextIds": [
+        "ctx:c5:pond-001:7d:p06"
+      ],
+      "pondScopePassed": true,
+      "recallAt5": null,
+      "trial": 3,
+      "unexpectedContextIds": [
+        "ctx:c2:pond-001:7d:p02",
+        "ctx:c3-50:pond-001:7d:p04",
+        "ctx:c6-b:pond-001:100s:p08",
+        "ctx:c3-25:pond-001:7d:p03"
+      ]
+    }
+  ],
+  "goldChecksum": "sha256:c7e77f1738aedf5e79dd37ef06af125b680a830856357b78d3270aeaba20814c",
+  "meanRecallAt5": 0.9833333333333333,
+  "passed": true,
+  "schemaVersion": 1,
+  "targetMeanRecallAt5": 0.9
+}
