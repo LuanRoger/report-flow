@@ -1,0 +1,248 @@
+.slidev-layout {
+  --ink: #122d36;
+  --muted: #425b66;
+  --accent: #086875;
+  --line: #d5e7e8;
+  font-size: 1.18rem;
+  color: var(--ink);
+  background-color: #fbfdfd;
+}
+
+.slidev-layout h1 {
+  margin: 0 0 1.25rem;
+  font-size: 2.45rem;
+  font-weight: 750;
+  line-height: 1.12;
+  color: var(--ink);
+  letter-spacing: -0.025em;
+}
+
+.slidev-layout.defense-cover {
+  background-image: linear-gradient(105deg, #fff 48%, #e7f5f4);
+  border-left: 0.5rem solid var(--accent);
+}
+
+.slidev-layout.cover.defense-cover h1 {
+  max-width: 51rem;
+  font-size: 2.65rem;
+  line-height: 1.11;
+}
+
+.campus-logo {
+  display: block;
+  width: 17rem;
+  margin-bottom: 0.9rem;
+}
+
+.defense-cover p.cover-program {
+  margin: 0 0 0.45rem;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--accent);
+  opacity: 1;
+}
+
+.defense-cover p.cover-author {
+  margin: 1.3rem 0 0.95rem;
+  font-size: 1.38rem;
+  font-weight: 720;
+  color: var(--ink);
+  opacity: 1;
+}
+
+.cover-panel {
+  display: flex;
+  gap: 3.2rem;
+  padding-top: 0.75rem;
+  font-size: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.cover-panel strong {
+  color: var(--accent);
+}
+
+.cover-panel p {
+  margin: 0.2rem 0 0;
+  opacity: 1;
+}
+
+.lead {
+  max-width: 48rem;
+  margin-bottom: 1.4rem;
+  font-size: 1.48rem;
+  line-height: 1.36;
+  color: var(--muted);
+}
+
+.deck-grid {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.deck-grid.two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.deck-grid.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.deck-card,
+.deck-flow > div {
+  padding: 0.85rem 1rem;
+  background: #eff7f7;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+}
+
+.deck-card h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 720;
+  line-height: 1.24;
+  color: var(--ink);
+}
+
+.deck-card p,
+.deck-card ul,
+.deck-card ol {
+  margin: 0.48rem 0 0;
+  font-size: 1rem;
+  line-height: 1.38;
+  color: var(--muted);
+}
+
+.deck-flow {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin: 1.65rem 0 1.2rem;
+}
+
+.deck-flow.three-steps {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 1.15rem;
+}
+
+.deck-flow > div {
+  position: relative;
+}
+
+.deck-flow > div + div::before {
+  position: absolute;
+  top: 0.8rem;
+  left: -1.02rem;
+  font-size: 1.02rem;
+  color: var(--accent);
+  content: "→";
+}
+
+.deck-flow strong,
+.deck-flow span {
+  display: block;
+  line-height: 1.35;
+}
+
+.deck-flow strong {
+  font-size: 1.08rem;
+  color: var(--accent);
+}
+
+.deck-flow span {
+  margin-top: 0.42rem;
+  font-size: 0.98rem;
+  color: var(--muted);
+}
+
+.parameter-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.parameter-list span {
+  padding: 0.17rem 0.65rem;
+  font-size: 0.98rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+}
+
+p.slide-caption {
+  margin-top: 1rem;
+  font-size: 0.94rem;
+  color: var(--muted);
+  opacity: 1;
+}
+
+.eyebrow {
+  margin: 0 0 0.65rem;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.reading {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.4rem 1rem;
+  margin: 0.65rem 0 0;
+  font-size: 1rem;
+}
+
+.reading dd {
+  margin: 0;
+  font-weight: 700;
+}
+
+.analysis-grid {
+  grid-template-columns: 1.6fr 1fr;
+  align-items: center;
+}
+
+.scenario-chart {
+  width: 100%;
+}
+
+.metric,
+.deck-card .metric-inline {
+  display: block;
+  font-weight: 760;
+  color: var(--accent);
+}
+
+.metric {
+  margin-bottom: 0.3rem;
+  font-size: 1.9rem;
+}
+
+.slidev-layout blockquote.question {
+  padding: 0.6rem 0.9rem;
+  margin: 0;
+  font-size: 1.25rem;
+  font-style: normal;
+  color: var(--ink);
+  background: #eff7f7;
+  border-left: 3px solid var(--accent);
+}
+
+.slidev-layout table {
+  width: 100%;
+  font-size: 1rem;
+  line-height: 1.32;
+}
+
+.slidev-layout th,
+.slidev-layout td {
+  padding: 0.65rem 0.7rem;
+  border-bottom-color: var(--line);
+}
+
+.slidev-layout th {
+  color: var(--accent);
+  background: #eff7f7;
+}
+
+.slidev-layout td strong {
+  color: var(--accent);
+}

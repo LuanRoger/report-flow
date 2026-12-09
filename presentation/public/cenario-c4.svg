@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 210" role="img" aria-labelledby="title description">
+  <title id="title">Oxigênio dissolvido no cenário C4</title>
+  <desc id="description">Série simulada com 5 mg/L até as 9h UTC, 2,5 mg/L entre 9h e 15h UTC e 5 mg/L até a meia-noite.</desc>
+  <g font-family="system-ui, sans-serif" font-size="14" fill="#334155">
+    <text x="48" y="21" font-weight="700">Oxigênio dissolvido (mg/L)</text>
+    <path d="M207 33h106v123H207z" fill="#fae8cd"/>
+    <path d="M48 67h424M48 111.5h424" stroke="#c2d2d5" stroke-dasharray="4 4"/>
+    <path d="M48 34v122h424" fill="none" stroke="#83989c"/>
+    <path d="M48 67h159v44.5h106V67h159" fill="none" stroke="#086875" stroke-width="4"/>
+    <text x="40" y="72" text-anchor="end">5</text>
+    <text x="40" y="117" text-anchor="end">2,5</text>
+    <text x="40" y="161" text-anchor="end">0</text>
+    <g text-anchor="middle">
+      <text x="260" y="139" fill="#89540d" font-weight="700">6 horas</text>
+      <text x="48" y="177">00h</text>
+      <text x="207" y="177">09h</text>
+      <text x="313" y="177">15h</text>
+      <text x="472" y="177">24h</text>
+    </g>
+    <text x="472" y="199" text-anchor="end">Hora (UTC)</text>
+  </g>
+</svg>
